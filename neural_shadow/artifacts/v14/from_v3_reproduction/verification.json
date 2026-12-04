@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "bootstrap_parameters": 441,
+  "final_parameters": 602,
+  "maximum_parameter_difference": 0.0,
+  "initialization_bound_to_newly_trained_checkpoint": true,
+  "export_numeric_declarations_equal": true,
+  "selected_model_unchanged": true,
+  "metric_comparisons": {
+    "composite_motion": {
+      "maximum_reported_mean_mse_difference": 1.3877787807814457e-17,
+      "quality_gate_passes": {
+        "accepted_v14": 2,
+        "candidate": 2
+      }
+    },
+    "expanded_motion": {
+      "maximum_reported_mean_mse_difference": 1.734723475976807e-18,
+      "quality_gate_passes": {
+        "accepted_v14": 4,
+        "candidate": 4
+      }
+    }
+  }
+}

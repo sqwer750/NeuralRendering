@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "frames": 16,
+  "receiver_pixels": 11996040,
+  "failures": [],
+  "maximum_teacher_mse": 1.7851383960692492e-06,
+  "maximum_normal_length_error": 5.960464477539063e-08,
+  "geometry_support": "receiver interior, radius 3; receiver edges retained in input data",
+  "boundary_observations": 511249,
+  "manifest_sha256": "268685201c19b4210f6e8ec4f6af5b3fbacd184528196cbddaa227dcd6680099",
+  "scope": "Numerical scheduling/reference/geometry sanity; CPU projection source evidence retained separately",
+  "test_pixel_groups": []
+}

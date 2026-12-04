@@ -1,0 +1,1930 @@
+{
+  "spatial": [
+    {
+      "sequence": 620000,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.002052240539342165,
+          "weight_mass": 45160.15625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03244969993829727,
+          "weight_mass": 962.97216796875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.012719647027552128,
+          "weight_mass": 3476.08935546875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.13296933472156525,
+          "weight_mass": 63.6102180480957
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05749351531267166,
+          "weight_mass": 1107.8387451171875
+        }
+      ]
+    },
+    {
+      "sequence": 620001,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.002247563796117902,
+          "weight_mass": 44942.1875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03586434945464134,
+          "weight_mass": 925.82373046875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.01488173846155405,
+          "weight_mass": 3205.031005859375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.17909710109233856,
+          "weight_mass": 62.23051071166992
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0627031922340393,
+          "weight_mass": 1049.08837890625
+        }
+      ]
+    },
+    {
+      "sequence": 620010,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0022105181124061346,
+          "weight_mass": 45044.31640625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.0314219705760479,
+          "weight_mass": 933.488037109375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.013503652065992355,
+          "weight_mass": 3503.45703125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.14226779341697693,
+          "weight_mass": 57.25923156738281
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.057966556400060654,
+          "weight_mass": 1066.5135498046875
+        }
+      ]
+    },
+    {
+      "sequence": 620011,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0021978840231895447,
+          "weight_mass": 45075.484375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03160714730620384,
+          "weight_mass": 979.2559204101562
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.012122098356485367,
+          "weight_mass": 3592.212890625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.13450182974338531,
+          "weight_mass": 61.664161682128906
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05696382373571396,
+          "weight_mass": 1096.328125
+        }
+      ]
+    },
+    {
+      "sequence": 620020,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00214506802149117,
+          "weight_mass": 44914.0859375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03366813808679581,
+          "weight_mass": 868.2588500976562
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.013741464354097843,
+          "weight_mass": 3144.038330078125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.1331826150417328,
+          "weight_mass": 57.538856506347656
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.043420758098363876,
+          "weight_mass": 1290.1312255859375
+        }
+      ]
+    },
+    {
+      "sequence": 620021,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.002107650274410844,
+          "weight_mass": 45118.18359375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.037156883627176285,
+          "weight_mass": 841.3027954101562
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.013451947830617428,
+          "weight_mass": 3416.80419921875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.1799503117799759,
+          "weight_mass": 65.34730529785156
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.058019235730171204,
+          "weight_mass": 1053.72900390625
+        }
+      ]
+    },
+    {
+      "sequence": 620030,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00239185756072402,
+          "weight_mass": 45062.7890625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03094552271068096,
+          "weight_mass": 974.87841796875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.01529791671782732,
+          "weight_mass": 3291.47412109375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.13204675912857056,
+          "weight_mass": 64.27294158935547
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05592973902821541,
+          "weight_mass": 1117.8472900390625
+        }
+      ]
+    },
+    {
+      "sequence": 620031,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0022312274668365717,
+          "weight_mass": 45051.5859375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03170694038271904,
+          "weight_mass": 938.86474609375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.01374010369181633,
+          "weight_mass": 3467.36376953125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.1333891749382019,
+          "weight_mass": 61.696266174316406
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05545789748430252,
+          "weight_mass": 1107.08447265625
+        }
+      ]
+    },
+    {
+      "sequence": 620080,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.004149691667407751,
+          "weight_mass": 45091.5546875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03895437344908714,
+          "weight_mass": 1620.121337890625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.009904192760586739,
+          "weight_mass": 11459.06640625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10705504566431046,
+          "weight_mass": 195.7854766845703
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.054183971136808395,
+          "weight_mass": 2754.765625
+        }
+      ]
+    },
+    {
+      "sequence": 620081,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.004447577986866236,
+          "weight_mass": 44968.453125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.04494112730026245,
+          "weight_mass": 1646.1148681640625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.010741000063717365,
+          "weight_mass": 11712.0634765625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.12338787317276001,
+          "weight_mass": 255.37049865722656
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.047719065099954605,
+          "weight_mass": 3371.8818359375
+        }
+      ]
+    },
+    {
+      "sequence": 620090,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00410922197625041,
+          "weight_mass": 45016.265625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03346281126141548,
+          "weight_mass": 1669.806884765625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.010450913570821285,
+          "weight_mass": 11325.3330078125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.11480611562728882,
+          "weight_mass": 167.98928833007812
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05341651663184166,
+          "weight_mass": 2823.416015625
+        }
+      ]
+    },
+    {
+      "sequence": 620091,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0040802923031151295,
+          "weight_mass": 44762.0234375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03344164416193962,
+          "weight_mass": 1693.5986328125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.009730539284646511,
+          "weight_mass": 11321.4375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10791715234518051,
+          "weight_mass": 183.57540893554688
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05127551406621933,
+          "weight_mass": 2775.453125
+        }
+      ]
+    },
+    {
+      "sequence": 620100,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0042238300666213036,
+          "weight_mass": 44878.859375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03766539320349693,
+          "weight_mass": 1615.516845703125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.010470053181052208,
+          "weight_mass": 10664.76953125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.12566153705120087,
+          "weight_mass": 157.78240966796875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.048406340181827545,
+          "weight_mass": 2917.5283203125
+        }
+      ]
+    },
+    {
+      "sequence": 620101,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0044898586347699165,
+          "weight_mass": 45140.8359375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.04357660934329033,
+          "weight_mass": 1602.4151611328125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.011381309479475021,
+          "weight_mass": 11530.8359375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.13751934468746185,
+          "weight_mass": 243.87338256835938
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.04759683459997177,
+          "weight_mass": 3313.21875
+        }
+      ]
+    },
+    {
+      "sequence": 620110,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0039000948891043663,
+          "weight_mass": 44911.1171875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.04141074791550636,
+          "weight_mass": 1511.169189453125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.009481940418481827,
+          "weight_mass": 10193.62109375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10476639121770859,
+          "weight_mass": 178.15982055664062
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.053021594882011414,
+          "weight_mass": 2541.1318359375
+        }
+      ]
+    },
+    {
+      "sequence": 620111,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.004250437952578068,
+          "weight_mass": 44984.98828125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.044430747628211975,
+          "weight_mass": 1493.034912109375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.010373367927968502,
+          "weight_mass": 10249.04296875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.11618867516517639,
+          "weight_mass": 157.9966583251953
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.056149985641241074,
+          "weight_mass": 2632.15234375
+        }
+      ]
+    },
+    {
+      "sequence": 620160,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.005687377881258726,
+          "weight_mass": 45075.0703125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07169532030820847,
+          "weight_mass": 1371.3427734375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.025223128497600555,
+          "weight_mass": 7515.2646484375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.09272914379835129,
+          "weight_mass": 730.4652099609375
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.04735218361020088,
+          "weight_mass": 3837.2197265625
+        }
+      ]
+    },
+    {
+      "sequence": 620161,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.006406914442777634,
+          "weight_mass": 45115.5078125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.08407099545001984,
+          "weight_mass": 1383.7105712890625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.03161977231502533,
+          "weight_mass": 7142.025390625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.1133650615811348,
+          "weight_mass": 793.92529296875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0634874701499939,
+          "weight_mass": 3486.22216796875
+        }
+      ]
+    },
+    {
+      "sequence": 620170,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.005487040150910616,
+          "weight_mass": 45082.671875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07673756033182144,
+          "weight_mass": 1232.7286376953125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.023831626400351524,
+          "weight_mass": 7936.04345703125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10877423733472824,
+          "weight_mass": 617.7239990234375
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.04845654219388962,
+          "weight_mass": 3940.951416015625
+        }
+      ]
+    },
+    {
+      "sequence": 620171,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0063374824821949005,
+          "weight_mass": 45082.46875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.08132088929414749,
+          "weight_mass": 1394.41845703125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.027920331805944443,
+          "weight_mass": 7674.53759765625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10682994872331619,
+          "weight_mass": 736.70947265625
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.051228057593107224,
+          "weight_mass": 4000.3427734375
+        }
+      ]
+    },
+    {
+      "sequence": 620180,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.006037435960024595,
+          "weight_mass": 45218.6796875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07958441972732544,
+          "weight_mass": 1367.824951171875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.02730363979935646,
+          "weight_mass": 7399.76318359375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10847901552915573,
+          "weight_mass": 705.0379638671875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.04722573608160019,
+          "weight_mass": 4124.2568359375
+        }
+      ]
+    },
+    {
+      "sequence": 620181,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.007229489739984274,
+          "weight_mass": 45084.5703125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.09232694655656815,
+          "weight_mass": 1439.412353515625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.035419486463069916,
+          "weight_mass": 7171.18359375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.12936356663703918,
+          "weight_mass": 821.1771240234375
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.06796126812696457,
+          "weight_mass": 3680.477783203125
+        }
+      ]
+    },
+    {
+      "sequence": 620190,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.005967642180621624,
+          "weight_mass": 44963.77734375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07398441433906555,
+          "weight_mass": 1397.482421875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.026243675500154495,
+          "weight_mass": 7697.14501953125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.1016867384314537,
+          "weight_mass": 718.3436279296875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.05055421218276024,
+          "weight_mass": 3923.37060546875
+        }
+      ]
+    },
+    {
+      "sequence": 620191,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.005690603982657194,
+          "weight_mass": 45249.0
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07625272125005722,
+          "weight_mass": 1245.0631103515625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.02530660107731819,
+          "weight_mass": 7775.283203125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10758984088897705,
+          "weight_mass": 609.9814453125
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.04919643700122833,
+          "weight_mass": 3948.479736328125
+        }
+      ]
+    },
+    {
+      "sequence": 620240,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0008099691476672888,
+          "weight_mass": 45065.37109375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.008142097853124142,
+          "weight_mass": 1242.31884765625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0005831348826177418,
+          "weight_mass": 6000.642578125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.01575755700469017,
+          "weight_mass": 200.64256286621094
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07080326229333878,
+          "weight_mass": 403.723388671875
+        }
+      ]
+    },
+    {
+      "sequence": 620241,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0007729809149168432,
+          "weight_mass": 45010.453125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.007538479752838612,
+          "weight_mass": 1230.62158203125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.000621163984760642,
+          "weight_mass": 6261.775390625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0157367791980505,
+          "weight_mass": 201.775634765625
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07623565942049026,
+          "weight_mass": 351.6760559082031
+        }
+      ]
+    },
+    {
+      "sequence": 620250,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0007909522391855717,
+          "weight_mass": 45257.9375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.007148279342800379,
+          "weight_mass": 1304.85888671875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.00039528170600533485,
+          "weight_mass": 5918.9775390625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.011687908321619034,
+          "weight_mass": 154.9776611328125
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.06951667368412018,
+          "weight_mass": 409.5932312011719
+        }
+      ]
+    },
+    {
+      "sequence": 620251,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0007474307785741985,
+          "weight_mass": 44992.625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.006824829149991274,
+          "weight_mass": 1302.4842529296875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0004135166818741709,
+          "weight_mass": 5815.6484375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.01183139719069004,
+          "weight_mass": 155.64817810058594
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07187070697546005,
+          "weight_mass": 366.4620666503906
+        }
+      ]
+    },
+    {
+      "sequence": 620260,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0008683061460033059,
+          "weight_mass": 45076.51171875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.008247886784374714,
+          "weight_mass": 1298.703857421875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0006796183879487216,
+          "weight_mass": 7428.37890625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.01420244388282299,
+          "weight_mass": 284.3785400390625
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07638958096504211,
+          "weight_mass": 391.2227478027344
+        }
+      ]
+    },
+    {
+      "sequence": 620261,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0007868375396355987,
+          "weight_mass": 45000.12109375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.008339197374880314,
+          "weight_mass": 1290.1044921875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0007451612036675215,
+          "weight_mass": 7180.6826171875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.014167765155434608,
+          "weight_mass": 284.6821594238281
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07380914688110352,
+          "weight_mass": 353.09490966796875
+        }
+      ]
+    },
+    {
+      "sequence": 620270,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0008174970280379057,
+          "weight_mass": 45126.375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.006882146000862122,
+          "weight_mass": 1444.08203125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0005253818235360086,
+          "weight_mass": 5718.9072265625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.013785086572170258,
+          "weight_mass": 166.9071044921875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07284245640039444,
+          "weight_mass": 394.088623046875
+        }
+      ]
+    },
+    {
+      "sequence": 620271,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0007925250101834536,
+          "weight_mass": 45107.20703125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.006762990262359381,
+          "weight_mass": 1426.2166748046875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0004542432143352926,
+          "weight_mass": 5618.58203125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.012960904277861118,
+          "weight_mass": 166.58226013183594
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.07716943323612213,
+          "weight_mass": 364.1502685546875
+        }
+      ]
+    }
+  ],
+  "temporal": [
+    {
+      "sequence": 620000,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0003426881739869714,
+          "weight_mass": 12153.9921875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.00773286260664463,
+          "weight_mass": 263.75726318359375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.003002014709636569,
+          "weight_mass": 947.89208984375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.06634004414081573,
+          "weight_mass": 17.0789794921875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.00658431788906455,
+          "weight_mass": 282.5543518066406
+        }
+      ]
+    },
+    {
+      "sequence": 620001,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00015231332508847117,
+          "weight_mass": 12132.126953125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.003930952865630388,
+          "weight_mass": 242.34286499023438
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.001625548116862774,
+          "weight_mass": 920.1390991210938
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.044695980846881866,
+          "weight_mass": 13.975554466247559
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0033490301575511694,
+          "weight_mass": 265.6470947265625
+        }
+      ]
+    },
+    {
+      "sequence": 620010,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.001018252340145409,
+          "weight_mass": 12176.484375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.030307289212942123,
+          "weight_mass": 238.43240356445312
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0029821160715073347,
+          "weight_mass": 1017.22509765625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.08609418570995331,
+          "weight_mass": 12.454896926879883
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.018422964960336685,
+          "weight_mass": 260.8263244628906
+        }
+      ]
+    },
+    {
+      "sequence": 620011,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0005758227198384702,
+          "weight_mass": 12180.248046875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.011014563962817192,
+          "weight_mass": 269.93603515625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.003928215242922306,
+          "weight_mass": 953.561767578125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.07131306827068329,
+          "weight_mass": 16.22687339782715
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.010318942368030548,
+          "weight_mass": 276.47198486328125
+        }
+      ]
+    },
+    {
+      "sequence": 620020,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0004023988440167159,
+          "weight_mass": 12084.1962890625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.009100241586565971,
+          "weight_mass": 233.9363250732422
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.004429644905030727,
+          "weight_mass": 809.0003662109375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.07570375502109528,
+          "weight_mass": 14.66723346710205
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.004872426390647888,
+          "weight_mass": 331.9848937988281
+        }
+      ]
+    },
+    {
+      "sequence": 620021,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00013493395817931741,
+          "weight_mass": 12130.08203125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.004602557979524136,
+          "weight_mass": 218.7783203125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0012087223585695028,
+          "weight_mass": 948.5258178710938
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.04262414574623108,
+          "weight_mass": 14.877313613891602
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0038944934494793415,
+          "weight_mass": 270.877685546875
+        }
+      ]
+    },
+    {
+      "sequence": 620030,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0006428921478800476,
+          "weight_mass": 12168.1943359375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.012607637792825699,
+          "weight_mass": 264.69207763671875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.005165681708604097,
+          "weight_mass": 870.7981567382812
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.07946936041116714,
+          "weight_mass": 17.351478576660156
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.01174901146441698,
+          "weight_mass": 283.0940246582031
+        }
+      ]
+    },
+    {
+      "sequence": 620031,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00120548065751791,
+          "weight_mass": 12180.1943359375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.031207337975502014,
+          "weight_mass": 239.46287536621094
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.005274663679301739,
+          "weight_mass": 905.048828125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.08646834641695023,
+          "weight_mass": 14.469624519348145
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.024598808959126472,
+          "weight_mass": 273.81671142578125
+        }
+      ]
+    },
+    {
+      "sequence": 620080,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0005848243599757552,
+          "weight_mass": 12016.51171875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.007428396493196487,
+          "weight_mass": 447.67529296875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0020739021711051464,
+          "weight_mass": 2963.43798828125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.043634071946144104,
+          "weight_mass": 56.986228942871094
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.006581006571650505,
+          "weight_mass": 736.2711181640625
+        }
+      ]
+    },
+    {
+      "sequence": 620081,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0005340283969417214,
+          "weight_mass": 12071.23046875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.007565539330244064,
+          "weight_mass": 450.5419006347656
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0018954272381961346,
+          "weight_mass": 3009.48046875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.03808322548866272,
+          "weight_mass": 72.36044311523438
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0058805737644433975,
+          "weight_mass": 847.6417236328125
+        }
+      ]
+    },
+    {
+      "sequence": 620090,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0013034779112786055,
+          "weight_mass": 12041.5166015625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.024405071511864662,
+          "weight_mass": 445.442626953125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.001606992562301457,
+          "weight_mass": 3063.864990234375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.043374236673116684,
+          "weight_mass": 48.43944549560547
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.014153244905173779,
+          "weight_mass": 765.5216064453125
+        }
+      ]
+    },
+    {
+      "sequence": 620091,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00065379508305341,
+          "weight_mass": 11961.0458984375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.00920122116804123,
+          "weight_mass": 461.55670166015625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0015442157164216042,
+          "weight_mass": 2995.816650390625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.04201871529221535,
+          "weight_mass": 52.43718338012695
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.007209309376776218,
+          "weight_mass": 741.9923706054688
+        }
+      ]
+    },
+    {
+      "sequence": 620100,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.000644036044832319,
+          "weight_mass": 11881.3828125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.008794679306447506,
+          "weight_mass": 435.709716796875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0020110607147216797,
+          "weight_mass": 2860.227294921875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.049075979739427567,
+          "weight_mass": 44.94446563720703
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.0058238874189555645,
+          "weight_mass": 778.8675537109375
+        }
+      ]
+    },
+    {
+      "sequence": 620101,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.000643071485683322,
+          "weight_mass": 12100.1484375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.009242705069482327,
+          "weight_mass": 430.9552307128906
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0022485130466520786,
+          "weight_mass": 3012.70361328125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0477474108338356,
+          "weight_mass": 64.87733459472656
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.00674812588840723,
+          "weight_mass": 826.1643676757812
+        }
+      ]
+    },
+    {
+      "sequence": 620110,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0008667898364365101,
+          "weight_mass": 11951.6728515625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.01173678319901228,
+          "weight_mass": 414.9291687011719
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0022052722051739693,
+          "weight_mass": 2607.588623046875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.04071701690554619,
+          "weight_mass": 53.68155288696289
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.008297898806631565,
+          "weight_mass": 675.4708251953125
+        }
+      ]
+    },
+    {
+      "sequence": 620111,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0024217006284743547,
+          "weight_mass": 11927.130859375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.04099654033780098,
+          "weight_mass": 390.7894287109375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.0026970223989337683,
+          "weight_mass": 2774.2255859375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.04480380192399025,
+          "weight_mass": 44.150428771972656
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.02200121060013771,
+          "weight_mass": 718.4392700195312
+        }
+      ]
+    },
+    {
+      "sequence": 620160,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0015414345543831587,
+          "weight_mass": 12047.1435546875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.03056608885526657,
+          "weight_mass": 361.3402404785156
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.00824162270873785,
+          "weight_mass": 1958.347412109375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0474202036857605,
+          "weight_mass": 200.95703125
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.009381185285747051,
+          "weight_mass": 1007.54345703125
+        }
+      ]
+    },
+    {
+      "sequence": 620161,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.000960768258664757,
+          "weight_mass": 12078.513671875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.019239837303757668,
+          "weight_mass": 345.3669128417969
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.005942292045801878,
+          "weight_mass": 1775.740966796875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.03147631511092186,
+          "weight_mass": 188.96319580078125
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.009342056699097157,
+          "weight_mass": 833.2527465820312
+        }
+      ]
+    },
+    {
+      "sequence": 620170,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0037069821264594793,
+          "weight_mass": 11951.265625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.08088845014572144,
+          "weight_mass": 290.5018005371094
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.016391528770327568,
+          "weight_mass": 2101.38037109375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.11205177754163742,
+          "weight_mass": 154.4458770751953
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.02409788966178894,
+          "weight_mass": 989.1661376953125
+        }
+      ]
+    },
+    {
+      "sequence": 620171,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0019538095220923424,
+          "weight_mass": 11966.2646484375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.038717739284038544,
+          "weight_mass": 365.54156494140625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.009528561495244503,
+          "weight_mass": 1978.5946044921875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.055115338414907455,
+          "weight_mass": 205.2381591796875
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.011308252811431885,
+          "weight_mass": 1065.4346923828125
+        }
+      ]
+    },
+    {
+      "sequence": 620180,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0023387169931083918,
+          "weight_mass": 11932.953125
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.044709861278533936,
+          "weight_mass": 358.21710205078125
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.012521078810095787,
+          "weight_mass": 1847.457763671875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0693616196513176,
+          "weight_mass": 198.08108520507812
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.012451814487576485,
+          "weight_mass": 1085.99462890625
+        }
+      ]
+    },
+    {
+      "sequence": 620181,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.001270559849217534,
+          "weight_mass": 12024.8427734375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.02200349234044552,
+          "weight_mass": 359.8866882324219
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.007488069124519825,
+          "weight_mass": 1861.935791015625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.036684826016426086,
+          "weight_mass": 194.73716735839844
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.011297354474663734,
+          "weight_mass": 907.8589477539062
+        }
+      ]
+    },
+    {
+      "sequence": 620190,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.003020411590114236,
+          "weight_mass": 11903.3984375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.05211563780903816,
+          "weight_mass": 367.4595031738281
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.015347637236118317,
+          "weight_mass": 1970.7078857421875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.07779210805892944,
+          "weight_mass": 203.30252075195312
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.01812099665403366,
+          "weight_mass": 1033.0867919921875
+        }
+      ]
+    },
+    {
+      "sequence": 620191,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0038355079013854265,
+          "weight_mass": 11989.3037109375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.07904361188411713,
+          "weight_mass": 298.65625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 0.01769823580980301,
+          "weight_mass": 1986.2315673828125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.10116692632436752,
+          "weight_mass": 169.93003845214844
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.024964842945337296,
+          "weight_mass": 972.8448486328125
+        }
+      ]
+    },
+    {
+      "sequence": 620240,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 9.166566087515093e-06,
+          "weight_mass": 12239.8857421875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.00031298064277507365,
+          "weight_mass": 338.1093444824219
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 1.2904863979201764e-05,
+          "weight_mass": 1547.6368408203125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.00033250421984121203,
+          "weight_mass": 55.636962890625
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 1e-06,
+          "weight_mass": 109.68523406982422
+        }
+      ]
+    },
+    {
+      "sequence": 620241,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00020668540673796088,
+          "weight_mass": 12207.482421875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.0009828038746491075,
+          "weight_mass": 333.3365478515625
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 1.5739437003503554e-05,
+          "weight_mass": 1728.0401611328125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.00037569788401015103,
+          "weight_mass": 56.04011535644531
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.01973399706184864,
+          "weight_mass": 87.73478698730469
+        }
+      ]
+    },
+    {
+      "sequence": 620250,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 8.405393600696698e-06,
+          "weight_mass": 12336.25390625
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.00027978120488114655,
+          "weight_mass": 349.9667663574219
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 1.1474603525130078e-05,
+          "weight_mass": 1513.2569580078125
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.00030491978395730257,
+          "weight_mass": 41.25694274902344
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 1e-06,
+          "weight_mass": 111.54537963867188
+        }
+      ]
+    },
+    {
+      "sequence": 620251,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0001539821532787755,
+          "weight_mass": 12207.59375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.001279832562431693,
+          "weight_mass": 348.3187255859375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 1.8236683899885975e-05,
+          "weight_mass": 1601.366943359375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0005608169594779611,
+          "weight_mass": 41.366947174072266
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.018603945150971413,
+          "weight_mass": 92.66531372070312
+        }
+      ]
+    },
+    {
+      "sequence": 620260,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 2.2495270968647674e-05,
+          "weight_mass": 12257.6318359375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.0005812318413518369,
+          "weight_mass": 352.50238037109375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 7.50986291677691e-05,
+          "weight_mass": 2029.4605712890625
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0012036578264087439,
+          "weight_mass": 77.4605941772461
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 1.2603202321770368e-06,
+          "weight_mass": 106.668701171875
+        }
+      ]
+    },
+    {
+      "sequence": 620261,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.00015400837583001703,
+          "weight_mass": 12134.83984375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.0018450727220624685,
+          "weight_mass": 350.02655029296875
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 8.944440924096853e-05,
+          "weight_mass": 1913.3193359375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.0020057919900864363,
+          "weight_mass": 77.31941223144531
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.017262203618884087,
+          "weight_mass": 89.139404296875
+        }
+      ]
+    },
+    {
+      "sequence": 620270,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 1.110159882955486e-05,
+          "weight_mass": 12261.7763671875
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.00033057492692023516,
+          "weight_mass": 384.5845031738281
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 3.734380879905075e-05,
+          "weight_mass": 1523.517333984375
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.001119265565648675,
+          "weight_mass": 43.51730728149414
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 2.45362662099069e-06,
+          "weight_mass": 107.41786193847656
+        }
+      ]
+    },
+    {
+      "sequence": 620271,
+      "regions": [
+        {
+          "region": "receiver",
+          "baseline_mse": 0.0001860403863247484,
+          "weight_mass": 12186.427734375
+        },
+        {
+          "region": "edge",
+          "baseline_mse": 0.0011310360860079527,
+          "weight_mass": 382.82958984375
+        },
+        {
+          "region": "moving",
+          "baseline_mse": 5.972308645141311e-05,
+          "weight_mass": 1510.9569091796875
+        },
+        {
+          "region": "moving_edge",
+          "baseline_mse": 0.001963783288374543,
+          "weight_mass": 42.95682907104492
+        },
+        {
+          "region": "contact",
+          "baseline_mse": 0.016486940905451775,
+          "weight_mass": 93.53848266601562
+        }
+      ]
+    }
+  ],
+  "spatial_scale": 0.003950749523937702,
+  "temporal_scale": 5.936685556662269e-05,
+  "hold_scale": 0.003976054023951292,
+  "training_only": true
+}

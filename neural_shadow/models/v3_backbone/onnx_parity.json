@@ -1,0 +1,22 @@
+[
+  {
+    "case": "validation_64x48",
+    "max_absolute_error": 1.1920928955078125e-07,
+    "passed": true
+  },
+  {
+    "case": "odd_83x45",
+    "max_absolute_error": 1.1920928955078125e-07,
+    "passed": true
+  },
+  {
+    "case": "lit_64x48",
+    "max_absolute_error": 1.1920928955078125e-07,
+    "passed": true
+  },
+  {
+    "case": "native_960x540",
+    "max_absolute_error": 2.384185791015625e-07,
+    "passed": true
+  }
+]

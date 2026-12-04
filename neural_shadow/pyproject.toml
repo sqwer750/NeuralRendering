@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-shadow"
+version = "0.1.0"
+description = "Independent frozen V3 backbone and final V14 small reproduction pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.3",
+    "torch>=2.13",
+]
+
+[project.optional-dependencies]
+export = ["onnx>=1.22", "onnxruntime-gpu>=1.29"]
+
+[project.scripts]
+neural-shadow = "neural_shadow.v14.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["neural_shadow", "neural_shadow.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

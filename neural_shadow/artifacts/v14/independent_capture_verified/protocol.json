@@ -1,0 +1,87 @@
+{
+    "schema": 1,
+    "dynamic_width": 960,
+    "dynamic_height": 540,
+    "dynamic_frames": 32,
+    "static_width": 1920,
+    "static_height": 1080,
+    "teacher_start": 128,
+    "teacher_max": 2048,
+    "minimum_region_pixels": 128,
+    "presentation_trials": 3,
+    "scope": "Three user-supplied external meshes; frozen V14 CompactFull; no training or model promotion.",
+    "teacher_receiver_mse_max": 0.000004999999873689376,
+    "teacher_edge_mse_max": 0.000019999999494757503,
+    "spatial_pcss32_ratio_max": 1.0299999713897706,
+    "motion_v3_ratio_max": 0.8999999761581421,
+    "motion_pcss32_ratio_max": 1.0299999713897706,
+    "static_v3_ratio_max": 1.0099999904632569,
+    "noise_multiplier": 3.0,
+    "absolute_noise_floor": 9.99999993922529e-9,
+    "presentation_warm_seconds": 1.0,
+    "presentation_measure_seconds": 4.0,
+    "presentation_p99_ms_max": 16.666667938232423,
+    "presentation_over_budget_fraction_max": 0.009999999776482582,
+    "cases": [
+        {
+            "id": 0,
+            "asset": 0,
+            "name": "bench_regular",
+            "length": 2.4000000953674318,
+            "yaw": 90.0,
+            "elevation": 35.0,
+            "azimuth": -35.0,
+            "radius": 1.5
+        },
+        {
+            "id": 1,
+            "asset": 0,
+            "name": "bench_grazing",
+            "length": 2.4000000953674318,
+            "yaw": 90.0,
+            "elevation": 15.0,
+            "azimuth": -55.0,
+            "radius": 3.0
+        },
+        {
+            "id": 2,
+            "asset": 1,
+            "name": "skateboard_regular",
+            "length": 1.2000000476837159,
+            "yaw": 0.0,
+            "elevation": 35.0,
+            "azimuth": -35.0,
+            "radius": 1.5
+        },
+        {
+            "id": 3,
+            "asset": 1,
+            "name": "skateboard_grazing",
+            "length": 1.2000000476837159,
+            "yaw": 0.0,
+            "elevation": 15.0,
+            "azimuth": -55.0,
+            "radius": 3.0
+        },
+        {
+            "id": 4,
+            "asset": 2,
+            "name": "swing_regular",
+            "length": 3.0,
+            "yaw": 90.0,
+            "elevation": 35.0,
+            "azimuth": -35.0,
+            "radius": 1.5
+        },
+        {
+            "id": 5,
+            "asset": 2,
+            "name": "swing_grazing",
+            "length": 3.0,
+            "yaw": 90.0,
+            "elevation": 15.0,
+            "azimuth": -55.0,
+            "radius": 3.0
+        }
+    ]
+}

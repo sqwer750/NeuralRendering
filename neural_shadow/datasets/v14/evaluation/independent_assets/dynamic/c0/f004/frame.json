@@ -1,0 +1,30 @@
+{
+    "case_id": 0,
+    "frame": 4,
+    "width": 960,
+    "height": 540,
+    "teacher_samples": 256,
+    "teacher_check_samples": 512,
+    "surfaces": 2,
+    "stationary": false,
+    "reference_converged": true,
+    "attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "receiver_mse": 6.582042398764913e-7,
+            "edge_mse": 0.000057357777183388364,
+            "receiver_pixels": 442430,
+            "edge_pixels": 5040
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "receiver_mse": 2.0297189446886007e-7,
+            "edge_mse": 0.00001768600659190726,
+            "receiver_pixels": 442430,
+            "edge_pixels": 5042
+        }
+    ],
+    "coordinates": "Top-left row-major float32 gzip"
+}

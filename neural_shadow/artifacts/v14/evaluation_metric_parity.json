@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "compared_values": 540,
+  "maximum_absolute_difference": 5.551115123125783e-17,
+  "scope": "Available 12 validation sequences against frozen pre-restructuring metric values; missing base dynamic raw input excluded"
+}

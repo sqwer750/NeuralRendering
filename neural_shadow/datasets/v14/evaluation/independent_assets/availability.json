@@ -1,0 +1,6 @@
+{
+  "available": false,
+  "existing_metadata": 198,
+  "float_buffers": 0,
+  "reason": "Numerical buffers were absent before this restructuring; original metadata and conclusions preserved. Re-capture required for pixel evaluation."
+}

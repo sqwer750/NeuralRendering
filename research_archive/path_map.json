@@ -1,0 +1,1398 @@
+[
+  {
+    "source": "neural_shadow/artifacts/optimization/v6_formal_validation_view001/manifest.json",
+    "target": "neural_shadow/configs/v14/captures/base_validation.json",
+    "copy": true,
+    "sha256": "3aaee0cc3b4785fe21bd6bb4df648f6b18081445a9ff76174bf02b33881f9b96"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v9_training001/temporal_joint/epoch020.pt",
+    "target": "neural_shadow/models/v14_small/reference_bootstrap.pt",
+    "copy": true,
+    "sha256": "14dd532c02da3fa8d2dba656a71492fd27d2989046d718f29b24ac7d867623ab"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v11_training_capture001/manifest.json",
+    "target": "neural_shadow/configs/v14/captures/expanded_motion.json",
+    "copy": true,
+    "sha256": "d93491715da9849ad369b32e2ede1e0cab24307578bd926b81b0cc5d873a96bc"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_training_capture001/manifest.json",
+    "target": "neural_shadow/configs/v14/captures/hard_motion.json",
+    "copy": true,
+    "sha256": "eaacf2029907cb60d4cfebf056d3053519546769c40752c92b6e031b84ec76cb"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v9_training_capture001/manifest.json",
+    "target": "neural_shadow/configs/v14/captures/bootstrap_motion.json",
+    "copy": true,
+    "sha256": "df6cdd462057f0406e0a81b947085032e8c443c2f565f48ca17938c2262d2eda"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v6_formal_training001/manifest.json",
+    "target": "neural_shadow/configs/v14/captures/spatial_pairs.json",
+    "copy": true,
+    "sha256": "3aaee0cc3b4785fe21bd6bb4df648f6b18081445a9ff76174bf02b33881f9b96"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v11_baseline001/calibration.json",
+    "target": "neural_shadow/datasets/v14/evaluation/calibration/expanded_motion.json",
+    "copy": true,
+    "sha256": "3c3dc7fb95cd97c9d20dc9f78284b48d14794395c4bf5eba28415d854eb94c6c"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620000.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620000.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620001.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620001.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620010.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620010.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620011.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620011.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620020.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620020.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620021.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620021.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620030.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620030.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620031.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620031.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620080.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620080.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620081.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620081.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620090.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620090.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620091.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620091.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620100.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620100.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620101.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620101.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620110.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620110.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620111.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620111.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620160.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620160.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620161.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620161.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620170.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620170.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620171.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620171.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620180.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620180.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620181.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620181.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620190.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620190.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620191.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620191.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620240.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620240.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620241.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620241.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620250.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620250.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620251.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620251.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620260.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620260.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620261.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620261.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620270.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620270.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/anchor/g620271.pt",
+    "target": "neural_shadow/datasets/v14/queries/spatial_anchor/g620271.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v7_calibration001/receipt.json",
+    "target": "neural_shadow/datasets/v14/evaluation/calibration/base_motion.json",
+    "copy": true,
+    "sha256": "8341a1fef3e5f08efc8ec870da08139f8291e9a0915293e79b2cdbb2f3a5a43d"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke002_limited_manifest.json",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke002_limited_manifest.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320100.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320100.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320101.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320101.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320110.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320110.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320111.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320111.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320120.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320120.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320121.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320121.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320500.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320500.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320501.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320501.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320510.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320510.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320511.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320511.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320520.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320520.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/hard/g6320521.pt",
+    "target": "neural_shadow/datasets/v14/queries/hard_motion/g6320521.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634000.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634000.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634001.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634001.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634010.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634010.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634011.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634011.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634020.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634020.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634021.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634021.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634030.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634030.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634031.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634031.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634040.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634040.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634041.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634041.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634050.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634050.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_cache001/hard/g634051.pt",
+    "target": "neural_shadow/datasets/v14/queries/composite_motion/g634051.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620000.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620000.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620001.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620001.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620010.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620010.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620011.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620011.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620020.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620020.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620021.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620021.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620030.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620030.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620031.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620031.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620080.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620080.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620081.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620081.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620090.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620090.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620091.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620091.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620100.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620100.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620101.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620101.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620110.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620110.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620111.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620111.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620160.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620160.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620161.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620161.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620170.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620170.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620171.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620171.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620180.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620180.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620181.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620181.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620190.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620190.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620191.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620191.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620240.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620240.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620241.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620241.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620250.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620250.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620251.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620251.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620260.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620260.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620261.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620261.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620270.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620270.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/old/g620271.pt",
+    "target": "neural_shadow/datasets/v14/queries/base_motion/g620271.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631000.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631000.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631001.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631001.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631002.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631002.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631003.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631003.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631010.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631010.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631011.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631011.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631012.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631012.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631013.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631013.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631020.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631020.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631021.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631021.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631022.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631022.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631023.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631023.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631030.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631030.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631031.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631031.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631032.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631032.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631033.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631033.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631040.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631040.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631041.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631041.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631042.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631042.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631043.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631043.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631050.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631050.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631051.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631051.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631052.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631052.pt"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v12_cache001/new/g631053.pt",
+    "target": "neural_shadow/datasets/v14/queries/expanded_motion/g631053.pt"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_sparse_v003.deployment.json",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_sparse_v003.deployment.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke_limited_manifest.json",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke_limited_manifest.json"
+  },
+  {
+    "source": "neural_shadow/research_baselines/v14_small_s934702/metrics.json",
+    "target": "neural_shadow/models/v14_small/metrics.json",
+    "copy": true,
+    "sha256": "2be251e59e73b6ddcbfb909f3b33601777ff56a79af1707dbc8ff7261ed12b31"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_reference_refinement.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_reference_refinement.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_recipe_probe_manifest.json",
+    "target": "research_archive/migration/capture_diagnostics/capture_recipe_probe_manifest.json"
+  },
+  {
+    "source": "neural_shadow/research_baselines/v14_small_s934702/selected.pt",
+    "target": "neural_shadow/models/v14_small/selected.pt",
+    "copy": true,
+    "sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v11_validation_capture002",
+    "target": "neural_shadow/datasets/v14/evaluation/expanded_motion"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_validation_capture001",
+    "target": "neural_shadow/datasets/v14/evaluation/composite_motion"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_teacher_calibration.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_teacher_calibration.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_validation_recovery.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_validation_recovery.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_performance_legacy.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_performance_legacy.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_projection_sources.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_projection_sources.json"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/SampleSceneProfile.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/SampleSceneProfile.asset.meta"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v14_training_capture001",
+    "target": "neural_shadow/datasets/v14/captures/composite_motion"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v5_static_regression001",
+    "target": "neural_shadow/datasets/v14/evaluation/static_regression"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_training_matched.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_training_matched.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_performance_smoke.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_performance_smoke.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_capture_preflight.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_capture_preflight.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_geometry_authored.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_geometry_authored.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/clear_flags_probe_manifest.json",
+    "target": "research_archive/migration/capture_diagnostics/clear_flags_probe_manifest.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_reference_probe.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_reference_probe.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v8_transition_probe.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v8_transition_probe.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_geometry_repeat.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_geometry_repeat.json"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_Renderer.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_Renderer.asset.meta"
+  },
+  {
+    "source": "neural_shadow/artifacts/optimization/v9_static_capture001",
+    "target": "neural_shadow/datasets/v14/evaluation/static_native"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_geometry_smoke.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_geometry_smoke.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v7_reconstruction.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v7_reconstruction.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v9_static_capture.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v9_static_capture.json"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_RPAsset.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_RPAsset.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/SampleSceneProfile.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/SampleSceneProfile.asset"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_sparse_formal_v002",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_sparse_formal_v002"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_validation.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_validation.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v14_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v14_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v14_validation.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v14_validation.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v15_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v15_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v16_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v16_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v17_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v17_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v18_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v18_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v19_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v19_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v20_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v20_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v21_experiment.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v21_experiment.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_performance.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_performance.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_performance.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_performance.json"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_sparse_pilot_v001",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_sparse_pilot_v001"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_Renderer.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_Renderer.asset.meta"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_preflight.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_preflight.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v12_preflight.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v12_preflight.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v14_preflight.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v14_preflight.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_diagnostic.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_diagnostic.json"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_formal_fast_v003",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_formal_fast_v003"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_RPAsset.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_RPAsset.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_Renderer.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_Renderer.asset"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_recipe_probe.log",
+    "target": "research_archive/migration/capture_diagnostics/capture_recipe_probe.log"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_v14_unity_1.0.0",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_v14_unity_1.0.0",
+    "intermediate_path": "neural_shadow/releases/v14_unity_frozen"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v10_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v10_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_training.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v12_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v12_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v12_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v12_training.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v13_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v13_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v14_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v14_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v14_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v14_training.json"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_v14_unity_1.0.0",
+    "target": "neural_shadow/releases/v14_unity_frozen"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_RPAsset.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_RPAsset.asset"
+  },
+  {
+    "source": "neural_shadow/artifacts/runtime/v14_gpu_fixtures001",
+    "target": "neural_shadow/datasets/v14/gpu_fixtures"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_protocol.json",
+    "target": "neural_shadow/configs/backbone_v3/protocol.json",
+    "copy": true,
+    "sha256": "021c163d5c5be731a4f8e6baa4b458cdb80c281222733716d16a0541513b937f"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_training.json",
+    "target": "neural_shadow/configs/backbone_v3/training.json",
+    "copy": true,
+    "sha256": "797e00cfe5bb0ac31156cb8fa9a7186b8f4e74aa4c00a88047f0d311d559566f"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v2_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v2_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v2_temporal.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v2_temporal.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_temporal.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_temporal.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_training.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_training.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v7_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v7_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v7_temporal.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v7_temporal.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v7_training.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v7_training.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v8_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v8_protocol.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v9_protocol.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v9_protocol.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/evaluation_independent",
+    "target": "research_archive/migration/capture_diagnostics/evaluation_independent"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_scaling.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_scaling.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_dynamic.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_dynamic.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_scaling.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_scaling.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v6_dynamic.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v6_dynamic.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v9_capture.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v9_capture.json"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v2_resource_probe001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/formal_v2_resource_probe001"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/clear_flags_probe.log",
+    "target": "research_archive/migration/capture_diagnostics/clear_flags_probe.log"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_formal.json",
+    "target": "neural_shadow/configs/backbone_v3/capture_manifest.json",
+    "copy": true,
+    "sha256": "16484ae388759d0eb6f23ff7579d65afd14762a2df30369cb849327902f87b34"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v2_formal.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v2_formal.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v3_formal.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v3_formal.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_smoke2.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_smoke2.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_smoke2.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_smoke2.json"
+  },
+  {
+    "source": "neural_shadow/configs/v14_independent_assets.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/v14_independent_assets.json"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v2_motion_caster001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/formal_v2_motion_caster001"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_v001_retry02",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_v001_retry02"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_Renderer.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_Renderer.asset"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_recipe_probe",
+    "target": "research_archive/migration/capture_diagnostics/capture_recipe_probe"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke002.log",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke002.log"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_sparse_v003",
+    "target": "neural_shadow/models/v3_backbone"
+  },
+  {
+    "source": "neural_shadow/configs/deployment_profile_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/deployment_profile_v1.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v11_test.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v11_test.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v2_pilot.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v2_pilot.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_cases.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_cases.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v4_smoke.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v4_smoke.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_smoke.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_smoke.json"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v2_motion_light001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/formal_v2_motion_light001"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_teacher_calibration002",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_teacher_calibration002"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_RPAsset.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_RPAsset.asset"
+  },
+  {
+    "source": "neural_shadow/configs/formal_evaluation_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/formal_evaluation_v1.json"
+  },
+  {
+    "source": "neural_shadow/configs/optimization_v5_demo.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/optimization_v5_demo.json"
+  },
+  {
+    "source": "neural_shadow/artifacts/independent/capture001",
+    "target": "neural_shadow/datasets/v14/evaluation/independent_assets"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke.log",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke.log"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/clear_flags_probe",
+    "target": "research_archive/migration/capture_diagnostics/clear_flags_probe"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_teacher_weighted004",
+    "target": "neural_shadow/datasets/backbone_v3/teacher_reference"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_diagnostic_probe001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_diagnostic_probe001"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_teacher_weighted003",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_teacher_weighted003"
+  },
+  {
+    "source": "neural_shadow/builds/NeuralShadow_v3_final020",
+    "target": "neural_shadow/releases/v3_player"
+  },
+  {
+    "source": "neural_shadow/requirements-windows-cu132.lock",
+    "target": "research_archive/original_layout/neural_shadow/requirements-windows-cu132.lock"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke002",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke002"
+  },
+  {
+    "source": "neural_shadow/configs/research_baseline.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/research_baseline.json"
+  },
+  {
+    "source": "neural_shadow/configs/model_spatial_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/model_spatial_v1.json"
+  },
+  {
+    "source": "neural_shadow/configs/stage3_static_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/stage3_static_v1.json"
+  },
+  {
+    "source": "output/v14_unity_capture_build_desktop.log",
+    "target": "research_archive/original_layout/output/v14_unity_capture_build_desktop.log"
+  },
+  {
+    "source": "neural_shadow/artifacts/v14/capture_smoke",
+    "target": "research_archive/migration/capture_diagnostics/capture_smoke"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_formal_probe001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_formal_probe001"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_formal_probe002",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_formal_probe002"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_formal_probe003",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_formal_probe003"
+  },
+  {
+    "source": "neural_shadow/releases/neural_shadow_v001",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_v001"
+  },
+  {
+    "source": "output/v14/independent_capture_smoke.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/independent_capture_smoke.log"
+  },
+  {
+    "source": "neural_shadow/configs/evaluation_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/evaluation_v1.json"
+  },
+  {
+    "source": "neural_shadow/configs/export_unity6.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/export_unity6.json"
+  },
+  {
+    "source": "NeuralRendering/Assets/TutorialInfo.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/TutorialInfo.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/NeuralShadow.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/NeuralShadow.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Readme.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Readme.asset.meta"
+  },
+  {
+    "source": "neural_shadow/datasets/v3_diagnostic001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/v3_diagnostic001"
+  },
+  {
+    "source": "neural_shadow/configs/final_model.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/final_model.json"
+  },
+  {
+    "source": "neural_shadow/datasets/temporal_v3_001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/temporal_v3_001"
+  },
+  {
+    "source": "neural_shadow/configs/dataset_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/dataset_v1.json"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v3_001",
+    "target": "neural_shadow/datasets/backbone_v3/formal"
+  },
+  {
+    "source": "neural_shadow/configs/formal_fast_v3",
+    "target": "research_archive/original_layout/neural_shadow/configs/formal_fast_v3"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v2_001",
+    "target": "research_archive/original_layout/neural_shadow/datasets/formal_v2_001"
+  },
+  {
+    "source": "neural_shadow/configs/train_v1.json",
+    "target": "research_archive/original_layout/neural_shadow/configs/train_v1.json"
+  },
+  {
+    "source": "output/v14_pcss_comparison_20261010",
+    "target": "research_archive/original_layout/output/v14_pcss_comparison_20261010"
+  },
+  {
+    "source": "NeuralRendering/Assets/TutorialInfo",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/TutorialInfo"
+  },
+  {
+    "source": "NeuralRendering/Assets/NeuralShadow",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/NeuralShadow"
+  },
+  {
+    "source": "NeuralRendering/Assets/Readme.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Readme.asset"
+  },
+  {
+    "source": "neural_shadow/RunOptimizedDemo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunOptimizedDemo.cmd"
+  },
+  {
+    "source": "output/v14_unity_capture_build.log",
+    "target": "research_archive/original_layout/output/v14_unity_capture_build.log"
+  },
+  {
+    "source": "NeuralRendering/Assets/Scenes.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Scenes.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Editor.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Editor.meta"
+  },
+  {
+    "source": "output/v14/isolated_project_final",
+    "target": "research_archive/migration/build_diagnostics_preserved/isolated_project_final"
+  },
+  {
+    "source": "output/v14_cloudweather/player005",
+    "target": "neural_shadow/releases/v14_cloudweather_player"
+  },
+  {
+    "source": "neural_shadow/research_baselines",
+    "target": "research_archive/original_layout/neural_shadow/research_baselines"
+  },
+  {
+    "source": "neural_shadow/datasets/formal_v1",
+    "target": "research_archive/original_layout/neural_shadow/datasets/formal_v1"
+  },
+  {
+    "source": "neural_shadow/RunDynamicDemo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunDynamicDemo.cmd"
+  },
+  {
+    "source": "output/v14/capture_build002.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/capture_build002.log"
+  },
+  {
+    "source": "output/v14/capture_build003.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/capture_build003.log"
+  },
+  {
+    "source": "output/v14/capture_build004.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/capture_build004.log"
+  },
+  {
+    "source": "neural_shadow/configs/formal_v1",
+    "target": "research_archive/original_layout/neural_shadow/configs/formal_v1"
+  },
+  {
+    "source": "neural_shadow/configs/formal_v2",
+    "target": "research_archive/original_layout/neural_shadow/configs/formal_v2"
+  },
+  {
+    "source": "neural_shadow/datasets/pilot_v1",
+    "target": "research_archive/original_layout/neural_shadow/datasets/pilot_v1"
+  },
+  {
+    "source": "neural_shadow/RunLegacyDemo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunLegacyDemo.cmd"
+  },
+  {
+    "source": "output/v14_performance_20261010",
+    "target": "research_archive/original_layout/output/v14_performance_20261010"
+  },
+  {
+    "source": "RunV14IndependentPrototype.cmd",
+    "target": "research_archive/original_layout/RunV14IndependentPrototype.cmd"
+  },
+  {
+    "source": "output/v14/demo_player002.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_player002.log"
+  },
+  {
+    "source": "output/project_guide_20261008",
+    "target": "research_archive/original_layout/output/project_guide_20261008"
+  },
+  {
+    "source": "NeuralRendering/Assets/Scenes",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Scenes"
+  },
+  {
+    "source": "NeuralRendering/Assets/Editor",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Editor"
+  },
+  {
+    "source": "output/v14/demo_build002.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build002.log"
+  },
+  {
+    "source": "output/v14/demo_build003.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build003.log"
+  },
+  {
+    "source": "output/v14/demo_build004.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build004.log"
+  },
+  {
+    "source": "output/v14/demo_build005.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build005.log"
+  },
+  {
+    "source": "output/v14/demo_build006.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build006.log"
+  },
+  {
+    "source": "neural_shadow/README_v002.md",
+    "target": "research_archive/original_layout/neural_shadow/README_v002.md"
+  },
+  {
+    "source": "neural_shadow/README_v006.md",
+    "target": "research_archive/original_layout/neural_shadow/README_v006.md"
+  },
+  {
+    "source": "output/ta_interview_20261001",
+    "target": "research_archive/original_layout/output/ta_interview_20261001"
+  },
+  {
+    "source": "output/v14/demo002.png.json",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo002.png.json"
+  },
+  {
+    "source": "output/v14/isolated_project",
+    "target": "research_archive/migration/build_diagnostics_preserved/isolated_project"
+  },
+  {
+    "source": "neural_shadow/validation_v3",
+    "target": "research_archive/original_layout/neural_shadow/validation_v3"
+  },
+  {
+    "source": "neural_shadow/RunV2Demo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunV2Demo.cmd"
+  },
+  {
+    "source": "neural_shadow/RunV3Demo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunV3Demo.cmd"
+  },
+  {
+    "source": "output/v14/demo_player.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_player.log"
+  },
+  {
+    "source": "RunV14CompactPrototype.cmd",
+    "target": "research_archive/original_layout/RunV14CompactPrototype.cmd"
+  },
+  {
+    "source": "output/v14/demo_build.log",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_build.log"
+  },
+  {
+    "source": "output/v14/demo_player003",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_player003"
+  },
+  {
+    "source": "output/v14/demo_player005",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo_player005"
+  },
+  {
+    "source": "neural_shadow/integration",
+    "target": "research_archive/original_layout/neural_shadow/integration"
+  },
+  {
+    "source": "neural_shadow/RunDemo.cmd",
+    "target": "research_archive/original_layout/neural_shadow/RunDemo.cmd"
+  },
+  {
+    "source": "output/v14_portability001",
+    "target": "research_archive/original_layout/output/v14_portability001"
+  },
+  {
+    "source": "output/v14/demo.png.json",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo.png.json"
+  },
+  {
+    "source": "output/v14/weights_check",
+    "target": "research_archive/migration/build_diagnostics_preserved/weights_check"
+  },
+  {
+    "source": "neural_shadow/case_study",
+    "target": "research_archive/original_layout/neural_shadow/case_study"
+  },
+  {
+    "source": "neural_shadow/contracts",
+    "target": "research_archive/original_layout/neural_shadow/contracts"
+  },
+  {
+    "source": "neural_shadow/README.md",
+    "target": "research_archive/original_layout/neural_shadow/README.md"
+  },
+  {
+    "source": "neural_shadow/artifacts",
+    "target": "research_archive/original_layout/neural_shadow/artifacts"
+  },
+  {
+    "source": "output/v14_cloudweather",
+    "target": "research_archive/original_layout/output/v14_cloudweather"
+  },
+  {
+    "source": "output/v14/demo002.png",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo002.png"
+  },
+  {
+    "source": "MIGRATION_20261003.txt",
+    "target": "research_archive/original_layout/MIGRATION_20261003.txt"
+  },
+  {
+    "source": "neural_shadow/scripts",
+    "target": "research_archive/original_layout/neural_shadow/scripts"
+  },
+  {
+    "source": "before-nerfstudio.txt",
+    "target": "research_archive/original_layout/before-nerfstudio.txt"
+  },
+  {
+    "source": "RunPCSSComparison.cmd",
+    "target": "research_archive/original_layout/RunPCSSComparison.cmd"
+  },
+  {
+    "source": "neural_shadow/native",
+    "target": "research_archive/original_layout/neural_shadow/native"
+  },
+  {
+    "source": "neural_shadow/builds",
+    "target": "research_archive/original_layout/neural_shadow/builds"
+  },
+  {
+    "source": "tcnn-local-build.log",
+    "target": "research_archive/original_layout/tcnn-local-build.log"
+  },
+  {
+    "source": "output/v14/demo.png",
+    "target": "research_archive/migration/build_diagnostics_preserved/demo.png"
+  },
+  {
+    "source": "neural_shadow/build",
+    "target": "research_archive/migration/generated_packaging/build",
+    "intermediate_path": "neural_shadow/build"
+  },
+  {
+    "source": "neural_shadow/tests",
+    "target": "research_archive/original_layout/neural_shadow/tests"
+  },
+  {
+    "source": "RunV14Prototype.cmd",
+    "target": "research_archive/original_layout/RunV14Prototype.cmd"
+  },
+  {
+    "source": "neural_shadow/docs",
+    "target": "research_archive/original_layout/neural_shadow/docs"
+  },
+  {
+    "source": "ns-constraints.txt",
+    "target": "research_archive/original_layout/ns-constraints.txt"
+  },
+  {
+    "source": "neural_shadow/src",
+    "target": "research_archive/original_layout/neural_shadow/src"
+  },
+  {
+    "source": "neural_shadow/cli",
+    "target": "research_archive/original_layout/neural_shadow/cli"
+  },
+  {
+    "source": "output/playwright",
+    "target": "research_archive/original_layout/output/playwright"
+  },
+  {
+    "source": "output/v14/wheel",
+    "target": "research_archive/migration/build_diagnostics_preserved/wheel"
+  },
+  {
+    "source": "tiny-cuda-nn-src",
+    "target": "research_archive/original_layout/tiny-cuda-nn-src"
+  },
+  {
+    "source": "RunV14Final.cmd",
+    "target": "research_archive/original_layout/RunV14Final.cmd"
+  },
+  {
+    "source": "tcnn-build.log",
+    "target": "research_archive/original_layout/tcnn-build.log"
+  },
+  {
+    "source": "output/docs",
+    "target": "research_archive/original_layout/output/docs"
+  },
+  {
+    "source": "output/pdf",
+    "target": "research_archive/original_layout/output/pdf"
+  },
+  {
+    "source": "tmp",
+    "target": "research_archive/original_layout/tmp"
+  }
+]

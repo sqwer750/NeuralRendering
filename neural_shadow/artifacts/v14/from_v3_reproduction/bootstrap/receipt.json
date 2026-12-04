@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "epochs": 20,
+  "trainable_parameters": 441,
+  "checkpoint": {
+    "path": "neural_shadow\\artifacts\\v14\\from_v3_reproduction\\bootstrap\\final.pt",
+    "sha256": "c1f887505028ed55b2f9bbc737484749da09ad2f5db0fa773682641f0ddef95b"
+  },
+  "registration_sha256": "0927bead210b962e2650724dae2bdf12d2e87504e00d16e568844f29fca98b81",
+  "test_pixel_groups": [],
+  "model_promoted": false
+}

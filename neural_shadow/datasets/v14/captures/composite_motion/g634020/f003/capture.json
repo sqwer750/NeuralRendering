@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634020,
+        "seed": 934038,
+        "family": 2,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 12.0,
+        "layout_id": 634020,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "contact_cluster",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 3,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 282.5269227,
+    "convergence_mse": 0.000004665839255020367,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000004665839255020367
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.875272810459137,
+        "y": 0.36320191621780398,
+        "z": 0.31934601068496706
+    },
+    "camera_position": {
+        "x": -7.5,
+        "y": 6.800000190734863,
+        "z": -8.800000190734864
+    },
+    "camera_rotation": {
+        "x": 0.22244742512702943,
+        "y": 0.33577442169189455,
+        "z": -0.08193299919366837,
+        "w": 0.9116247892379761
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

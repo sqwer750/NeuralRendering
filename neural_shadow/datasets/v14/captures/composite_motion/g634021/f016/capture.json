@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634021,
+        "seed": 934039,
+        "family": 2,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 0,
+        "light_amplitude": 18.0,
+        "layout_id": 634021,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "contact_cluster",
+        "motion": "composite_light",
+        "radius": 3.0,
+        "elevation": 52.0,
+        "azimuth": 12.0,
+        "speed": 1.5499999523162842,
+        "amplitude": 1.2999999523162842
+    },
+    "frame": 16,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 339.75490199999998,
+    "convergence_mse": 9.516863931386895e-7,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 9.516863931386895e-7
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.17824500799179078,
+        "y": 0.49384158849716189,
+        "z": 0.8510870337486267
+    },
+    "camera_position": {
+        "x": -6.988124847412109,
+        "y": 6.922850131988525,
+        "z": -9.041861534118653
+    },
+    "camera_rotation": {
+        "x": 0.23390191793441773,
+        "y": 0.35990360379219057,
+        "z": -0.07950214296579361,
+        "w": 0.899688184261322
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

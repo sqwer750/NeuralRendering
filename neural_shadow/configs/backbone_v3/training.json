@@ -1,0 +1,38 @@
+{
+  "scope": "pre-training candidate registration; no formal test exists yet",
+  "epochs": 60,
+  "batch": 8,
+  "patch": 64,
+  "valid_crop": 5,
+  "lr": 0.001,
+  "patches_per_frame_per_epoch": 2,
+  "patch_pool_per_frame": 8,
+  "configs": [
+    "data",
+    "cosine",
+    "edge",
+    "receptive",
+    "blocker",
+    "combined"
+  ],
+  "shortlist_validation_frames": [
+    0,
+    7
+  ],
+  "finalist_selection": "all 384 validation frames; architecture chosen by mean of three seeds; best validation seed checkpoint exported",
+  "max_formal_runs": 10,
+  "seed_list": [
+    918731,
+    918732,
+    918733
+  ],
+  "teacher_profile": {
+    "samples": 512,
+    "check_samples": 1024,
+    "atlas": 8192,
+    "weighting": "cosine_radiance_ratio_with_uniform_unlit_fallback",
+    "reference_receipt": "v3_reference_audit004/qualification.json"
+  },
+  "diagnosis_driven_change": "Replace wide-channel trial with raw blocker log encoding after 54-case diagnosis showed clipped distances; six-configuration budget unchanged; no formal pixels yet",
+  "aux_model_input": "raw blocker metres, fraction, angular radius radians, receiver mask; model normalizes distance internally"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "odd_83x45",
+    "flip": true,
+    "local": true,
+    "pixels": 18675,
+    "violations": 0,
+    "flagViolations": 0,
+    "maximum": 2.980232238769531e-7,
+    "finalBufferBytes": 0
+}

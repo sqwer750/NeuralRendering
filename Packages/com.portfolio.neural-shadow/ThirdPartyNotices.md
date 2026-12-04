@@ -1,0 +1,1 @@
+NeuralShadowLit.shader, NeuralShadowLitForwardPass.hlsl and NeuralShadowLighting.hlsl are adapted from Unity URP 17.5.0. Original copyright and license apply; see Unity-URP-LICENSE.md. Modifications add the optional V14 main-light shadow receiver and input passes.

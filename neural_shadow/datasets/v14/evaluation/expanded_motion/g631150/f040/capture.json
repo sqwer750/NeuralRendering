@@ -1,0 +1,68 @@
+{
+    "scene": {
+        "id": 631150,
+        "seed": 931295,
+        "family": 5,
+        "tier": 1,
+        "width": 1920,
+        "height": 1080,
+        "frames": 64,
+        "start_frame": 0,
+        "trajectory_frames": 64,
+        "layout_id": 631150,
+        "content_version": 11,
+        "mesh_resource": "V11Meshes/skin_04",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "skin",
+        "motion": "start_stop_restart",
+        "radius": 2.0,
+        "elevation": 45.0,
+        "azimuth": -10.0,
+        "speed": 1.0,
+        "amplitude": 1.0
+    },
+    "frame": 40,
+    "objects": 19,
+    "receiver_count": 2,
+    "elapsed_seconds": 591.9877074,
+    "convergence_mse": 0.000001979061988116164,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 256,
+    "teacher_check_samples": 512,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000007053251563836951
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.000001979061988116164
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.5420648455619812,
+        "y": 0.4213419556617737,
+        "z": 0.7270740866661072
+    },
+    "camera_position": {
+        "x": -4.966992378234863,
+        "y": 5.007616996765137,
+        "z": -6.0126953125
+    },
+    "camera_rotation": {
+        "x": 0.22055844962596894,
+        "y": 0.3321513831615448,
+        "z": -0.07952167838811875,
+        "w": 0.9136223196983337
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

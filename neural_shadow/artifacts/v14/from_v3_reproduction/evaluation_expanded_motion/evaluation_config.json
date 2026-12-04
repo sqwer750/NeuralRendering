@@ -1,0 +1,81 @@
+{
+  "normal_cosine_min": 0.95,
+  "static_flow_threshold_pixels": 0.02,
+  "static_raw_change_threshold": 0.002,
+  "region_quotas": {
+    "receiver": 256,
+    "edge": 256,
+    "moving_edge": 256,
+    "contact": 256,
+    "new_or_invalid": 256
+  },
+  "additional_quality": {
+    "contact_ratio_pcss32_max": 1.03,
+    "contact_ratio_matched_replay_max": 1.03,
+    "real_stop_ratio_matched_replay_max": 1.03,
+    "shadow_change_absolute_min": 0.02,
+    "shadow_change_noise_sigma": 3.0,
+    "shadow_change_min_pixels": 128,
+    "motion_v3_ratio_max": 0.9,
+    "motion_pcss32_ratio_max": 1.03,
+    "motion_noise_multiplier": 3.0,
+    "scope": "Current evaluation reports contact, real stops and noise-aware shadow-change diagnostics. Historical matched-replay comparisons are frozen in models/v14_small/metrics.json; no historical candidate is loaded. Insufficient support is unavailable, never a pass."
+  },
+  "domains": {
+    "base_motion": {
+      "capture": "neural_shadow/datasets/v14/captures/base_validation",
+      "frames": 1920,
+      "sequences": 16,
+      "calibration": "neural_shadow/datasets/v14/evaluation/calibration/base_motion.json",
+      "holds": [],
+      "stops": []
+    },
+    "expanded_motion": {
+      "capture": "neural_shadow/datasets/v14/evaluation/expanded_motion",
+      "frames": 384,
+      "sequences": 6,
+      "calibration": "neural_shadow/datasets/v14/evaluation/calibration/expanded_motion.json",
+      "holds": [
+        [
+          1,
+          7
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          48,
+          63
+        ]
+      ],
+      "stops": [
+        24,
+        48
+      ]
+    },
+    "composite_motion": {
+      "capture": "neural_shadow/datasets/v14/evaluation/composite_motion",
+      "frames": 192,
+      "sequences": 6,
+      "holds": [
+        [
+          1,
+          3
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          24,
+          31
+        ]
+      ],
+      "stops": [
+        12,
+        24
+      ]
+    }
+  }
+}

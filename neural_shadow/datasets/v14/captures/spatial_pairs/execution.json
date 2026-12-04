@@ -1,0 +1,44 @@
+{
+  "completed": true,
+  "profile": "spatial_pairs",
+  "command": [
+    "E:\\NeuralRendering\\output\\v14\\capture_player\\NeuralShadowCapture.exe",
+    "-force-d3d11",
+    "-screen-fullscreen",
+    "0",
+    "-captureCapture",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\captures\\spatial_pairs",
+    "-captureManifest",
+    "E:\\NeuralRendering\\neural_shadow\\configs\\v14\\captures\\spatial_pairs.json",
+    "-captureSplit",
+    "training",
+    "-captureTeacherSamples",
+    "128",
+    "-captureTeacherMaxSamples",
+    "2048",
+    "-logFile",
+    "neural_shadow\\datasets\\v14\\captures\\spatial_pairs.log"
+  ],
+  "manifest_sha256": "3aaee0cc3b4785fe21bd6bb4df648f6b18081445a9ff76174bf02b33881f9b96",
+  "complete": {
+    "frames": 1024,
+    "sequences": 32,
+    "seconds": 1185.4201103
+  },
+  "audit": {
+    "passed": true,
+    "frames": 1024,
+    "receiver_pixels": 734068825,
+    "failures": [],
+    "maximum_teacher_mse": 4.964453238480161e-06,
+    "maximum_normal_length_error": 1.7881393432617188e-07,
+    "geometry_support": "receiver interior, radius 3; receiver edges retained in input data",
+    "boundary_observations": 32400305,
+    "manifest_sha256": "3aaee0cc3b4785fe21bd6bb4df648f6b18081445a9ff76174bf02b33881f9b96",
+    "scope": "Numerical scheduling/reference/geometry sanity; CPU projection source evidence retained separately",
+    "test_pixel_groups": []
+  },
+  "limited": false,
+  "capture_render_settings_sha256": "5e25b038c70ec123105f70d9c6ee8e7e6c077fd478371986fe9cf6e3830b80e8",
+  "player_sha256": "6456584d36a1ed8f5a4662a524f11bf1da4c580870aa6257e4cf086300f4f615"
+}

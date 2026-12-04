@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "model": {
+    "passed": true,
+    "model_id": "composite_quality_small_s934702",
+    "parameters": 602
+  },
+  "sources": {
+    "passed": true,
+    "modules": 38,
+    "failures": []
+  },
+  "environment": {
+    "passed": true,
+    "python": "3.13.14",
+    "packages": {
+      "numpy": "2.5.2",
+      "torch": "2.13.0+cu132"
+    }
+  },
+  "package_files": 57,
+  "archive_independence": true,
+  "from_v3": true,
+  "query_reconstruction": true,
+  "metric_parity": true
+}

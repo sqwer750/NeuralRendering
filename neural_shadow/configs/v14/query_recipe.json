@@ -1,0 +1,54 @@
+{
+  "normal_cosine_min": 0.95,
+  "static_flow_threshold_pixels": 0.02,
+  "static_raw_change_threshold": 0.002,
+  "region_quotas": {
+    "receiver": 256,
+    "edge": 256,
+    "moving_edge": 256,
+    "contact": 256,
+    "new_or_invalid": 256
+  },
+  "domains": [
+    {
+      "name": "spatial_anchor",
+      "capture": "neural_shadow/datasets/v14/captures/spatial_pairs",
+      "seed": 930701,
+      "seed_mode": "global",
+      "sampling": "spatial_pair",
+      "shared_stream": "base_curriculum"
+    },
+    {
+      "name": "base_motion",
+      "capture": "neural_shadow/datasets/v14/captures/bootstrap_motion",
+      "seed": 930701,
+      "seed_mode": "global",
+      "sampling": "consecutive",
+      "shared_stream": "base_curriculum"
+    },
+    {
+      "name": "expanded_motion",
+      "capture": "neural_shadow/datasets/v14/captures/expanded_motion",
+      "seed": 931701,
+      "seed_mode": "global",
+      "sampling": "consecutive",
+      "shared_stream": null
+    },
+    {
+      "name": "hard_motion",
+      "capture": "neural_shadow/datasets/v14/captures/hard_motion",
+      "seed": 932701,
+      "seed_mode": "per_sequence",
+      "sampling": "consecutive",
+      "shared_stream": null
+    },
+    {
+      "name": "composite_motion",
+      "capture": "neural_shadow/datasets/v14/captures/composite_motion",
+      "seed": 934701,
+      "seed_mode": "per_sequence",
+      "sampling": "consecutive",
+      "shared_stream": null
+    }
+  ]
+}

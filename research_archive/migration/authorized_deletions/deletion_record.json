@@ -1,0 +1,113 @@
+{
+  "schema": "neural-shadow authorized-deletions v1",
+  "generated_at": "2026-11-26T11:44:00+09:00",
+  "authority": "用户指示：2026-11-25 仅删除 B 档；2026-11-26 仅删除 C 档",
+  "baseline": {
+    "description": "迁移时逐文件校验结果（retention_verification.json 原始字段）",
+    "verified_at": "2026-11-17",
+    "checked": 95946,
+    "bytes": 34510599485
+  },
+  "current_state": {
+    "verified_at": "2026-11-26",
+    "inventory_entries": 94798,
+    "inventory_bytes": 30743410893,
+    "missing_entries": 0,
+    "missing_bytes": 0,
+    "method": "对照当前磁盘逐条核对 inventory.jsonl 的 retained_path 是否存在（2026-11-26 实测）：缺失 1148 条且全部对应 C 档删除，其余 94798 条全部存在"
+  },
+  "deletions": [
+    {
+      "id": "B_20261125",
+      "date": "2026-11-25",
+      "reason": "存储瘦身：三份与主线 100% 重复的隔离发布校验工程副本",
+      "verified_before_delete": "副本中 121 个大于 64KB 的文件（每份 3.53 GiB）SHA-256 与主线同路径文件逐字节一致，0 不一致、0 缺失；113 个与主线同名但内容不同的旧版源码另存于 B_20261125/unique_sources/",
+      "inventory_entries_affected": 0,
+      "files": 797,
+      "bytes": 11372211388,
+      "paths": [
+        {
+          "path": "output/v14/isolated_project_release_check",
+          "files": 266,
+          "bytes": 3790739808
+        },
+        {
+          "path": "research_archive/migration/build_diagnostics_preserved/isolated_project",
+          "files": 265,
+          "bytes": 3790733415
+        },
+        {
+          "path": "research_archive/migration/build_diagnostics_preserved/isolated_project_final",
+          "files": 266,
+          "bytes": 3790738165
+        }
+      ],
+      "record": "B_20261125/manifest.csv, B_20261125/unique_sources/"
+    },
+    {
+      "id": "C_20261126",
+      "date": "2026-11-26",
+      "reason": "存储瘦身：旧 Unity Player 构建与失败/被取代构建",
+      "inventory_entries_affected": 1148,
+      "inventory_bytes_affected": 3767188592,
+      "files": 3974,
+      "bytes": 5390412477,
+      "paths": [
+        {
+          "path": "research_archive/original_layout/output/v14_pcss_comparison_20261010",
+          "files": 764,
+          "bytes": 2530120649,
+          "inventory_entries_affected": 764
+        },
+        {
+          "path": "research_archive/original_layout/output/v14_performance_20261010",
+          "files": 384,
+          "bytes": 1237067943,
+          "inventory_entries_affected": 384
+        },
+        {
+          "path": "research_archive/migration/build_diagnostics_preserved/demo_player003",
+          "files": 308,
+          "bytes": 199186535,
+          "inventory_entries_affected": 0
+        },
+        {
+          "path": "research_archive/migration/build_diagnostics_preserved/demo_player005",
+          "files": 309,
+          "bytes": 199363523,
+          "inventory_entries_affected": 0
+        },
+        {
+          "path": "research_archive/migration/failed_builds",
+          "files": 1238,
+          "bytes": 682633905,
+          "inventory_entries_affected": 0
+        },
+        {
+          "path": "research_archive/migration/superseded_builds",
+          "files": 971,
+          "bytes": 542039922,
+          "inventory_entries_affected": 0
+        }
+      ],
+      "record": "C_20261126/manifest.csv, C_20261126/inventory_C1_C2_subset.jsonl, C_20261126/impact_note.txt",
+      "note": "受影响的 1148 条 inventory 条目全部位于 original_layout/output/v14_pcss_comparison_20261010 与 v14_performance_20261010 之下；demo_player003/005、failed_builds、superseded_builds 不在迁移前载荷清单内。受影响条目的原始 path/bytes/sha256 见 inventory_C1_C2_subset.jsonl。"
+    }
+  ],
+  "repository_size_gib": {
+    "at_analysis_start_20261125": 83.388,
+    "after_b_20261125": 72.797,
+    "after_c_20261126": 67.778,
+    "reclaimed": 15.61,
+    "unit": "GiB (1024^3)，由递归统计文件字节数得出"
+  },
+  "mapping_files_note": {
+    "files": [
+      "research_archive/path_map.json",
+      "research_archive/migration/final_diagnostics_moves.json",
+      "research_archive/migration/remaining_moves.json"
+    ],
+    "note": "这些是迁移时的路径回执（source→target 移动记录），保留原样不改写。其中 target 指向 v14_pcss_comparison_20261010、v14_performance_20261010、demo_player003/005、isolated_project{,_final} 的条目，其目标已于上述日期按用户指示删除，属历史记录而非当前存在性声明。"
+  },
+  "verifier_note": "research_archive/migration/tools/verify_retention.py 不含授权删除的排除逻辑。重新运行它会把 C 档的 1148 条报告为 missing（passed=false），并整体重写 retention_verification.json、inventory.jsonl 与 path_map.json。若要重新验证当前保留状态，应先让该脚本读取本记录并把这些条目计为 authorized_deleted。"
+}

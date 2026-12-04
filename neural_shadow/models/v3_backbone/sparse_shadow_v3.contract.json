@@ -1,0 +1,15 @@
+{
+  "schema_version": 3,
+  "scope": "validation-frozen v3 research candidate; qualification pending",
+  "spatial_channels": "shadow,depth_div100,normal_oct_x,normal_oct_y",
+  "aux_channels": "blocker_metres,blocker_fraction,radius_radians,receiver_mask",
+  "light_channels": "view_x,view_y,view_z,radius_radians",
+  "image_origin": "top_left",
+  "model_sha256": "e57d11cf496846c59e637f3c533a495f1a78002d41532ec74c891ed08e273c11",
+  "selected_run": "receptive_seed918732",
+  "checkpoint_sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+  "width": 4,
+  "dilation": 2,
+  "cosine": false,
+  "log_blocker": false
+}

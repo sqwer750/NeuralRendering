@@ -1,0 +1,8 @@
+{
+    "complete": true,
+    "limited": true,
+    "frames": 3,
+    "cases": 1,
+    "unconverged": 0,
+    "scope": "Current UPM inference with a separate numerical teacher camera; capture completion is not a quality pass"
+}

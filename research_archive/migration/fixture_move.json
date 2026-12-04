@@ -1,0 +1,6 @@
+[
+  {
+    "source": "neural_shadow/artifacts/runtime/v14_gpu_fixtures001",
+    "target": "neural_shadow/datasets/v14/gpu_fixtures"
+  }
+]

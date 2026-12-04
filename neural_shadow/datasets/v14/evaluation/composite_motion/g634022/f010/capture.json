@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634022,
+        "seed": 934040,
+        "family": 2,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 1,
+        "light_amplitude": 15.0,
+        "layout_id": 634022,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "contact_cluster",
+        "motion": "composite_light",
+        "radius": 2.25,
+        "elevation": 40.0,
+        "azimuth": -18.0,
+        "speed": 1.2000000476837159,
+        "amplitude": 1.149999976158142
+    },
+    "frame": 10,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 163.5891294,
+    "convergence_mse": 0.000002556455320098489,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000002556455320098489
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.5361826419830322,
+        "y": 0.38612815737724306,
+        "z": 0.7506085634231567
+    },
+    "camera_position": {
+        "x": -6.94970703125,
+        "y": 6.932070732116699,
+        "z": -9.115988731384278
+    },
+    "camera_rotation": {
+        "x": 0.23631548881530763,
+        "y": 0.3650743365287781,
+        "z": -0.07903698831796646,
+        "w": 0.8970111608505249
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

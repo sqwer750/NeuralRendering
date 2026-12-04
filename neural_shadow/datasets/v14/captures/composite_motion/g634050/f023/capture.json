@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634050,
+        "seed": 934095,
+        "family": 5,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 12.0,
+        "layout_id": 634050,
+        "content_version": 14,
+        "mesh_resource": "V14Meshes/skin_00",
+        "sample_frames": [],
+        "split": "training",
+        "category": "skin",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 23,
+    "objects": 22,
+    "receiver_count": 2,
+    "elapsed_seconds": 688.3861686,
+    "convergence_mse": 0.0000015331835443978076,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.0000015331835443978076
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.8987123370170593,
+        "y": 0.37674301862716677,
+        "z": 0.22445696592330934
+    },
+    "camera_position": {
+        "x": -5.349999904632568,
+        "y": 4.915999889373779,
+        "z": -6.146999835968018
+    },
+    "camera_rotation": {
+        "x": 0.20998050272464753,
+        "y": 0.3092726767063141,
+        "z": -0.08234678208827973,
+        "w": 0.9238385558128357
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

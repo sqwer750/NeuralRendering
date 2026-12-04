@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "model_id": "composite_quality_small_s934702",
+  "bootstrap_features": 16,
+  "fusion_features": 17,
+  "spatial_head_features": 8,
+  "candidate_shadows": 8,
+  "conditional_classic_candidate": 1,
+  "query_fields": ["x", "bases", "active", "reactive", "classic"],
+  "paired_prefixes": ["previous_", "held_", "reset_"],
+  "previous_footprint_samples": 4,
+  "maximum_residual": 0.1,
+  "local_classic_floor": 0.75,
+  "history": "Previous raw inputs, V3 features and geometry; never the previous final output",
+  "capture_layout": "Top-left row-major float32; lossless gzip/byte-plane/NSX1 storage",
+  "backbone": "Frozen V3; capture hidden storage explicitly recorded; deployment defaults FP32",
+  "training_splits": ["training"],
+  "evaluation_splits": ["validation", "regression"],
+  "sealed_test_access": false
+}

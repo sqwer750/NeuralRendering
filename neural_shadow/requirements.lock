@@ -1,0 +1,6 @@
+# Windows Python 3.13.14; CUDA 13.2 PyTorch wheel source required.
+numpy==2.5.2
+torch==2.13.0+cu132
+onnx==1.22.0
+onnxruntime-gpu==1.29.0
+setuptools==84.0.0

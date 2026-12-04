@@ -1,0 +1,70 @@
+{
+    "scene": {
+        "id": 634011,
+        "seed": 934020,
+        "family": 1,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 18.0,
+        "layout_id": 634011,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "lattice",
+        "motion": "composite_light",
+        "radius": 3.0,
+        "elevation": 52.0,
+        "azimuth": 12.0,
+        "speed": 1.5499999523162842,
+        "amplitude": 1.2999999523162842
+    },
+    "frame": 18,
+    "objects": 65,
+    "receiver_count": 5,
+    "elapsed_seconds": 232.7017047,
+    "convergence_mse": 0.0000033723843928489769,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 256,
+    "teacher_check_samples": 512,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.00001540055080714143
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.0000033723843928489769
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.18174812197685243,
+        "y": 0.49209171533584597,
+        "z": 0.8513597846031189
+    },
+    "camera_position": {
+        "x": -7.005390644073486,
+        "y": 6.91870641708374,
+        "z": -9.0258207321167
+    },
+    "camera_rotation": {
+        "x": 0.23352204263210298,
+        "y": 0.359092652797699,
+        "z": -0.07957688719034195,
+        "w": 0.9001041650772095
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

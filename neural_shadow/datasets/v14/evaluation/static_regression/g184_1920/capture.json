@@ -1,0 +1,40 @@
+{
+    "scene": {
+        "id": 184,
+        "seed": 0,
+        "family": 0,
+        "tier": 0,
+        "width": 1920,
+        "height": 1080,
+        "split": "validation",
+        "category": "legacy",
+        "legacy": {
+            "group": 184,
+            "source_group": 2,
+            "seed": 20188867,
+            "family": 2,
+            "width": 960,
+            "height": 540,
+            "frames": 1,
+            "split": "validation",
+            "category": "cascade",
+            "motion": "static",
+            "elevation": 60.4710693359375,
+            "azimuth": 19.74294090270996,
+            "radius": 1.3938114643096924,
+            "native": false,
+            "reference": false
+        },
+        "radius": 1.3938114643096924,
+        "elevation": 60.4710693359375,
+        "azimuth": 19.74294090270996
+    },
+    "objects": 22,
+    "triangles": 5804,
+    "teacher_samples": 512,
+    "teacher_check_samples": 1024,
+    "shadow_distance": 50.0,
+    "low8_network_skipped": true,
+    "low32_network_skipped": true,
+    "all_neural_scheduled": true
+}

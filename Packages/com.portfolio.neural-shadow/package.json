@@ -1,0 +1,12 @@
+{
+  "name": "com.portfolio.neural-shadow",
+  "version": "1.0.0",
+  "displayName": "Neural Shadow V14",
+  "description": "Frozen V14 scene shadows with native cascaded shadow fallback.",
+  "unity": "6000.5",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.5.0",
+    "com.unity.modules.terrain": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  }
+}

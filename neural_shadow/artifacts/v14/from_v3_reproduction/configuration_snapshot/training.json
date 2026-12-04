@@ -1,0 +1,27 @@
+{
+  "learning_rate": 0.0005,
+  "minimum_learning_rate": 5e-05,
+  "gradient_clip": 1.0,
+  "loss_weights": {
+    "temporal": 1.0,
+    "stop": 1.0,
+    "static": 1.0
+  },
+  "static_quality_ratio": 1.01,
+  "checkpoints_every": 200,
+  "extra_queries": 877,
+  "extra_loss_weight": 0.09670305436101004,
+  "schema": 1,
+  "id": "composite_quality_small_s934702",
+  "seed": 934702,
+  "updates": 5600,
+  "maximum_residual": 0.1,
+  "initial_checkpoint": "neural_shadow/artifacts/v14/bootstrap/final.pt",
+  "query_manifest": "neural_shadow/datasets/v14/queries/manifest.json",
+  "base_counts": {
+    "spatial_anchor": 4681,
+    "base_motion": 1756,
+    "expanded_motion": 1755,
+    "hard_motion": 877
+  }
+}

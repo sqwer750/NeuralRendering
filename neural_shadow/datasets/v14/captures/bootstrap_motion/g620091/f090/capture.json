@@ -1,0 +1,82 @@
+{
+    "scene": {
+        "id": 620091,
+        "seed": 926721,
+        "family": 1,
+        "tier": 0,
+        "width": 1920,
+        "height": 1080,
+        "frames": 16,
+        "start_frame": 0,
+        "trajectory_frames": 120,
+        "profile": 0,
+        "light_amplitude": 10.0,
+        "layout_id": 62009,
+        "content_version": 0,
+        "mesh_resource": "",
+        "sample_frames": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+        ],
+        "split": "training",
+        "category": "architecture",
+        "motion": "camera_receiver",
+        "radius": 1.5,
+        "elevation": 45.0,
+        "azimuth": -30.0,
+        "speed": 1.0299999713897706,
+        "amplitude": 0.4699999988079071
+    },
+    "frame": 90,
+    "objects": 81,
+    "receiver_count": 17,
+    "elapsed_seconds": 248.6692163,
+    "convergence_mse": 0.000002411784268044716,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000002411784268044716
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.6924208402633667,
+        "y": 0.5771449208259583,
+        "z": 0.43296319246292117
+    },
+    "camera_position": {
+        "x": -11.82765007019043,
+        "y": 8.326873779296875,
+        "z": -10.537199974060059
+    },
+    "camera_rotation": {
+        "x": 0.20072178542613984,
+        "y": 0.39912334084510805,
+        "z": -0.09000232815742493,
+        "w": 0.8901184797286987
+    },
+    "compression_workers": 4,
+    "reference_sampling": "uniform projected disk",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

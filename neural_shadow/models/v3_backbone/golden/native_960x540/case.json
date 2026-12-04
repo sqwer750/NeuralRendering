@@ -1,0 +1,8 @@
+{
+  "width": 960,
+  "height": 540,
+  "origin": "top_left",
+  "layout": "NCHW",
+  "atol": 0.0001,
+  "rtol": 0.001
+}

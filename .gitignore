@@ -1,0 +1,95 @@
+# ============================================================================
+# NeuralRendering / Neural Shadow
+# Publish-oriented ignore policy:
+#   - source, configs, docs, manifests, receipts and small model assets: tracked
+#   - datasets, player builds, capture payloads and local environments: ignored
+# ============================================================================
+
+# --- Local environments and caches ---
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Local scratch / build outputs ---
+/tmp/
+/output/
+.playwright-cli/
+neural_shadow/build/
+neural_shadow/builds/
+.dsh-*
+
+# --- Neural Shadow numerical payloads (manifests and receipts stay visible) ---
+neural_shadow/datasets/**/*.f32*
+neural_shadow/datasets/**/*.gz
+neural_shadow/datasets/**/*.pt
+neural_shadow/datasets/**/*.pth
+neural_shadow/datasets/**/*.bytes
+neural_shadow/datasets/**/*.npy
+neural_shadow/datasets/**/*.npz
+neural_shadow/datasets/**/*.png
+neural_shadow/datasets/**/*.log
+
+neural_shadow/artifacts/**/*.gz
+neural_shadow/artifacts/**/*.pt
+neural_shadow/artifacts/**/*.pth
+neural_shadow/artifacts/**/*.onnx
+neural_shadow/artifacts/**/*.bytes
+neural_shadow/artifacts/**/*.npy
+neural_shadow/artifacts/**/*.f32*
+neural_shadow/artifacts/**/*.log
+neural_shadow/artifacts/**/source_snapshot/
+
+# --- Player builds: only the current UPM package delivery is tracked ---
+neural_shadow/releases/**
+!neural_shadow/releases/v14_current/
+!neural_shadow/releases/v14_current/**
+
+# --- Research archive: bulk payloads stay local, metadata/receipts tracked ---
+research_archive/original_layout/
+research_archive/pre_refactor_sources/
+research_archive/migration/capture_diagnostics/
+research_archive/migration/failed_captures/
+research_archive/migration/failed_builds/
+research_archive/migration/superseded_builds/
+research_archive/migration/build_diagnostics_preserved/
+research_archive/migration/independent_capture_id_probe/
+research_archive/migration/generated_packaging/
+research_archive/migration/tmp_final/
+research_archive/migration/isolated_project*/
+research_archive/migration/synthetic_reference.pt
+research_archive/inventory.jsonl
+research_archive/migration/before_inventory.jsonl
+research_archive/migration/after_git_status.txt
+
+# --- Unity project: rebuildable / generated state ---
+NeuralRendering/[Ll]ibrary/
+NeuralRendering/[Tt]emp/
+NeuralRendering/[Oo]bj/
+NeuralRendering/[Ll]ogs/
+NeuralRendering/[Uu]ser[Ss]ettings/
+NeuralRendering/[Mm]emoryCaptures/
+NeuralRendering/[Rr]ecordings/
+NeuralRendering/[Bb]uild/
+NeuralRendering/[Bb]uilds/
+NeuralRendering/.vs/
+NeuralRendering/.idea/
+NeuralRendering/*.csproj
+NeuralRendering/*.sln
+NeuralRendering/*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# --- OS / editor transient files ---
+.DS_Store
+Thumbs.db
+*.swp

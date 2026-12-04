@@ -1,0 +1,66 @@
+{
+    "scene": {
+        "id": 620210,
+        "seed": 926825,
+        "family": 2,
+        "tier": 0,
+        "width": 1920,
+        "height": 1080,
+        "frames": 4,
+        "start_frame": 0,
+        "trajectory_frames": 120,
+        "layout_id": 62021,
+        "mesh_resource": "",
+        "sample_frames": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "split": "validation",
+        "category": "steps_curve",
+        "motion": "camera_receiver",
+        "radius": 1.5,
+        "elevation": 45.0,
+        "azimuth": -30.0,
+        "speed": 0.0,
+        "amplitude": 0.550000011920929
+    },
+    "frame": 3,
+    "objects": 73,
+    "receiver_count": 41,
+    "elapsed_seconds": 58.2628917,
+    "convergence_mse": 0.000003705694259897126,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000003705694259897126
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.6916875839233398,
+        "y": 0.563514232635498,
+        "z": 0.4516857862472534
+    },
+    "camera_position": {
+        "x": -9.980000495910645,
+        "y": 7.185600757598877,
+        "z": -8.982000350952149
+    },
+    "camera_rotation": {
+        "x": 0.21310386061668397,
+        "y": 0.39561349153518679,
+        "z": -0.0949084460735321,
+        "w": 0.8882956504821777
+    },
+    "compression_workers": 4,
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

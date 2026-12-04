@@ -1,0 +1,68 @@
+{
+    "scene": {
+        "id": 631140,
+        "seed": 931276,
+        "family": 4,
+        "tier": 1,
+        "width": 1920,
+        "height": 1080,
+        "frames": 64,
+        "start_frame": 0,
+        "trajectory_frames": 64,
+        "layout_id": 631140,
+        "content_version": 11,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "curved_mix",
+        "motion": "start_stop_restart",
+        "radius": 2.0,
+        "elevation": 45.0,
+        "azimuth": -10.0,
+        "speed": 1.0,
+        "amplitude": 1.0
+    },
+    "frame": 32,
+    "objects": 27,
+    "receiver_count": 14,
+    "elapsed_seconds": 461.8016882,
+    "convergence_mse": 0.0000017971060294124306,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 256,
+    "teacher_check_samples": 512,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000005923250985273734
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.0000017971060294124306
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.5817137360572815,
+        "y": 0.42020487785339358,
+        "z": 0.6964459419250488
+    },
+    "camera_position": {
+        "x": -6.861679553985596,
+        "y": 6.947304725646973,
+        "z": -9.04550838470459
+    },
+    "camera_rotation": {
+        "x": 0.22448013722896577,
+        "y": 0.35909831523895266,
+        "z": -0.07618753612041474,
+        "w": 0.9026919007301331
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

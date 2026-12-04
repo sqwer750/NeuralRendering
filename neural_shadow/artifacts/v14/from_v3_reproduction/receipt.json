@@ -1,0 +1,60 @@
+{
+  "completed": true,
+  "stages": {
+    "bootstrap": {
+      "completed": true,
+      "epochs": 20,
+      "trainable_parameters": 441,
+      "checkpoint": {
+        "path": "neural_shadow\\artifacts\\v14\\from_v3_reproduction\\bootstrap\\final.pt",
+        "sha256": "c1f887505028ed55b2f9bbc737484749da09ad2f5db0fa773682641f0ddef95b"
+      },
+      "registration_sha256": "0927bead210b962e2650724dae2bdf12d2e87504e00d16e568844f29fca98b81",
+      "test_pixel_groups": [],
+      "model_promoted": false
+    },
+    "final_training": {
+      "completed": true,
+      "stage": "final_fusion",
+      "updates": 5600,
+      "seed": 934702,
+      "trainable_parameters": 602,
+      "checkpoint": {
+        "path": "neural_shadow\\artifacts\\v14\\from_v3_reproduction\\training\\final.pt",
+        "sha256": "9c38579a3501f3bfda870d0137813a6d621b587b8ab8641f284587c11a600c07"
+      },
+      "registration_sha256": "af84660b19220ca6c7a1359de59f028ab48fe5a76dc611c8dd55bf64f558c34e",
+      "test_pixel_groups": [],
+      "model_promoted": false
+    },
+    "evaluation_composite_motion": {
+      "completed": true,
+      "frames": 192
+    },
+    "evaluation_expanded_motion": {
+      "completed": true,
+      "frames": 384
+    },
+    "evaluation_static_regression": {
+      "completed": true,
+      "frames": 12
+    },
+    "evaluation_static_native": {
+      "completed": true,
+      "frames": 64
+    },
+    "export": {
+      "path": "neural_shadow\\artifacts\\v14\\from_v3_reproduction\\export\\V14RuntimeWeights.hlsl",
+      "sha256": "48324c340166caeedb26f00947029b79c758ac8fd7c6ed71e759de2604829b70",
+      "checkpoint_sha256": "9c38579a3501f3bfda870d0137813a6d621b587b8ab8641f284587c11a600c07"
+    }
+  },
+  "initialization": "Fresh temporal head trained with frozen V3 features",
+  "selected_model_changed": false,
+  "model_promoted": false,
+  "unavailable_regressions": [
+    "Base dynamic raw capture needs recapture",
+    "Original independent-asset numerical buffers were absent"
+  ],
+  "test_pixel_groups": []
+}

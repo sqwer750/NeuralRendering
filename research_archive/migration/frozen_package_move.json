@@ -1,0 +1,12 @@
+[
+  {
+    "source": "neural_shadow/releases/neural_shadow_v14_unity_1.0.0",
+    "target": "research_archive/original_layout/neural_shadow/releases/neural_shadow_v14_unity_1.0.0",
+    "intermediate_path": "neural_shadow/releases/v14_unity_frozen"
+  },
+  {
+    "source": "neural_shadow/build",
+    "target": "research_archive/migration/generated_packaging/build",
+    "intermediate_path": "neural_shadow/build"
+  }
+]

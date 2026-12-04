@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "sequence": 634000,
+  "queries": 1280,
+  "fields": 31,
+  "different_fields": [],
+  "reference_shard_sha256": "abfcf874dc5f779b9514aa035db70a3cabbfbdfc34db95e348cd362807416c5d",
+  "scope": "Raw three-frame query reconstruction against retained original tensor shard; no historical imports"
+}

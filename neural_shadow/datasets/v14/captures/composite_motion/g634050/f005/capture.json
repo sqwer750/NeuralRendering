@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634050,
+        "seed": 934095,
+        "family": 5,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 12.0,
+        "layout_id": 634050,
+        "content_version": 14,
+        "mesh_resource": "V14Meshes/skin_00",
+        "sample_frames": [],
+        "split": "training",
+        "category": "skin",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 5,
+    "objects": 22,
+    "receiver_count": 2,
+    "elapsed_seconds": 656.9789827999999,
+    "convergence_mse": 0.000001760080058071693,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000001760080058071693
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.8712367415428162,
+        "y": 0.3590182065963745,
+        "z": 0.33474254608154299
+    },
+    "camera_position": {
+        "x": -4.96875,
+        "y": 5.007500171661377,
+        "z": -6.001172065734863
+    },
+    "camera_rotation": {
+        "x": 0.2213732749223709,
+        "y": 0.3328648507595062,
+        "z": -0.07960603386163712,
+        "w": 0.913158118724823
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

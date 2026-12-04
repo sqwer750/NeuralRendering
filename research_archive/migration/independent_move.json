@@ -1,0 +1,6 @@
+[
+  {
+    "source": "neural_shadow/artifacts/independent/capture001",
+    "target": "neural_shadow/datasets/v14/evaluation/independent_assets"
+  }
+]

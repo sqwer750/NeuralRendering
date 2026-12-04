@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "sequences": [
+    {
+      "id": 631100,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 2.124171697465356e-06,
+          "absolute_floor": 6.372515092396068e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 3.1678884557444386e-05,
+          "absolute_floor": 9.503665367233316e-05,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 6.942736546332737e-06,
+          "absolute_floor": 2.0828209638998213e-05,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 5.904440842574894e-05,
+          "absolute_floor": 0.00017713322527724683,
+          "near_zero": false
+        }
+      }
+    },
+    {
+      "id": 631110,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 2.4812350635977587e-06,
+          "absolute_floor": 7.443705190793276e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 4.803917112531155e-05,
+          "absolute_floor": 0.00014411751337593465,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 8.692635054605844e-06,
+          "absolute_floor": 2.607790516381753e-05,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 4.990319749324807e-05,
+          "absolute_floor": 0.0001497095924797442,
+          "near_zero": false
+        }
+      }
+    },
+    {
+      "id": 631120,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 9.448490107975461e-07,
+          "absolute_floor": 2.834547032392638e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 8.390227469272474e-05,
+          "absolute_floor": 0.0002517068240781742,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 5.934432289596439e-06,
+          "absolute_floor": 1.7803296868789316e-05,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 0.0002400990315671489,
+          "absolute_floor": 0.0007202970947014467,
+          "near_zero": false
+        }
+      }
+    },
+    {
+      "id": 631130,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 2.743223995873846e-06,
+          "absolute_floor": 8.229671987621539e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 3.707924135890297e-05,
+          "absolute_floor": 0.00011123772407670892,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 1.0727128022078067e-05,
+          "absolute_floor": 3.21813840662342e-05,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 6.433740649170215e-05,
+          "absolute_floor": 0.00019301221947510644,
+          "near_zero": false
+        }
+      }
+    },
+    {
+      "id": 631140,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 2.5805192828332072e-06,
+          "absolute_floor": 7.741557848499622e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 5.8263566423756675e-05,
+          "absolute_floor": 0.00017479069927127004,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 1.8615621530825386e-05,
+          "absolute_floor": 5.584686459247616e-05,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 0.0001421432481174288,
+          "absolute_floor": 0.0004264297443522864,
+          "near_zero": false
+        }
+      }
+    },
+    {
+      "id": 631150,
+      "regions": {
+        "receiver": {
+          "reference_delta_mse": 1.4294331105854426e-06,
+          "absolute_floor": 4.288299331756328e-06,
+          "near_zero": false
+        },
+        "edge": {
+          "reference_delta_mse": 2.5496793504212968e-05,
+          "absolute_floor": 7.64903805126389e-05,
+          "near_zero": false
+        },
+        "moving": {
+          "reference_delta_mse": 2.7071017867433894e-06,
+          "absolute_floor": 8.121305360230168e-06,
+          "near_zero": false
+        },
+        "moving_edge": {
+          "reference_delta_mse": 1.9995779826583693e-05,
+          "absolute_floor": 5.998733947975108e-05,
+          "near_zero": false
+        }
+      }
+    }
+  ],
+  "test_pixel_groups": [],
+  "scope": "Complete new development reference/V3/PCSS32 noise, frozen before optimization"
+}

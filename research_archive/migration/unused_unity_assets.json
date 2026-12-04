@@ -1,0 +1,50 @@
+[
+  {
+    "source": "NeuralRendering/Assets/Readme.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Readme.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Readme.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Readme.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_RPAsset.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_RPAsset.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_RPAsset.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_RPAsset.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_Renderer.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_Renderer.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/PC_Renderer.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/PC_Renderer.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_RPAsset.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_RPAsset.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_RPAsset.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_RPAsset.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_Renderer.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_Renderer.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/Mobile_Renderer.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/Mobile_Renderer.asset.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/SampleSceneProfile.asset",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/SampleSceneProfile.asset"
+  },
+  {
+    "source": "NeuralRendering/Assets/Settings/SampleSceneProfile.asset.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Settings/SampleSceneProfile.asset.meta"
+  }
+]

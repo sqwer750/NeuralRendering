@@ -1,0 +1,17 @@
+{
+  "candidate_sha256": "9c38579a3501f3bfda870d0137813a6d621b587b8ab8641f284587c11a600c07",
+  "reference_sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508",
+  "parameters": 602,
+  "tensors_equal": true,
+  "maximum_absolute_difference": 0.0,
+  "per_tensor": {
+    "layers.0.weight": 0.0,
+    "layers.0.bias": 0.0,
+    "layers.2.weight": 0.0,
+    "layers.2.bias": 0.0,
+    "spatial_head.0.weight": 0.0,
+    "spatial_head.0.bias": 0.0,
+    "spatial_head.2.weight": 0.0,
+    "spatial_head.2.bias": 0.0
+  }
+}

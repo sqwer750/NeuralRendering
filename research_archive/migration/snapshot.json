@@ -1,0 +1,19 @@
+{
+  "files": 95989,
+  "bytes": 34512179515,
+  "source_snapshot": "research_archive\\pre_refactor_sources",
+  "excludes": [
+    ".git",
+    ".playwright-cli",
+    ".pytest_cache",
+    ".venv",
+    "Library",
+    "Logs",
+    "Temp",
+    "__pycache__",
+    "obj",
+    "research_archive",
+    "tiny-cuda-nn-src"
+  ],
+  "seconds": 341.8371029000009
+}

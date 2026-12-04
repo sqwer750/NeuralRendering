@@ -1,0 +1,12 @@
+{
+  "name": "NeuralShadow.Current.Editor",
+  "references": [
+    "NeuralShadow.Capture",
+    "NeuralShadow.V14.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

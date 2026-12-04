@@ -1,0 +1,31 @@
+#pragma kernel Accumulate
+#pragma kernel Resolve
+Texture2D<float4> _Sample, _Guide;
+RWTexture2D<float> _Sum, _Denominator, _UniformSum;
+int2 _Size;
+int _SampleIndex, _CosineWeighted, _SampleCount;
+float3 _DirectionVS;
+float _SampleImportance,_UniformWeightSum;
+// 将本次光照样本累积到参考阴影缓冲，按配置处理权重与重置。
+[numthreads(8,8,1)]
+void Accumulate(uint3 tid:SV_DispatchThreadID)
+{
+    if(any(tid.xy>=_Size))return;
+    float2 xy=_Guide[tid.xy].zw;
+    float3 n=float3(xy,1-abs(xy.x)-abs(xy.y));
+    if(n.z<0)n.xy=(1-abs(n.yx))*float2(n.x>=0?1:-1,n.y>=0?1:-1);
+    float weight=_CosineWeighted!=0?max(dot(normalize(n),_DirectionVS),0):1;
+    weight*=_SampleImportance;
+    float numerator=_Sample[tid.xy].x*weight;
+    _Sum[tid.xy]=_SampleIndex==0?numerator:_Sum[tid.xy]+numerator;
+    _UniformSum[tid.xy]=_SampleIndex==0?_Sample[tid.xy].x*_SampleImportance:_UniformSum[tid.xy]+_Sample[tid.xy].x*_SampleImportance;
+    _Denominator[tid.xy]=_SampleIndex==0?weight:_Denominator[tid.xy]+weight;
+}
+// 将累积参考阴影按样本权重归一化，并按要求清理累积状态。
+[numthreads(8,8,1)]
+void Resolve(uint3 tid:SV_DispatchThreadID)
+{
+    if(any(tid.xy>=_Size))return;
+    float denominator=_Denominator[tid.xy];
+    _Sum[tid.xy]=denominator>1e-8?saturate(_Sum[tid.xy]/denominator):saturate(_UniformSum[tid.xy]/max(_UniformWeightSum,1e-8));
+}

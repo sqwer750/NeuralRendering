@@ -1,0 +1,46 @@
+#pragma kernel Entry
+#pragma kernel Hidden
+#pragma kernel Output
+#include "SparseV3Weights.hlsl"
+Texture2D<float4> _Spatial,_Aux;
+RWTexture2D<float4> _Hidden0,_Hidden1;
+RWTexture2D<float> _Result;
+int2 _Size;float4 _LightVector;
+// 将八面体编码还原为归一化的三维法线。
+float3 DecodeNormal(float2 xy)
+{
+    float z=1-abs(xy.x)-abs(xy.y);
+    if(z<0)xy=(1-abs(xy.yx))*float2(xy.x>=0?1:-1,xy.y>=0?1:-1);
+    return normalize(float3(xy,z));
+}
+// 执行网络入口卷积，将空间特征、辅助特征和光照条件合成为首层激活。
+[numthreads(8,8,1)]
+void Entry(uint3 tid:SV_DispatchThreadID)
+{
+    int2 p=tid.xy;if(any(p>=_Size+6))return;
+    float4 v=B0+float4(dot(W0Light[0],_LightVector),dot(W0Light[1],_LightVector),dot(W0Light[2],_LightVector),dot(W0Light[3],_LightVector));
+    [unroll]for(int y=0;y<3;y++)[unroll]for(int x=0;x<3;x++)
+    {
+        int2 q=clamp(p+int2(x,y)-4,0,_Size-1);q.y=_Size.y-1-q.y;
+        float4 s=_Spatial[q],a=_Aux[q];a.x=saturate(a.x / 4);a.w=0;int k=(y*3+x)*4;
+        v+=float4(dot(s,W0Spatial[k])+dot(a,W0Aux[k]),dot(s,W0Spatial[k+1])+dot(a,W0Aux[k+1]),dot(s,W0Spatial[k+2])+dot(a,W0Aux[k+2]),dot(s,W0Spatial[k+3])+dot(a,W0Aux[k+3]));
+    }
+    _Hidden0[p]=max(v,0);
+}
+// 对首层激活执行隐藏层卷积与 ReLU，写入下一层中间纹理。
+[numthreads(8,8,1)]
+void Hidden(uint3 tid:SV_DispatchThreadID)
+{
+    int2 p=tid.xy;if(any(p>=_Size+2))return;float4 v=B1;
+    [unroll]for(int y=0;y<3;y++)[unroll]for(int x=0;x<3;x++)
+    {float4 h=_Hidden0[p+int2(x,y)*2];int k=(y*3+x)*4;v+=float4(dot(h,W1[k]),dot(h,W1[k+1]),dot(h,W1[k+2]),dot(h,W1[k+3]));}
+    _Hidden1[p]=max(v,0);
+}
+// 由隐藏特征预测阴影残差，加回输入阴影并限制到有效可见度范围。
+[numthreads(8,8,1)]
+void Output(uint3 tid:SV_DispatchThreadID)
+{
+    int2 p=tid.xy;if(any(p>=_Size))return;float v=B2;
+    [unroll]for(int y=0;y<3;y++)[unroll]for(int x=0;x<3;x++)v+=dot(_Hidden1[p+int2(x,y)],W2[y*3+x]);
+    int2 target=int2(p.x,_Size.y-1-p.y);_Result[target]=saturate(_Spatial[target].x+v);
+}

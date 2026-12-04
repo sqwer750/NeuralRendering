@@ -1,0 +1,7 @@
+{
+  "queries": 1441792,
+  "sha256": "c6fa044f8b5927264334715012b259382b9b378a74f5c3a408c3d3565a9345a0",
+  "spatial_queries": 1048576,
+  "temporal_queries": 393216,
+  "test_pixel_groups": []
+}

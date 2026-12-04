@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634050,
+        "seed": 934095,
+        "family": 5,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 12.0,
+        "layout_id": 634050,
+        "content_version": 14,
+        "mesh_resource": "V14Meshes/skin_00",
+        "sample_frames": [],
+        "split": "training",
+        "category": "skin",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 6,
+    "objects": 22,
+    "receiver_count": 2,
+    "elapsed_seconds": 658.1543256,
+    "convergence_mse": 0.0000018115137275884847,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.0000018115137275884847
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.867760181427002,
+        "y": 0.357181191444397,
+        "z": 0.34556323289871218
+    },
+    "camera_position": {
+        "x": -4.9296875,
+        "y": 5.01687479019165,
+        "z": -6.005932807922363
+    },
+    "camera_rotation": {
+        "x": 0.2225208729505539,
+        "y": 0.3352738916873932,
+        "z": -0.07934902608394623,
+        "w": 0.9120195508003235
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

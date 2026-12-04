@@ -1,0 +1,280 @@
+{
+  "cases": [
+    {
+      "name": "synthetic_64x48",
+      "width": 64,
+      "height": 48,
+      "frames": [
+        {
+          "path": "synthetic_64x48/f000",
+          "reset": true
+        },
+        {
+          "path": "synthetic_64x48/f001",
+          "reset": false
+        },
+        {
+          "path": "synthetic_64x48/f002",
+          "reset": false
+        },
+        {
+          "path": "synthetic_64x48/f003",
+          "reset": false
+        },
+        {
+          "path": "synthetic_64x48/f004",
+          "reset": true
+        }
+      ],
+      "atol": 2e-05,
+      "rtol": 2e-05
+    },
+    {
+      "name": "odd_83x45",
+      "width": 83,
+      "height": 45,
+      "frames": [
+        {
+          "path": "odd_83x45/f000",
+          "reset": true
+        },
+        {
+          "path": "odd_83x45/f001",
+          "reset": false
+        },
+        {
+          "path": "odd_83x45/f002",
+          "reset": false
+        },
+        {
+          "path": "odd_83x45/f003",
+          "reset": false
+        },
+        {
+          "path": "odd_83x45/f004",
+          "reset": false
+        }
+      ],
+      "atol": 2e-05,
+      "rtol": 2e-05
+    },
+    {
+      "name": "native_634012",
+      "width": 1920,
+      "height": 1080,
+      "frames": [
+        {
+          "path": "native_634012/f000",
+          "reset": true
+        },
+        {
+          "path": "native_634012/f001",
+          "reset": false
+        },
+        {
+          "path": "native_634012/f002",
+          "reset": false
+        },
+        {
+          "path": "native_634012/f003",
+          "reset": false
+        }
+      ],
+      "atol": 2e-05,
+      "rtol": 2e-05
+    },
+    {
+      "name": "native_634052",
+      "width": 1920,
+      "height": 1080,
+      "frames": [
+        {
+          "path": "native_634052/f000",
+          "reset": true
+        },
+        {
+          "path": "native_634052/f001",
+          "reset": false
+        },
+        {
+          "path": "native_634052/f002",
+          "reset": false
+        },
+        {
+          "path": "native_634052/f003",
+          "reset": false
+        }
+      ],
+      "atol": 2e-05,
+      "rtol": 2e-05
+    }
+  ],
+  "baseline_sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508",
+  "weights_sha256": "9de4df72326aa1f4cbe0ec36d909560824db07892b3254eb8830de36e0ba9dee",
+  "source_sha256": "59d85756e303381cb62834d2f59458e82bf6b7ce7fdf1c47c9d1349d3d6cb3c3",
+  "files": {
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\native_spatial.bytes": "1cc1b8243378bf070833d122a89f81d615821c6c5d651d2b64ba7b8f459f7c93",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\geometry.bytes": "f1226d7284ed40482a933d2815d0e48436e2e82a41b512fcf118c5e15a8992eb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\motion.bytes": "93b45cbacb31903eebabd8aa32447c6d77c86060177f284a557d032c6d2c380e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\mask.bytes": "2a829363a66aa89b78873cfd527dcc6e11084cb95c9fef804aeeb9ab5e1ca2bf",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\resolve_weights.bytes": "52758e95d0fe3305f0047fa222725b85400f751a4087b077e38d3632db880cc9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\v3.bytes": "517ed33ce877cb975b379c8b668d145ac6648ad857b2389904b0e18d161864aa",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\pcss32.bytes": "e8df385d4396effad99ac5bb801b76a39e3b3e760c881947b4879e83b098a8a9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\expected.bytes": "963d787f3e809009ddb05b85ab3f777fbc6e6cbbd62f4d7fc26a21bdb1b6091c",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f000\\flags.bytes": "4acca683b2d34bbaee3372061a49603f11872f6c12865eda1e6af6bfd70ff52d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\native_spatial.bytes": "006101e522a8b38f0f2d49b231978fbe4a962cb773c9585b9ac98788edf096f0",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\geometry.bytes": "f1226d7284ed40482a933d2815d0e48436e2e82a41b512fcf118c5e15a8992eb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\motion.bytes": "b3208a98729f4425e5548459ee777fe9794c065fef7d0248228e7ae63366c8f8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\mask.bytes": "2a829363a66aa89b78873cfd527dcc6e11084cb95c9fef804aeeb9ab5e1ca2bf",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\resolve_weights.bytes": "52758e95d0fe3305f0047fa222725b85400f751a4087b077e38d3632db880cc9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\v3.bytes": "fd544ff8ebeec92c733987fdb0d7d385082da85f1504a36f509ff416d3d04dfb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\pcss32.bytes": "bc36745fd8e5a3bc75e4aca0b05047d09795a90531e96cd106a967484b5f66ce",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\expected.bytes": "96f0b4f04a9e53de277cd1a1de466ad7252aa8a4c6f398461ba1d80bde58a721",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f001\\flags.bytes": "7354c193249a99d625e4bf9165650907117575690f6b72552b8a6075ee6cbc0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\native_spatial.bytes": "2d46e8242e0a86ffe4a39526332b6b9a4956a7a1062482f2860e561352b284b3",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\geometry.bytes": "f1226d7284ed40482a933d2815d0e48436e2e82a41b512fcf118c5e15a8992eb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\motion.bytes": "8d7d0b1e3dea854968ea2461f27feddc8e6a5dd6ff1b5d8345a1881e40959fa4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\mask.bytes": "2a829363a66aa89b78873cfd527dcc6e11084cb95c9fef804aeeb9ab5e1ca2bf",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\resolve_weights.bytes": "52758e95d0fe3305f0047fa222725b85400f751a4087b077e38d3632db880cc9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\v3.bytes": "9e2ac2b49a6202303102096a9840b2eb94ceacd3afa25b9791532cb0144c2ecd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\pcss32.bytes": "afd81b91be5256e6b9be34d7513d97fcdb25c3e1f1c2813a4409fee48be623d1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\expected.bytes": "d2d5844f7435a8c5d79a07aeb059bfc2f8a749c2c191ca8017d478a748f82c67",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f002\\flags.bytes": "1f99ffa79d15c628710880d3493d446df7e2751e4875b78a270d0347e4659f3e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\native_spatial.bytes": "2d46e8242e0a86ffe4a39526332b6b9a4956a7a1062482f2860e561352b284b3",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\geometry.bytes": "f1226d7284ed40482a933d2815d0e48436e2e82a41b512fcf118c5e15a8992eb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\motion.bytes": "93b45cbacb31903eebabd8aa32447c6d77c86060177f284a557d032c6d2c380e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\mask.bytes": "2a829363a66aa89b78873cfd527dcc6e11084cb95c9fef804aeeb9ab5e1ca2bf",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\resolve_weights.bytes": "52758e95d0fe3305f0047fa222725b85400f751a4087b077e38d3632db880cc9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\v3.bytes": "9e2ac2b49a6202303102096a9840b2eb94ceacd3afa25b9791532cb0144c2ecd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\pcss32.bytes": "afd81b91be5256e6b9be34d7513d97fcdb25c3e1f1c2813a4409fee48be623d1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\expected.bytes": "ac4c023bb35d6567229658ed0fefb5570e7fe56d2ccde9d19940bca92a2db33d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f003\\flags.bytes": "59192872262ce0e43af3f11b61f573614016741575b98d26ae50a1bfe2adeae9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\native_spatial.bytes": "2d46e8242e0a86ffe4a39526332b6b9a4956a7a1062482f2860e561352b284b3",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\geometry.bytes": "f1226d7284ed40482a933d2815d0e48436e2e82a41b512fcf118c5e15a8992eb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\motion.bytes": "93b45cbacb31903eebabd8aa32447c6d77c86060177f284a557d032c6d2c380e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\mask.bytes": "2a829363a66aa89b78873cfd527dcc6e11084cb95c9fef804aeeb9ab5e1ca2bf",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\resolve_weights.bytes": "52758e95d0fe3305f0047fa222725b85400f751a4087b077e38d3632db880cc9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\v3.bytes": "9e2ac2b49a6202303102096a9840b2eb94ceacd3afa25b9791532cb0144c2ecd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\pcss32.bytes": "afd81b91be5256e6b9be34d7513d97fcdb25c3e1f1c2813a4409fee48be623d1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\expected.bytes": "a4401405613c0db122b01622cc261b7efa305e99bad038cef84b00511dec01cd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\synthetic_64x48\\f004\\flags.bytes": "4acca683b2d34bbaee3372061a49603f11872f6c12865eda1e6af6bfd70ff52d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\native_spatial.bytes": "38256583c6336ed00ef360463164755a697dfb8c3cac5fcc9cb333db97d2ec89",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\geometry.bytes": "610a86df9c7ec017cece0fe8fcd44364254178c5d6960427752a934ae18f367b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\motion.bytes": "8ebdd5d38ca6893c891b91564725ed1c7a9674f20994a78c87f59f0986e23ba4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\mask.bytes": "2d405f42611b9ad43e18457c8a4c7f5472f0cf0f1b6dee806f44f0eee9c9ef48",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\resolve_weights.bytes": "0f93ced3ba9081434ee5a084466a752ca7bed01ae0c49f08c58c81fb62a5e686",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\v3.bytes": "9a41b06cac421d6e4e16b25f1132b27c70a26ecc251ebf705771e50dc2157e21",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\pcss32.bytes": "f832dadb245c7b9258168d45bc3e4a63b33638f531e9affd9cc870c69e457e8b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\expected.bytes": "496de388960219f9a4bc18f69882a141ce6558fde1e51787c598c806c2c3e929",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f000\\flags.bytes": "a370c7db46bc39a021437cc152658daaae6fc359f96a7723375341074c19b6bb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\native_spatial.bytes": "9e4d05bff47a6c46d37cb6934f3f4b046f597b265581eb94f27101846c2d894c",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\geometry.bytes": "610a86df9c7ec017cece0fe8fcd44364254178c5d6960427752a934ae18f367b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\motion.bytes": "f7aa10564a4eeb7fef460ee72e58ae75994926c9505971f2d42f681f3909a0f1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\mask.bytes": "2d405f42611b9ad43e18457c8a4c7f5472f0cf0f1b6dee806f44f0eee9c9ef48",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\resolve_weights.bytes": "0f93ced3ba9081434ee5a084466a752ca7bed01ae0c49f08c58c81fb62a5e686",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\v3.bytes": "6f67fa0d733f31f605a38a703f8d68e8b39e14a758f83983633a8e90183b42c8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\pcss32.bytes": "36d91862a2746e8757460666118ea0731f3c9b0536c95dd418ba4448e50cc303",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\expected.bytes": "1a3f3a3b36b590002e43a5753794283a7604396964ca2559a89d38e01da28fa0",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f001\\flags.bytes": "f7df80bdfebd336133e549ff1d9f97a0fcbc9e583464db45041737f7dadecda1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\native_spatial.bytes": "4cb5e883ca7b2718514c3d43e074e6232e4e3f1a92dbc1aa384889089b049b2d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\geometry.bytes": "610a86df9c7ec017cece0fe8fcd44364254178c5d6960427752a934ae18f367b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\motion.bytes": "47dc060aeb7c2d2e836818265e1df8cbab138a215665b4d35b6ded5ac9a0c4ce",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\mask.bytes": "2d405f42611b9ad43e18457c8a4c7f5472f0cf0f1b6dee806f44f0eee9c9ef48",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\resolve_weights.bytes": "0f93ced3ba9081434ee5a084466a752ca7bed01ae0c49f08c58c81fb62a5e686",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\v3.bytes": "6818d69e63d394efc15fe0a6039295c4b433b4e45873e47cacdd9089a8b953bb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\pcss32.bytes": "b3474c3b5f30569c2b1e220c201440848612267d056ce18378181ca95280e438",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\expected.bytes": "0f53d069f9ce8f1374d3b4e2c8d21243670dd325c53cec204d3a48090df8a0e0",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f002\\flags.bytes": "d73af4d206928d4a35abbd093e03eead5d42225574ff044b86f12b74b596abb0",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\native_spatial.bytes": "4cb5e883ca7b2718514c3d43e074e6232e4e3f1a92dbc1aa384889089b049b2d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\geometry.bytes": "610a86df9c7ec017cece0fe8fcd44364254178c5d6960427752a934ae18f367b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\motion.bytes": "8ebdd5d38ca6893c891b91564725ed1c7a9674f20994a78c87f59f0986e23ba4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\mask.bytes": "2d405f42611b9ad43e18457c8a4c7f5472f0cf0f1b6dee806f44f0eee9c9ef48",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\resolve_weights.bytes": "0f93ced3ba9081434ee5a084466a752ca7bed01ae0c49f08c58c81fb62a5e686",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\v3.bytes": "6818d69e63d394efc15fe0a6039295c4b433b4e45873e47cacdd9089a8b953bb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\pcss32.bytes": "b3474c3b5f30569c2b1e220c201440848612267d056ce18378181ca95280e438",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\expected.bytes": "f0ad22561de690742e6b5a3ec1a010ccf7639398c5afa01aeced457bff9ff794",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f003\\flags.bytes": "63b420b4713336b1c11a51110b0d95dd112b903fa4a6db113072e03877c7c04c",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\native_spatial.bytes": "4cb5e883ca7b2718514c3d43e074e6232e4e3f1a92dbc1aa384889089b049b2d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\geometry.bytes": "610a86df9c7ec017cece0fe8fcd44364254178c5d6960427752a934ae18f367b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\motion.bytes": "8ebdd5d38ca6893c891b91564725ed1c7a9674f20994a78c87f59f0986e23ba4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\mask.bytes": "2d405f42611b9ad43e18457c8a4c7f5472f0cf0f1b6dee806f44f0eee9c9ef48",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\resolve_weights.bytes": "0f93ced3ba9081434ee5a084466a752ca7bed01ae0c49f08c58c81fb62a5e686",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\v3.bytes": "6818d69e63d394efc15fe0a6039295c4b433b4e45873e47cacdd9089a8b953bb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\pcss32.bytes": "b3474c3b5f30569c2b1e220c201440848612267d056ce18378181ca95280e438",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\expected.bytes": "3509328d4871a75b94b3b6bb658f160ec877c760f57c71b7794eeb722a331b56",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\odd_83x45\\f004\\flags.bytes": "d12a94104ea13d965476cb0555f415e2f71dd0575c9fd27b697b138f6e4322d9",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\native_spatial.bytes": "bc704d0f465cf22e761ff99a82f8cb1b6f3edcaeaeb77888ffa430456462010f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\geometry.bytes": "fff7aad2198a61770d31c1986c22fa2e5505a40eacf74a233ce603390e4195b4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\motion.bytes": "59d26471eb3c7b2f4f72ed3bd8ec1d876e80a5da1835408012565bb2827a0e0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\mask.bytes": "f8c52a985f35412be9503e25e0d25579944d5277a0058af848d554334cd1a158",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\resolve_weights.bytes": "c59669c771de05ad9c851489992291c3e52dff2f0b86cd25046e1279ccbfdfa6",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\v3.bytes": "2d62df5f5ea7cb4e8595f1a9de2f058b418d5520503698de8a5a13d45cb20e0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\pcss32.bytes": "eeefb29f78db30092058d31984f1c6f6c8d6bb54d80e4dc70a7b232c18f53f60",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\expected.bytes": "6a336ab23e961444a846ed827fc0134c44a4337a5ec677b3b21d5343895a650d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f000\\flags.bytes": "7063b46dede5e9db55991731ec250bb1c9ff78bad2f199cf342a1d54abe20f34",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\native_spatial.bytes": "4fe05128207790467a00b2d7a9e1afce15b956a9dbff8f72b99b210b5a4e8d14",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\geometry.bytes": "26d70b24e67024024b73ca4a36a73ae640a6d820c6370f3f99c94d54e0ac34e8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\motion.bytes": "2617359012a1d83cabc16b44778bb450135e3494eb4605a8a345867b76dd7d7a",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\mask.bytes": "389e28bc1fceff27ed2ae3bc26e2d8698b48556e7b99bad5d2374bc35eaaf61b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\resolve_weights.bytes": "17c41e12aca0dd5ac8ead1254b8f03901fa77ba53a8b53713220b1a1aff525b8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\v3.bytes": "0e5dee5ce112e9473e307a6faeef71d253c3dc4a13c39acbc76bec695e4fe3fd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\pcss32.bytes": "736d3cd66789e21934df6679c7889a8977b7e0a73b66e3301500111951cbb4d4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\expected.bytes": "0c98747727e460c2a15a3d84fd6a48d65f05006628575551e7782966a776b054",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f001\\flags.bytes": "e69ceb4067f8e4650bd0f60849b7b0d9271e3e21e3fb9777dd48b400a6f24f97",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\native_spatial.bytes": "4fe05128207790467a00b2d7a9e1afce15b956a9dbff8f72b99b210b5a4e8d14",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\geometry.bytes": "26d70b24e67024024b73ca4a36a73ae640a6d820c6370f3f99c94d54e0ac34e8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\motion.bytes": "5cc0dfdfe692db7040608eec5acf3bd7a90e966266b92be90d03f3575a822399",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\mask.bytes": "389e28bc1fceff27ed2ae3bc26e2d8698b48556e7b99bad5d2374bc35eaaf61b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\resolve_weights.bytes": "17c41e12aca0dd5ac8ead1254b8f03901fa77ba53a8b53713220b1a1aff525b8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\v3.bytes": "0e5dee5ce112e9473e307a6faeef71d253c3dc4a13c39acbc76bec695e4fe3fd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\pcss32.bytes": "736d3cd66789e21934df6679c7889a8977b7e0a73b66e3301500111951cbb4d4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\expected.bytes": "cbee5d98c03e14cd3e1003291096aa5caf060009b3acff4bb4c4c52bffbdc47f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f002\\flags.bytes": "b68905789e6967956e3439a19115dcbed3d4344623063dcfa7f090ac6b77698b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\native_spatial.bytes": "4fe05128207790467a00b2d7a9e1afce15b956a9dbff8f72b99b210b5a4e8d14",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\geometry.bytes": "26d70b24e67024024b73ca4a36a73ae640a6d820c6370f3f99c94d54e0ac34e8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\motion.bytes": "5cc0dfdfe692db7040608eec5acf3bd7a90e966266b92be90d03f3575a822399",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\mask.bytes": "389e28bc1fceff27ed2ae3bc26e2d8698b48556e7b99bad5d2374bc35eaaf61b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\resolve_weights.bytes": "17c41e12aca0dd5ac8ead1254b8f03901fa77ba53a8b53713220b1a1aff525b8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\v3.bytes": "0e5dee5ce112e9473e307a6faeef71d253c3dc4a13c39acbc76bec695e4fe3fd",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\pcss32.bytes": "736d3cd66789e21934df6679c7889a8977b7e0a73b66e3301500111951cbb4d4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\expected.bytes": "cbee5d98c03e14cd3e1003291096aa5caf060009b3acff4bb4c4c52bffbdc47f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634012\\f003\\flags.bytes": "b68905789e6967956e3439a19115dcbed3d4344623063dcfa7f090ac6b77698b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\native_spatial.bytes": "1a0275adac81ce670607e7653b809ce43f78072178f13f0931368db1c6630e03",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\geometry.bytes": "d5aefc6248b21953a2e8c221d4cc51d0b783c96a7b4eb97a9b73845f4f79afa4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\motion.bytes": "6b5bfc08e3908ba14962658d6505a04956733549a4e0465e465506d514d82352",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\mask.bytes": "033692384309c3628ed4ddd0993b5d3ff1248308750bb7c595fa52c967899c0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\resolve_weights.bytes": "50a9d8621da7833a129c7f39ffecaaaa6224279044a9af18acbdc456d685c115",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\v3.bytes": "e35c279d5c4b076d3e9a1e755013774c46d3084d314ecf2ddb594c7da61a7b5d",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\pcss32.bytes": "0bfaffd4e435e324b225716962d4ec2af8a5d336988d58c25a4a16463e431472",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\expected.bytes": "d5cb588d07ae3b78626649e9f534ae7bfc6f231a67f96d6837443b4fa3d64ebc",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f000\\flags.bytes": "5f7978c4bd5b952f477f548584ea27a6b5524c09aa586050730ea381d010e2e1",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\native_spatial.bytes": "6c061d99623a8f8a7f9a254f953e8365b2ec504605303d3fc751dfc51dcbda09",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\geometry.bytes": "c160ab801c60bf5089a0fd37394173e17a31ed983452b6bbf047ee37266da5fb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\motion.bytes": "04e7adbdc99ae09af3dba76c5b3f86e05acdcb8418305a62f4d3d167afe7cdec",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\mask.bytes": "40171608bbcf06b2d95664f616e950bbdfb493d6a7ef69595c1420c73fdb4896",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\resolve_weights.bytes": "9ea81fe106924af600e4fd82031b1de5703fa0522b98e376468f41730418125b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\v3.bytes": "d0299d431b98803760d9c53b304d372d137fb32bfb675a675252b7977c1d8340",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\pcss32.bytes": "84ee132d6a8573b7c390b96d2c80e6305340569ec83774b4b4caedea410b8d04",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\expected.bytes": "bbc5827f3708189f004f0b535fbc80d872eb6e2dbafc86a18bfc91174ec64feb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f001\\flags.bytes": "5dc52d3d29c29e02faca0e245acb3394173eb994f2d864fbd1e0cb3c2c2d70c4",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\native_spatial.bytes": "6c061d99623a8f8a7f9a254f953e8365b2ec504605303d3fc751dfc51dcbda09",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\geometry.bytes": "c160ab801c60bf5089a0fd37394173e17a31ed983452b6bbf047ee37266da5fb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\motion.bytes": "b18638f4c5ccaac249077c17768ccdeb9fe6bec04e325eb0a1cb4017475d777e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\mask.bytes": "40171608bbcf06b2d95664f616e950bbdfb493d6a7ef69595c1420c73fdb4896",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\resolve_weights.bytes": "9ea81fe106924af600e4fd82031b1de5703fa0522b98e376468f41730418125b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\v3.bytes": "d0299d431b98803760d9c53b304d372d137fb32bfb675a675252b7977c1d8340",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\pcss32.bytes": "84ee132d6a8573b7c390b96d2c80e6305340569ec83774b4b4caedea410b8d04",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\expected.bytes": "99ef7fc54503263eb3a79b92a052d9bbfdb44a20be6930e216a7f2f888f6eb0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f002\\flags.bytes": "52a705f3b4ea62fe048a6eacf9625e814a1b41133665f954eb72469c6b07d9b8",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\native_spatial.bytes": "6c061d99623a8f8a7f9a254f953e8365b2ec504605303d3fc751dfc51dcbda09",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\geometry.bytes": "c160ab801c60bf5089a0fd37394173e17a31ed983452b6bbf047ee37266da5fb",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\motion.bytes": "b18638f4c5ccaac249077c17768ccdeb9fe6bec04e325eb0a1cb4017475d777e",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\mask.bytes": "40171608bbcf06b2d95664f616e950bbdfb493d6a7ef69595c1420c73fdb4896",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\resolve_weights.bytes": "9ea81fe106924af600e4fd82031b1de5703fa0522b98e376468f41730418125b",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\v3.bytes": "d0299d431b98803760d9c53b304d372d137fb32bfb675a675252b7977c1d8340",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\pcss32.bytes": "84ee132d6a8573b7c390b96d2c80e6305340569ec83774b4b4caedea410b8d04",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\expected.bytes": "99ef7fc54503263eb3a79b92a052d9bbfdb44a20be6930e216a7f2f888f6eb0f",
+    "neural_shadow\\artifacts\\runtime\\v14_gpu_fixtures001\\native_634052\\f003\\flags.bytes": "52a705f3b4ea62fe048a6eacf9625e814a1b41133665f954eb72469c6b07d9b8"
+  },
+  "scope": "Full preprocessing/reprojection/head parity on synthetic and existing development native frames; no training or sealed test data."
+}

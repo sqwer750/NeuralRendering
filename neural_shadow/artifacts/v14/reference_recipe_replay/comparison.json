@@ -1,0 +1,6 @@
+{
+  "bitwise_equal": true,
+  "maximum_parameter_delta": 0.0,
+  "parameters": 602,
+  "scope": "5600 updates from explicitly supplied frozen initialization; not bootstrap retraining proof"
+}

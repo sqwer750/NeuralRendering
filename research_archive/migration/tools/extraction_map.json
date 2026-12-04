@@ -1,0 +1,368 @@
+[
+  {
+    "source": "neural_shadow/src/neural_shadow/training/engine.py",
+    "symbol": "seed_everything",
+    "line": 81,
+    "target_symbol": "seed_everything"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/training/engine.py",
+    "symbol": "state_dict_sha256",
+    "line": 98,
+    "target_symbol": "state_dict_sha256"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "encode",
+    "line": 7,
+    "target_symbol": "encode"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "decode",
+    "line": 12,
+    "target_symbol": "decode"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "encode_xor",
+    "line": 17,
+    "target_symbol": "encode_xor"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "decode_xor_array",
+    "line": 23,
+    "target_symbol": "decode_xor_array"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "decode_xor",
+    "line": 33,
+    "target_symbol": "decode_xor"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "read_buffer",
+    "line": 37,
+    "target_symbol": "read_buffer"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "has_buffer",
+    "line": 46,
+    "target_symbol": "has_buffer"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+    "symbol": "read_array",
+    "line": 50,
+    "target_symbol": "read_array"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "Model",
+    "line": 27,
+    "target_symbol": "V3SpatialBackbone"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3_quality.py",
+    "symbol": "decode_normal",
+    "line": 22,
+    "target_symbol": "decode_normal"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3_quality.py",
+    "symbol": "resolve",
+    "line": 28,
+    "target_symbol": "resolve_native_shadow"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "model_from",
+    "line": 51,
+    "target_symbol": "load_v3_backbone"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "predict_native",
+    "line": 75,
+    "target_symbol": "predict_v3_native"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "rows",
+    "line": 49,
+    "target_symbol": "read_v3_records"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "frame",
+    "line": 60,
+    "target_symbol": "load_v3_frame"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "validate",
+    "line": 73,
+    "target_symbol": "validate_v3_dataset"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "evaluate",
+    "line": 104,
+    "target_symbol": "evaluate_v3_model"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "patch_pool",
+    "line": 116,
+    "target_symbol": "build_v3_patch_pool"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v3.py",
+    "symbol": "train",
+    "line": 134,
+    "target_symbol": "train_v3_backbone"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9.py",
+    "symbol": "Fusion",
+    "line": 8,
+    "target_symbol": "TemporalBootstrapHead"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_checks.py",
+    "symbol": "four_extrema",
+    "line": 13,
+    "target_symbol": "surface_id_extrema"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "align",
+    "line": 128,
+    "target_symbol": "align_previous_surface"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8.py",
+    "symbol": "shift",
+    "line": 14,
+    "target_symbol": "shift_neighborhood"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8.py",
+    "symbol": "native_filter",
+    "line": 21,
+    "target_symbol": "filter_native_shadow"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8.py",
+    "symbol": "prepare",
+    "line": 34,
+    "target_symbol": "prepare_native_inputs"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8.py",
+    "symbol": "features",
+    "line": 48,
+    "target_symbol": "build_spatial_anchor_features"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8.py",
+    "symbol": "footprint",
+    "line": 107,
+    "target_symbol": "bilinear_footprint"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9.py",
+    "symbol": "features",
+    "line": 33,
+    "target_symbol": "build_bootstrap_features"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9.py",
+    "symbol": "held_current",
+    "line": 45,
+    "target_symbol": "make_held_inputs"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10.py",
+    "symbol": "features",
+    "line": 23,
+    "target_symbol": "build_fusion_features"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10.py",
+    "symbol": "predict_image",
+    "line": 32,
+    "target_symbol": "predict_shadow_frame"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "metadata",
+    "line": 22,
+    "target_symbol": "read_capture_records"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "load",
+    "line": 35,
+    "target_symbol": "load_capture_frame"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6.py",
+    "symbol": "tensor",
+    "line": 47,
+    "target_symbol": "array_to_tensor"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10_evaluate.py",
+    "symbol": "runtime_frames",
+    "line": 19,
+    "target_symbol": "iter_capture_frames"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10_evaluate.py",
+    "symbol": "identity_frame",
+    "line": 32,
+    "target_symbol": "make_identity_frame"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v6_native.py",
+    "symbol": "static_frames",
+    "line": 23,
+    "target_symbol": "iter_static_frames"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_pool.py",
+    "symbol": "stratified_indices",
+    "line": 19,
+    "target_symbol": "sample_bootstrap_regions"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8_pool.py",
+    "symbol": "take",
+    "line": 19,
+    "target_symbol": "take_query_fields"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8_pool.py",
+    "symbol": "query",
+    "line": 25,
+    "target_symbol": "sample_bootstrap_queries"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9_pool.py",
+    "symbol": "held_queries",
+    "line": 15,
+    "target_symbol": "sample_held_queries"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10_sampling.py",
+    "symbol": "stratified_indices",
+    "line": 9,
+    "target_symbol": "sample_regions"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10_sampling.py",
+    "symbol": "query",
+    "line": 33,
+    "target_symbol": "sample_training_queries"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v14.py",
+    "symbol": "draw_queries",
+    "line": 51,
+    "target_symbol": "draw_training_indices"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v8_learning.py",
+    "symbol": "normalizers",
+    "line": 8,
+    "target_symbol": "compute_bootstrap_normalizers"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9_learning.py",
+    "symbol": "loss_weights",
+    "line": 9,
+    "target_symbol": "compute_bootstrap_weights"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v9_learning.py",
+    "symbol": "objective",
+    "line": 26,
+    "target_symbol": "compute_bootstrap_loss"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v10_learning.py",
+    "symbol": "normalizers",
+    "line": 8,
+    "target_symbol": "compute_query_normalizers"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v12_train.py",
+    "symbol": "domain_weights",
+    "line": 15,
+    "target_symbol": "compute_domain_weights"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v14.py",
+    "symbol": "static_penalty",
+    "line": 19,
+    "target_symbol": "compute_static_quality_penalty"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v14.py",
+    "symbol": "objective",
+    "line": 27,
+    "target_symbol": "compute_fusion_loss"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v14.py",
+    "symbol": "extra_weights",
+    "line": 41,
+    "target_symbol": "compute_extra_weights"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_diagnostics.py",
+    "symbol": "statistics",
+    "line": 49,
+    "target_symbol": "summarize_values"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_diagnostics.py",
+    "symbol": "longest_true",
+    "line": 40,
+    "target_symbol": "longest_failure_run"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_diagnostics.py",
+    "symbol": "masks_for",
+    "line": 58,
+    "target_symbol": "build_evaluation_masks"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_evaluate.py",
+    "symbol": "measure",
+    "line": 17,
+    "target_symbol": "measure_region_errors"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v7_evaluate.py",
+    "symbol": "summarize",
+    "line": 37,
+    "target_symbol": "summarize_sequence_quality"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v13.py",
+    "symbol": "shadow_regions",
+    "line": 23,
+    "target_symbol": "build_shadow_change_masks"
+  },
+  {
+    "source": "neural_shadow/src/neural_shadow/optimization/v13.py",
+    "symbol": "summarize_shadow",
+    "line": 34,
+    "target_symbol": "summarize_shadow_change"
+  }
+]

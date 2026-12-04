@@ -1,0 +1,330 @@
+{
+  "stages": [
+    {
+      "version": 1,
+      "current_model": false,
+      "modules": [],
+      "documents": [],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 2,
+      "current_model": false,
+      "modules": [],
+      "documents": [],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 4,
+      "current_model": false,
+      "modules": [],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v4_reproduction.md",
+        "original_layout/neural_shadow/docs/optimization_v4_results.md",
+        "original_layout/neural_shadow/docs/optimization_v4_stages1_3.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 5,
+      "current_model": false,
+      "modules": [],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v5_dynamic_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v5_dynamic_progress.md",
+        "original_layout/neural_shadow/docs/optimization_v5_dynamic_reproduction.md",
+        "original_layout/neural_shadow/docs/optimization_v5_dynamic_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 6,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_checks.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_codec.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_native.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_raster.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_raster_matrix.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_raster_vertex.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_raster_viewport.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_surface.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v6_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v6_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v6_progress.md",
+        "original_layout/neural_shadow/docs/optimization_v6_reproduction.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 7,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_diagnostics.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_learning.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_reconstruction.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_temporal.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v7_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v7_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 8,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v8.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v8_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v8_learning.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v8_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v8_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v8_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 9,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v9.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v9_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v9_learning.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v9_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v9_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v9_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 10,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10_learning.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10_sampling.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v10_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v10_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v10_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 11,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v11_diagnose.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v11_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v11_pool.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v11_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v11_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v11_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 12,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v12.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v12_cache.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v12_diagnose.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v12_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v12_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v12_protocol.md",
+        "original_layout/neural_shadow/docs/optimization_v12_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 13,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v13.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v13_diagnose.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v13_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v13_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v13_protocol.md",
+        "original_layout/neural_shadow/docs/optimization_v13_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 14,
+      "current_model": true,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v14.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v14_cache.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v14_diagnose.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v14_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v14_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v14_protocol.md",
+        "original_layout/neural_shadow/docs/optimization_v14_results.md",
+        "original_layout/neural_shadow/docs/research_baseline_v14_small.md",
+        "original_layout/neural_shadow/docs/v14_cloudweather_release.md",
+        "original_layout/neural_shadow/docs/v14_compact_plan.md",
+        "original_layout/neural_shadow/docs/v14_compact_reference_correction.md",
+        "original_layout/neural_shadow/docs/v14_compact_results.md",
+        "original_layout/neural_shadow/docs/v14_independent_plan.md",
+        "original_layout/neural_shadow/docs/v14_independent_results.md",
+        "original_layout/neural_shadow/docs/v14_runtime_prototype.md"
+      ],
+      "note": "Only the selected small recipe is current; other V14 conditions are archived"
+    },
+    {
+      "version": 15,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v15_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v15_diagnose.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v15_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v15_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v15_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v15_results.md",
+        "original_layout/neural_shadow/docs/optimization_v15_runbook.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 16,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v16_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v16_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v16_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v16_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v16_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v16_results.md",
+        "original_layout/neural_shadow/docs/optimization_v16_runbook.md",
+        "original_layout/neural_shadow/docs/optimization_v16_v17_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 17,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v17_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v17_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v17_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v17_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v16_v17_results.md",
+        "original_layout/neural_shadow/docs/optimization_v17_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v17_results.md",
+        "original_layout/neural_shadow/docs/optimization_v17_runbook.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 18,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_sampling.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_support.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v18_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v18_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v18_results.md",
+        "original_layout/neural_shadow/docs/optimization_v18_runbook.md",
+        "original_layout/neural_shadow/docs/optimization_v18_v19_results.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 19,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_sampling.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_support.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v19_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v18_v19_results.md",
+        "original_layout/neural_shadow/docs/optimization_v19_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v19_results.md",
+        "original_layout/neural_shadow/docs/optimization_v19_runbook.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 20,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_calibration.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_data.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_runtime.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_state.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_state_access.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v20_train.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v20_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v20_results.md",
+        "original_layout/neural_shadow/docs/optimization_v20_runbook.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    },
+    {
+      "version": 21,
+      "current_model": false,
+      "modules": [
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_common.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_data.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_evaluate.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_objective.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_preflight.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_runtime.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_train.py",
+        "original_layout/neural_shadow/src/neural_shadow/optimization/v21_windows.py"
+      ],
+      "documents": [
+        "original_layout/neural_shadow/docs/optimization_v21_plan.md",
+        "original_layout/neural_shadow/docs/optimization_v21_results.md",
+        "original_layout/neural_shadow/docs/optimization_v21_runbook.md"
+      ],
+      "note": "Historical stage; not imported by the current package"
+    }
+  ],
+  "v3": "Current backbone; pre-refactor V3 snapshots retained only for provenance",
+  "known_missing": "Earlier raw captures/query pools and independent asset numerical buffers were already absent before restructuring"
+}

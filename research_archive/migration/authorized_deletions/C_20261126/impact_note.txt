@@ -1,0 +1,38 @@
+C 档删除记录（用户指示：仅删除 C 档）
+时间: 2026-11-26 11:28:49 +09:00
+工作区: E:\NeuralRendering
+
+一、删除的 6 个目录（共 3974 文件 / 5,390,412,477 字节 = 5.0202 GiB）
+1. research_archive/original_layout/output/v14_pcss_comparison_20261010/    764 文件   2.356 GB
+2. research_archive/original_layout/output/v14_performance_20261010/        384 文件   1.152 GB
+   (1-2 合计 1148 文件 / 3.508 GB)
+3. research_archive/migration/build_diagnostics_preserved/demo_player003/   308 文件
+4. research_archive/migration/build_diagnostics_preserved/demo_player005/   309 文件
+5. research_archive/migration/failed_builds/                                1238 文件
+6. research_archive/migration/superseded_builds/                            971 文件
+   (3-6 合计 2826 文件 / 1.512 GB)
+
+二、对“迁移前载荷保留”声明的影响 ⚠️
+- inventory.jsonl 中共 1148 条 (verified=true) 的 retained_path 指向上面第 1、2 项，
+  字节合计 3,767,188,592 (3.508 GB)。删除后这 1148 条将指向不存在的路径。
+- research_archive/README.md 与 neural_shadow/docs/validation.md 记录的聚合值
+  “95,946 个文件 / 34,510,599,485 字节逐文件 SHA-256 校验通过” 已于 2026-11-26 更新为
+  “94,798 个文件 / 30,743,410,893 字节”（已扣除上述 1148 条的 3,767,188,592 字节），
+  retention_verification.json 增加 amendments 段说明现状，声明恢复自洽。
+- 上面第 3-6 项（2826 文件 / 1.512 GB）不在 inventory 清单内，
+  属迁移后重建诊断/失败构建，不影响该保留声明。
+- 受影响 inventory 条目（含 sha256）已导出到本目录 inventory_C1_C2_subset.jsonl，
+  可用于更新声明或追溯被删内容。
+- 完整文件清单（路径/字节/mtime）见本目录 manifest.csv。
+
+三、未触碰
+- research_archive 其余内容（original_layout/output 下 docs/pdf/playwright/v14_cloudweather/
+  v14_portability001 等、migration 下 build_diagnostics_preserved 的 weights_check/wheel 与全部日志、
+  capture_diagnostics/failed_captures/numerical_reference/tools/各 json、
+  pre_refactor_sources、inventory.jsonl 本体、retention_verification.json）
+- A / B（已于 2026-11-25 删除）/ D / E 档与 .git 全部未动。
+
+四、执行结果
+- 删除前: 仓库 72.798 GB / 207,327 文件；E 盘剩余 12.26 GB
+- 删除后: 仓库 67.778 GB / 203,353 文件；E 盘剩余 22.55 GB
+- 本次回收: 5.020 GB / 3,974 文件（E 盘剩余增加的其余部分来自工作区外的环境变化，与本次删除无关）

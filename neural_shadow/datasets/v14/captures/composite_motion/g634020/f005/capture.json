@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634020,
+        "seed": 934038,
+        "family": 2,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 12.0,
+        "layout_id": 634020,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "contact_cluster",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 5,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 285.0455812,
+    "convergence_mse": 0.0000028445763803122548,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.0000028445763803122548
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.8726703524589539,
+        "y": 0.3616553544998169,
+        "z": 0.32810351252555849
+    },
+    "camera_position": {
+        "x": -7.46875,
+        "y": 6.80750036239624,
+        "z": -8.801172256469727
+    },
+    "camera_rotation": {
+        "x": 0.22337079048156739,
+        "y": 0.3376957178115845,
+        "z": -0.08172380179166794,
+        "w": 0.9107075929641724
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

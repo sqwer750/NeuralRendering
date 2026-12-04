@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "case": "synthetic",
+      "frame": 0,
+      "bitwise_equal": true
+    },
+    {
+      "case": "synthetic",
+      "frame": 1,
+      "bitwise_equal": true
+    },
+    {
+      "case": "synthetic",
+      "frame": 2,
+      "bitwise_equal": true
+    },
+    {
+      "case": "synthetic",
+      "frame": 3,
+      "bitwise_equal": true
+    },
+    {
+      "case": "synthetic",
+      "frame": 4,
+      "bitwise_equal": true
+    },
+    {
+      "case": "real_query_loss_and_all_gradients",
+      "queries": 512,
+      "bitwise_equal": true
+    },
+    {
+      "case": "training_normalization",
+      "bitwise_equal": true
+    },
+    {
+      "case": "v3_backbone",
+      "bitwise_equal": true
+    }
+  ],
+  "scope": "Mathematical extraction before archive; not full training or Unity acceptance"
+}

@@ -1,0 +1,75 @@
+{
+    "scene": {
+        "id": 634041,
+        "seed": 934077,
+        "family": 4,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 18.0,
+        "layout_id": 634041,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "curved",
+        "motion": "composite_light",
+        "radius": 3.0,
+        "elevation": 52.0,
+        "azimuth": 12.0,
+        "speed": 1.5499999523162842,
+        "amplitude": 1.2999999523162842
+    },
+    "frame": 8,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 576.702098,
+    "convergence_mse": 0.0000019503585768798235,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 512,
+    "teacher_check_samples": 1024,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000011423823301198433
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.000005336893852606615
+        },
+        {
+            "samples": 512,
+            "check_samples": 1024,
+            "mse": 0.0000019503585768798235
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.2335149198770523,
+        "y": 0.469625860452652,
+        "z": 0.8514237403869629
+    },
+    "camera_position": {
+        "x": -7.24609375,
+        "y": 6.860937595367432,
+        "z": -8.859509468078614
+    },
+    "camera_rotation": {
+        "x": 0.2281785011291504,
+        "y": 0.3477652370929718,
+        "z": -0.08067158609628678,
+        "w": 0.9058068990707398
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

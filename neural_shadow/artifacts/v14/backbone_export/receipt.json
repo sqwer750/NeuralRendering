@@ -1,0 +1,7 @@
+{
+  "checkpoint_sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+  "onnx_sha256": "e57d11cf496846c59e637f3c533a495f1a78002d41532ec74c891ed08e273c11",
+  "maximum_onnx_delta": 5.364418029785156e-07,
+  "test_pixel_groups": [],
+  "scope": "Independent V3 export only; the accepted V14 package was not changed"
+}

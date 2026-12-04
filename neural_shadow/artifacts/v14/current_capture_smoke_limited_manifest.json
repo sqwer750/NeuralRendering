@@ -1,0 +1,44 @@
+{
+  "scope": "V9 training-only: two eight-frame continuous clips per original training trajectory; no test cases.",
+  "cases": [
+    {
+      "id": 620000,
+      "layout_id": 62000,
+      "seed": 926620,
+      "split": "training",
+      "category": "furniture",
+      "family": 0,
+      "tier": 0,
+      "width": 1920,
+      "height": 1080,
+      "radius": 1.5,
+      "elevation": 45,
+      "azimuth": -30,
+      "motion": "translate",
+      "frames": 16,
+      "start_frame": 0,
+      "trajectory_frames": 120,
+      "speed": 1.0,
+      "amplitude": 0.45,
+      "mesh_resource": "",
+      "sample_frames": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ]
+    }
+  ]
+}

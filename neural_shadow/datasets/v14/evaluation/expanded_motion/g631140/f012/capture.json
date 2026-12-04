@@ -1,0 +1,63 @@
+{
+    "scene": {
+        "id": 631140,
+        "seed": 931276,
+        "family": 4,
+        "tier": 1,
+        "width": 1920,
+        "height": 1080,
+        "frames": 64,
+        "start_frame": 0,
+        "trajectory_frames": 64,
+        "layout_id": 631140,
+        "content_version": 11,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "curved_mix",
+        "motion": "start_stop_restart",
+        "radius": 2.0,
+        "elevation": 45.0,
+        "azimuth": -10.0,
+        "speed": 1.0,
+        "amplitude": 1.0
+    },
+    "frame": 12,
+    "objects": 27,
+    "receiver_count": 14,
+    "elapsed_seconds": 431.810168,
+    "convergence_mse": 0.000004223116450101259,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000004223116450101259
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.548852264881134,
+        "y": 0.42020490765571597,
+        "z": 0.7226265072822571
+    },
+    "camera_position": {
+        "x": -7.4365234375,
+        "y": 6.814648628234863,
+        "z": -8.824414253234864
+    },
+    "camera_rotation": {
+        "x": 0.22265617549419404,
+        "y": 0.3381040096282959,
+        "z": -0.08136401325464249,
+        "w": 0.9107633233070374
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

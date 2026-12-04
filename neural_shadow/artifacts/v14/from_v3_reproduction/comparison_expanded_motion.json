@@ -1,0 +1,106 @@
+{
+  "sequence_count": 6,
+  "metrics": {
+    "receiver": {
+      "spatial": {
+        "accepted_v14": 0.0027138196159044643,
+        "candidate": 0.0027138196159044643,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.0007081599441690982,
+        "candidate": 0.0007081599441690982,
+        "ratio_to_accepted": 1.0
+      }
+    },
+    "edge": {
+      "spatial": {
+        "accepted_v14": 0.04165903292478213,
+        "candidate": 0.04165903292478213,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.008895502748741655,
+        "candidate": 0.008895502748741655,
+        "ratio_to_accepted": 1.0
+      }
+    },
+    "moving": {
+      "spatial": {
+        "accepted_v14": 0.014383491681684723,
+        "candidate": 0.014383491681684723,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.003797944516166417,
+        "candidate": 0.003797944516166417,
+        "ratio_to_accepted": 1.0
+      }
+    },
+    "moving_edge": {
+      "spatial": {
+        "accepted_v14": 0.074377908697062,
+        "candidate": 0.074377908697062,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.014850281632527308,
+        "candidate": 0.014850281632527308,
+        "ratio_to_accepted": 1.0
+      }
+    },
+    "contact": {
+      "spatial": {
+        "accepted_v14": 0.07556662102921773,
+        "candidate": 0.07556662102921773,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.008239963787204598,
+        "candidate": 0.008239963787204596,
+        "ratio_to_accepted": 0.9999999999999998
+      }
+    },
+    "new_or_invalid": {
+      "spatial": {
+        "accepted_v14": 0.008823515248530775,
+        "candidate": 0.008823515248530775,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": null,
+        "candidate": null,
+        "ratio_to_accepted": null
+      }
+    },
+    "fallback_influenced": {
+      "spatial": {
+        "accepted_v14": 0.00929526641529676,
+        "candidate": 0.00929526641529676,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.016107759593260468,
+        "candidate": 0.016107759593260468,
+        "ratio_to_accepted": 1.0
+      }
+    },
+    "without_fallback": {
+      "spatial": {
+        "accepted_v14": 0.002661997935141706,
+        "candidate": 0.002661997935141706,
+        "ratio_to_accepted": 1.0
+      },
+      "motion": {
+        "accepted_v14": 0.0007041075908091362,
+        "candidate": 0.0007041075908091362,
+        "ratio_to_accepted": 1.0
+      }
+    }
+  },
+  "quality_gate_passes": {
+    "accepted_v14": 4,
+    "candidate": 4
+  },
+  "aggregation": "Frame mean MSE, weighted by supported frames; full region and stop gates in sequence receipts"
+}

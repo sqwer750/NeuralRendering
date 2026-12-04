@@ -1,0 +1,39 @@
+{
+  "model_id": "composite_quality_small_s934702",
+  "model_status": "final_model_selected_by_user",
+  "checkpoint": {
+    "path": "neural_shadow/models/v14_small/selected.pt",
+    "sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508"
+  },
+  "feature_backbone": {
+    "path": "neural_shadow/models/v3_backbone/selected.pt",
+    "sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+    "role": "Frozen feature generator inside V14, not the primary comparison baseline"
+  },
+  "precision": "FP32",
+  "operators": {
+    "V14Compact.compute": "2d18b068a7df35cd8c035b880f63558614c758c3240dbb7f0b74f9ea393893ca",
+    "V14RuntimeWeights.hlsl": "9cc653ed1964427d04a4cd08f270ca5b8b848bbf979faea47dd71b4063ba3961",
+    "SparseV3Network.compute": "2394aaf32c82f3de87c283b0ed32a3e4797bebb8ce39e90d5e66f9fa68d19163",
+    "SparseV3Weights.hlsl": "7ac0c3b325ef304992d24e0fa194d7dcd382b294b7756222fede54616b641b12"
+  },
+  "production_acceptance": "integration_passed_with_documented_quality_and_performance_limits",
+  "decision": "2026-09-29: user selected V14 as final model and authorized portable Unity integration; historical failed gates remain unchanged.",
+  "integration_status": "validated_cloudweather_and_standalone_player",
+  "quality_qualification": "historical_independent_protocol_not_passed",
+  "performance_qualification": "cloudweather_long_run_and_presented_frame_budget_not_qualified",
+  "validation_receipts": {
+    "gpu_parity": "research_archive/original_layout/output/v14_cloudweather/gpu_parity001.json",
+    "packed_receiver_equivalence": "research_archive/original_layout/output/v14_cloudweather/packed_receiver_equivalence.json",
+    "cloudweather_editor": "research_archive/original_layout/output/v14_cloudweather/render005/receipt.json",
+    "portable_player": "research_archive/original_layout/output/v14_cloudweather/portable-player003/receipt.json",
+    "portable_build": "research_archive/original_layout/output/v14_portability001/build-receipt.json",
+    "cloudweather_build": "research_archive/original_layout/output/v14_cloudweather/player005/build-receipt.json",
+    "cloudweather_player": "research_archive/original_layout/output/v14_cloudweather/cloud-player003/receipt.json"
+  },
+  "restructuring_validation": {
+    "fusion_gpu": "output/v14/gpu_tests.xml",
+    "backbone_gpu": "output/v14/backbone_gpu_tests.xml",
+    "reference_recipe_replay": "neural_shadow/artifacts/v14/reference_recipe_replay/comparison.json"
+  }
+}

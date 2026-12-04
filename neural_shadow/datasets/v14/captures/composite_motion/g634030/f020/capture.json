@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634030,
+        "seed": 934057,
+        "family": 3,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 0,
+        "light_amplitude": 12.0,
+        "layout_id": 634030,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "corridor",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 20,
+    "objects": 22,
+    "receiver_count": 15,
+    "elapsed_seconds": 403.5970951,
+    "convergence_mse": 0.000004410332390199513,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000004410332390199513
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.8777979016304016,
+        "y": 0.3647494912147522,
+        "z": 0.3105294704437256
+    },
+    "camera_position": {
+        "x": -7.53125,
+        "y": 6.792500019073486,
+        "z": -8.801172256469727
+    },
+    "camera_rotation": {
+        "x": 0.22152164578437806,
+        "y": 0.333852082490921,
+        "z": -0.08214500546455383,
+        "w": 0.9125366806983948
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

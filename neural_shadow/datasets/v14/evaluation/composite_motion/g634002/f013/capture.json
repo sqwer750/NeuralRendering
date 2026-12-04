@@ -1,0 +1,70 @@
+{
+    "scene": {
+        "id": 634002,
+        "seed": 934002,
+        "family": 0,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 2,
+        "light_amplitude": 15.0,
+        "layout_id": 634002,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "multilayer",
+        "motion": "composite_light",
+        "radius": 2.25,
+        "elevation": 40.0,
+        "azimuth": -18.0,
+        "speed": 1.2000000476837159,
+        "amplitude": 1.149999976158142
+    },
+    "frame": 13,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 22.899976499999999,
+    "convergence_mse": 0.000002588878843930828,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 256,
+    "teacher_check_samples": 512,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000008798238151288459
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.000002588878843930828
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.5308224558830261,
+        "y": 0.38656163215637209,
+        "z": 0.7541868090629578
+    },
+    "camera_position": {
+        "x": -6.925000190734863,
+        "y": 6.938000202178955,
+        "z": -9.145000457763672
+    },
+    "camera_rotation": {
+        "x": 0.2369242012500763,
+        "y": 0.36638346314430239,
+        "z": -0.07892236113548279,
+        "w": 0.8963266611099243
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

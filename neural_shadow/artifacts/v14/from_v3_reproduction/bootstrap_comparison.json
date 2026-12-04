@@ -1,0 +1,13 @@
+{
+  "candidate_sha256": "c1f887505028ed55b2f9bbc737484749da09ad2f5db0fa773682641f0ddef95b",
+  "reference_sha256": "14dd532c02da3fa8d2dba656a71492fd27d2989046d718f29b24ac7d867623ab",
+  "parameters": 441,
+  "tensors_equal": true,
+  "maximum_absolute_difference": 0.0,
+  "per_tensor": {
+    "layers.0.weight": 0.0,
+    "layers.0.bias": 0.0,
+    "layers.2.weight": 0.0,
+    "layers.2.bias": 0.0
+  }
+}

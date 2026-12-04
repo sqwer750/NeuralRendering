@@ -1,0 +1,141 @@
+#pragma kernel Fuse
+#pragma kernel Classify
+#pragma kernel GateClassic
+#include "V14RuntimeWeights.hlsl"
+// 仅保留下一帧会使用的字段：四个基线值、法线与深度、表面标识以及覆盖率。
+struct Pixel {float4 s0;float4 geometry;float id;float coverage;};
+// 输入依次提供阴影与掩码、法线与深度、历史 UV 与预期深度及表面标识；Classic 用于不可靠历史的回退。
+Texture2D<float4> _Inputs,_Geometry,_Motion;
+Texture2D<float> _Classic;
+// 当前缓冲写入本帧状态，上一缓冲只读；布局须与 CPU 端每像素 40 字节保持一致。
+RWStructuredBuffer<Pixel> _Current;
+StructuredBuffer<Pixel> _Previous;
+RWTexture2D<float> _Output,_GatedClassic;
+RWTexture2D<uint> _Support;
+RWTexture2D<float4> _Diagnostic;
+int _Width,_Height,_Reset,_FlipY,_WriteDiagnostics;
+// 根据纵轴翻转开关，将逻辑像素坐标换算为实际纹理坐标。
+int2 Physical(int2 p){return int2(p.x,_FlipY!=0?_Height-1-p.y:p.y);}
+// 对法线做安全归一化，避免零长度导致除零。
+float3 Normal(float3 n){return n/max(length(n),1e-12);}
+// 读取指定像素的几何数据，并归一化其中的法线分量。
+float4 Geo(int2 p){float4 g=_Geometry.Load(int3(Physical(p),0));return float4(Normal(g.xyz),g.w);}
+// 读取当前像素的原始低采样阴影值。
+float Raw(int2 p){return _Inputs.Load(int3(Physical(p),0)).x;}
+// 读取接收表面掩码，用于限制神经阴影处理范围。
+float Mask(int2 p){return _Inputs.Load(int3(Physical(p),0)).w;}
+// 在给定半径内筛选深度、法线一致的邻居，返回加权阴影均值及局部极差。
+float2 Filter(int2 p, int radius, float raw, float4 g, bool mask)
+{
+    // 中心权重为 2；邻域循环跳过中心，仅接受同一接收面上深度与法线接近的样本。
+    float total=raw*2, mass=2, lo=raw, hi=raw;
+    [unroll] for(int dy=-1;dy<=1;dy++) [unroll] for(int dx=-1;dx<=1;dx++)
+    {
+        if(dx==0 && dy==0) continue;
+        int2 q=clamp(p+int2(dx,dy)*radius,int2(0,0),int2(_Width-1,_Height-1));
+        float4 other=Geo(q); float value=Raw(q);
+        bool accepted=mask && Mask(q)>.5 && abs(other.w-g.w)<max(.03,g.w*.005) && dot(other.xyz,g.xyz)>.9;
+        if(accepted){total+=value;mass+=1;lo=min(lo,value);hi=max(hi,value);}
+    }
+    return float2(total/mass,hi-lo);
+}
+// 读取上一帧像素状态；越界位置返回零以匹配重投影的零填充规则。
+Pixel Old(int2 p){if(any(p<0)||p.x>=_Width||p.y>=_Height)return (Pixel)0;return _Previous[p.y*_Width+p.x];}
+// 按运动坐标重投影历史状态，并用深度、表面标识和法线判断历史支持及响应区域。
+void History(int2 p,float4 geometry,float4 spatial,float coverage,bool active,out float4 oldS,out float cosine,out float flow,out bool valid,out bool reactive)
+{
+    int2 physical=Physical(p);valid=false;bool influenced=coverage<.001;oldS=spatial;cosine=1;flow=0;
+    // 重置时保持当前空间值，只有历史启用时才尝试重投影。
+    if(_Reset==0)
+    {
+        float4 motion=_Motion.Load(int3(physical,0));
+        // 匹配 align_corners=False 时 grid_sample 的运算方式及其零填充。
+        float2 grid=motion.xy*2-1;
+        float2 pos=((grid+1)*float2(_Width,_Height)-1)/2;
+        int2 origin=(int2)floor(pos);float2 fraction=pos-origin;
+        // 四个历史角点按双线性权重累积；低覆盖影响只统计图像内样本，避免把零填充当作响应依据。
+        float4 warpedS=0,warpedG=0;float fallback=0;
+        [unroll]for(int dy=0;dy<2;dy++)[unroll]for(int dx=0;dx<2;dx++)
+        {
+            int2 q=origin+int2(dx,dy);Pixel a=Old(q);
+            float w=(dx?fraction.x:1-fraction.x)*(dy?fraction.y:1-fraction.y);
+            warpedS+=a.s0*w;warpedG+=a.geometry*w;
+            if(all(q>=0)&&q.x<_Width&&q.y<_Height)fallback+=(a.coverage<.001?1:0)*w;
+        }
+        oldS=warpedS;cosine=dot(geometry.xyz,Normal(warpedG.xyz));
+        // 表面支持检查始终核对四个标识，即使其中一个双线性系数为零。
+        int2 cell=(int2)floor(motion.xy*float2(_Width,_Height)-.5);
+        bool inside=all(cell>=0)&&cell.x<_Width-1&&cell.y<_Height-1;
+        int2 clamped=clamp(cell,int2(0,0),int2(_Width-2,_Height-2));
+        float4 ids=float4(Old(clamped).id,Old(clamped+int2(1,0)).id,Old(clamped+int2(0,1)).id,Old(clamped+1).id);
+        // 历史需同时通过边界、有效标识、正深度、四邻域身份和深度容差检查。
+        valid=inside && motion.w>0 && motion.z>0 && all(ids==motion.w) && abs(warpedG.w-motion.z)<max(.03,.005*motion.z) && active;
+        influenced=influenced || fallback>1e-6;
+        flow=length(motion.xy*float2(_Width,_Height)-(float2(p)+.5));  // 位移以像素为单位。
+    }
+    // 历史无效、法线一致性不足或低覆盖影响都会要求活动接收面回退。
+    reactive=active && (!(valid && cosine>.95) || influenced);
+}
+// 逐像素检查历史是否可靠，将历史有效位与需经典阴影回退的标记写入支持纹理。
+[numthreads(8,8,1)]
+void Classify(uint3 tid:SV_DispatchThreadID)
+{
+    if(tid.x>=(uint)_Width||tid.y>=(uint)_Height)return;
+    int2 p=tid.xy,physical=Physical(p);float4 n=_Inputs.Load(int3(physical,0));
+    if(n.w<=.5){_Support[physical]=0;return;}
+    float4 oldS;float cosine,flow;bool valid,reactive;
+    History(p,Geo(p),float4(n.y,n.x,n.x,n.x),n.z,true,oldS,cosine,flow,valid,reactive);
+    _Support[physical]=(valid?1u:0u)|(reactive?2u:0u);  // 位 0：历史有效；位 1：需要经典阴影回退。
+}
+// 仅供固定测试数据使用：在 Classify 判定 PCSS32 无贡献的位置移除其输入。
+[numthreads(8,8,1)]
+void GateClassic(uint3 tid:SV_DispatchThreadID)
+{
+    if(tid.x>=(uint)_Width||tid.y>=(uint)_Height)return;
+    int2 p=tid.xy;_GatedClassic[p]=(_Support[p]&2u)!=0?_Classic.Load(int3(p,0)):0;
+}
+// 根据当前特征和历史可靠性融合候选阴影，再施加有界空间修正并输出可见度。
+[numthreads(8,8,1)]
+void Fuse(uint3 tid:SV_DispatchThreadID)
+{
+    if(tid.x>=(uint)_Width||tid.y>=(uint)_Height)return;
+    int2 p=tid.xy,physical=Physical(p);float4 n=_Inputs.Load(int3(physical,0)),g=Geo(p);bool active=n.w>.5;
+    float2 a=float2(n.x,0),b=a;
+    if(active){a=Filter(p,1,n.x,g,true);b=Filter(p,2,n.x,g,true);}
+    Pixel c;c.s0=float4(n.y,n.x,a.x,b.x);c.geometry=g;c.id=_Motion.Load(int3(physical,0)).w;c.coverage=n.z;
+    _Current[p.y*_Width+p.x]=c;
+    // 非活动区域的输出在数学上严格等于 V3，不计算学习权重。
+    if(!active){_Output[physical]=n.y;if(_WriteDiagnostics!=0)_Diagnostic[physical]=float4(0,0,1,_Reset==0?1:0);return;}
+    float4 oldS;float cosine,flow;bool valid,reactive;
+    History(p,g,c.s0,c.coverage,active,oldS,cosine,flow,valid,reactive);
+    float3 old=oldS.xzw;float oldRaw=oldS.y;
+    // 融合头按固定顺序读取 17 维特征：当前空间值、极差、覆盖与深度，再接历史值、帧间差、位移及可靠性。
+    float x[17]={c.s0.x,c.s0.y,c.s0.z,c.s0.w,a.y,b.y,c.coverage,saturate(g.w/100),
+                 old.x,old.y,old.z,c.s0.x-old.x,c.s0.z-old.y,c.s0.y-oldRaw,saturate(flow/32),cosine,reactive?1:0};
+    float classical=_Classic.Load(int3(physical,0));
+    // 候选依次为四个当前值、三个历史值、历史校正值和经典阴影；响应区域以当前值替换历史特征。
+    float basis[9]={c.s0.x,c.s0.y,c.s0.z,c.s0.w,old.x,old.y,old.z,saturate(old.x+c.s0.z-old.y),classical};
+    if(reactive){x[8]=basis[0];x[9]=basis[2];x[10]=basis[3];x[11]=0;x[12]=0;x[13]=0;x[15]=1;}
+    // 17→16→9 融合头使用 ReLU；普通区域允许历史候选，响应区域禁用历史并开放经典阴影。
+    float hidden[16];
+    [unroll]for(int j=0;j<16;j++){float v=FusionB0[j];[unroll]for(int k=0;k<17;k++)v+=FusionW0[j*17+k]*x[k];hidden[j]=max(0,v);}
+    float logits[9],maximum=-1e4;
+    [unroll]for(int j=0;j<9;j++)
+    {
+        float v=FusionB1[j];[unroll]for(int k=0;k<16;k++)v+=FusionW1[j*16+k]*hidden[k];
+        bool allowed=j<4 || (j<8 && !reactive) || (j==8 && reactive);
+        logits[j]=allowed?v:-1e4;maximum=max(maximum,logits[j]);
+    }
+    // 减去最大 logit 后计算 softmax，降低指数溢出风险，再对允许的候选归一化加权。
+    float prediction=0,mass=0;
+    [unroll]for(int j=0;j<9;j++){float w=exp(logits[j]-maximum);prediction+=w*basis[j];mass+=w;}
+    prediction=saturate(prediction/mass);
+    // 空间修正头只读取前八个当前帧特征；残差上限与权重来自同一检查点。
+    float correction=SpatialB1[0];
+    [unroll]for(int j=0;j<16;j++){float v=SpatialB0[j];[unroll]for(int k=0;k<8;k++)v+=SpatialW0[j*8+k]*x[k];correction+=SpatialW1[j]*max(0,v);}
+    prediction=saturate(prediction+FusionMaximumResidual*tanh(correction));
+    // 历史启用的响应区域以 75% 经典阴影和 25% 学习结果混合，提高动态回退稳定性。
+    if(active && reactive && _Reset==0)prediction=.75*basis[8]+.25*prediction;
+    _Output[physical]=active?prediction:basis[0];
+    if(_WriteDiagnostics!=0)_Diagnostic[physical]=float4(valid?1:0,reactive?1:0,cosine,_Reset==0?1:0);
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "source": "NeuralRendering/Assets/NeuralShadow",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/NeuralShadow"
+  },
+  {
+    "source": "NeuralRendering/Assets/NeuralShadow.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/NeuralShadow.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Editor",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Editor"
+  },
+  {
+    "source": "NeuralRendering/Assets/Editor.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Editor.meta"
+  }
+]

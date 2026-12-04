@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "path": "NeuralRendering/Assembly-CSharp-Editor.csproj",
+      "original_sha256": "cacb8c9273c19152141ee9c4ff53bff68317c0d8628604b6b3dc930f7398df9f",
+      "current_sha256": "fae2e5ed375d9329247ccf9336599e1c6817117d35ccf5d004debb77537cd7ea",
+      "reason": "Unity regenerated its IDE project/solution cache during the authorized build"
+    },
+    {
+      "path": "NeuralRendering/Assembly-CSharp.csproj",
+      "original_sha256": "374f6cf7d2f71b5fb95a84d7a67baa52e9540439958bd0055cfc8086b3af32cc",
+      "current_sha256": "e8bdda0ef1b48b8e5139349f5ef6fc2a043cfc223558f2d9b8feb8956d99d0bd",
+      "reason": "Unity regenerated its IDE project/solution cache during the authorized build"
+    },
+    {
+      "path": "NeuralRendering/MCPForUnity.Editor.csproj",
+      "original_sha256": "53d81911ef17b073c616494b5b9c311abad7ce0890d943b376394d46b7a23bfd",
+      "current_sha256": "e5af5e4642f947918ccf64b127c84a624ec58a266168619c2359d90ed4b85b13",
+      "reason": "Unity regenerated its IDE project/solution cache during the authorized build"
+    },
+    {
+      "path": "NeuralRendering/MCPForUnity.Runtime.csproj",
+      "original_sha256": "01dcd3f8ef0c7c906c589e1a1562cd313e4594dcb23791572a819f8e331a68c7",
+      "current_sha256": "5668211ef689d0d5fc7af152edee932f76ae139acf6ffecd6aab2d3c8258542e",
+      "reason": "Unity regenerated its IDE project/solution cache during the authorized build"
+    },
+    {
+      "path": "NeuralRendering/NeuralRendering.slnx",
+      "original_sha256": "962e408e23472a0f3c1fac9bf533fe38b73b0f2deba9d985aa2a56814aa668f1",
+      "current_sha256": "c11523a0dc8f5742b93a983fc93a04718dd2bb3347915d996bc573c73837223c",
+      "reason": "Unity regenerated its IDE project/solution cache during the authorized build"
+    }
+  ],
+  "scope": "Generated IDE files; source assets and datasets are checked separately"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "NeuralShadow.Current.Tests",
+  "references": [
+    "NeuralShadow.Capture",
+    "NeuralShadow.V14.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,12 @@
+#pragma kernel Pack
+Texture2D<float> _Visibility;
+Texture2D<float4> _Geometry;
+RWTexture2D<float2> _Receiver;
+int2 _Size;
+// 将阴影可见度与几何深度打包到接收表面纹理。
+[numthreads(8,8,1)]
+void Pack(uint3 id:SV_DispatchThreadID)
+{
+    if(any(id.xy>=(uint2)_Size))return;
+    _Receiver[id.xy]=float2(_Visibility[id.xy],_Geometry[id.xy].w);
+}

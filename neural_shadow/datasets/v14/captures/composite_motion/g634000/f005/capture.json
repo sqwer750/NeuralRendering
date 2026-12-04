@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634000,
+        "seed": 934000,
+        "family": 0,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 0,
+        "light_amplitude": 12.0,
+        "layout_id": 634000,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "training",
+        "category": "multilayer",
+        "motion": "composite_light",
+        "radius": 1.5,
+        "elevation": 28.0,
+        "azimuth": -42.0,
+        "speed": 0.8500000238418579,
+        "amplitude": 1.0
+    },
+    "frame": 5,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 12.7081017,
+    "convergence_mse": 0.000003964665063146639,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000003964665063146639
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.8644071221351624,
+        "y": 0.3570343554019928,
+        "z": 0.3540151119232178
+    },
+    "camera_position": {
+        "x": -7.375,
+        "y": 6.830000400543213,
+        "z": -8.818750381469727
+    },
+    "camera_rotation": {
+        "x": 0.22612632811069489,
+        "y": 0.3434533476829529,
+        "z": -0.0811130627989769,
+        "w": 0.9079247713088989
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

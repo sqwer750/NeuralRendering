@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "completed": false,
+  "reason": "Original numerical buffers unavailable; recapture required",
+  "missing_buffers": 1782,
+  "missing_examples": [
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\v14.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\v3.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\pcss32.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\teacher.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\teacher_check.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\mask.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\blocker.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\motion.f32.gz",
+    "E:\\NeuralRendering\\neural_shadow\\datasets\\v14\\evaluation\\independent_assets\\dynamic\\c0\\f000\\geometry.f32.gz"
+  ],
+  "frozen_conclusions": "neural_shadow/models/v14_small/acceptance",
+  "scope": "Availability check only; no new pixel evaluation"
+}

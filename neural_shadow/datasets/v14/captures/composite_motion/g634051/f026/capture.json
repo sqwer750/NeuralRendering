@@ -1,0 +1,75 @@
+{
+    "scene": {
+        "id": 634051,
+        "seed": 934096,
+        "family": 5,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 0,
+        "light_amplitude": 18.0,
+        "layout_id": 634051,
+        "content_version": 14,
+        "mesh_resource": "V14Meshes/skin_01",
+        "sample_frames": [],
+        "split": "training",
+        "category": "skin",
+        "motion": "composite_light",
+        "radius": 3.0,
+        "elevation": 52.0,
+        "azimuth": 12.0,
+        "speed": 1.5499999523162842,
+        "amplitude": 1.2999999523162842
+    },
+    "frame": 26,
+    "objects": 22,
+    "receiver_count": 2,
+    "elapsed_seconds": 743.7035953,
+    "convergence_mse": 0.0000028600364782636528,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 512,
+    "teacher_check_samples": 1024,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.00002134251503041322
+        },
+        {
+            "samples": 256,
+            "check_samples": 512,
+            "mse": 0.000007408267364949322
+        },
+        {
+            "samples": 512,
+            "check_samples": 1024,
+            "mse": 0.0000028600364782636528
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.402998149394989,
+        "y": 0.42850881814956667,
+        "z": 0.808685839176178
+    },
+    "camera_position": {
+        "x": -5.454999923706055,
+        "y": 4.8907999992370609,
+        "z": -6.191100120544434
+    },
+    "camera_rotation": {
+        "x": 0.20998050272464753,
+        "y": 0.3092726767063141,
+        "z": -0.08234678208827973,
+        "w": 0.9238385558128357
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

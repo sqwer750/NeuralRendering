@@ -1,0 +1,10 @@
+{
+    "name": "synthetic_64x48",
+    "flip": false,
+    "local": true,
+    "pixels": 15360,
+    "violations": 0,
+    "flagViolations": 0,
+    "maximum": 3.5762786865234377e-7,
+    "finalBufferBytes": 0
+}

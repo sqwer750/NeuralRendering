@@ -1,0 +1,82 @@
+{
+    "scene": {
+        "id": 620030,
+        "seed": 926623,
+        "family": 0,
+        "tier": 0,
+        "width": 1920,
+        "height": 1080,
+        "frames": 16,
+        "start_frame": 0,
+        "trajectory_frames": 120,
+        "profile": 0,
+        "light_amplitude": 10.0,
+        "layout_id": 62003,
+        "content_version": 0,
+        "mesh_resource": "",
+        "sample_frames": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+        ],
+        "split": "training",
+        "category": "furniture",
+        "motion": "camera_receiver",
+        "radius": 1.5,
+        "elevation": 45.0,
+        "azimuth": -30.0,
+        "speed": 1.090000033378601,
+        "amplitude": 0.5099999904632568
+    },
+    "frame": 91,
+    "objects": 65,
+    "receiver_count": 17,
+    "elapsed_seconds": 148.4428026,
+    "convergence_mse": 0.0000016208916502980879,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.0000016208916502980879
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.6933887600898743,
+        "y": 0.5715587735176086,
+        "z": 0.4387854337692261
+    },
+    "camera_position": {
+        "x": -10.222434997558594,
+        "y": 7.11179780960083,
+        "z": -8.982000350952149
+    },
+    "camera_rotation": {
+        "x": 0.20821858942508698,
+        "y": 0.40136346220970156,
+        "z": -0.09422364085912705,
+        "w": 0.8869466185569763
+    },
+    "compression_workers": 4,
+    "reference_sampling": "uniform projected disk",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

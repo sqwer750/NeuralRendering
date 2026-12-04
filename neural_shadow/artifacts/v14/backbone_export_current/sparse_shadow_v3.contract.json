@@ -1,0 +1,14 @@
+{
+  "schema_version": 3,
+  "model_sha256": "e57d11cf496846c59e637f3c533a495f1a78002d41532ec74c891ed08e273c11",
+  "checkpoint_sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+  "width": 4,
+  "dilation": 2,
+  "parameters": 621,
+  "inputs": [
+    "spatial_input",
+    "aux_input",
+    "light_condition"
+  ],
+  "precision": "FP32 arithmetic; hidden storage explicitly selected by the caller"
+}

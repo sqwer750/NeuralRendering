@@ -1,0 +1,34 @@
+{
+  "model_id": "composite_quality_small_s934702",
+  "model_status": "final_model_selected_by_user",
+  "checkpoint": {
+    "path": "neural_shadow/research_baselines/v14_small_s934702/selected.pt",
+    "sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508"
+  },
+  "feature_backbone": {
+    "path": "neural_shadow/releases/neural_shadow_sparse_v003/selected.pt",
+    "sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+    "role": "Frozen feature generator inside V14, not the primary comparison baseline"
+  },
+  "precision": "FP32",
+  "operators": {
+    "V14Compact.compute": "633c5e3830af2e6218698dc29cc9840377850c9b8296b5172d26ff0d6a6739d7",
+    "V14RuntimeWeights.hlsl": "9de4df72326aa1f4cbe0ec36d909560824db07892b3254eb8830de36e0ba9dee",
+    "SparseV3Network.compute": "0ad9dc96e5bd0f9544e012864fb415a1b8744d209f32978b86d58cfcd4837480",
+    "SparseV3Weights.hlsl": "6c34b85b5a8d07d2250e38149d4809fbe5334f2a22c836d07567304c7b4d5e0e"
+  },
+  "production_acceptance": "integration_passed_with_documented_quality_and_performance_limits",
+  "decision": "2026-09-29: user selected V14 as final model and authorized portable Unity integration; historical failed gates remain unchanged.",
+  "integration_status": "validated_cloudweather_and_standalone_player",
+  "quality_qualification": "historical_independent_protocol_not_passed",
+  "performance_qualification": "cloudweather_long_run_and_presented_frame_budget_not_qualified",
+  "validation_receipts": {
+    "gpu_parity": "output/v14_cloudweather/gpu_parity001.json",
+    "packed_receiver_equivalence": "output/v14_cloudweather/packed_receiver_equivalence.json",
+    "cloudweather_editor": "output/v14_cloudweather/render005/receipt.json",
+    "portable_player": "output/v14_cloudweather/portable-player003/receipt.json",
+    "portable_build": "output/v14_portability001/build-receipt.json",
+    "cloudweather_build": "output/v14_cloudweather/player005/build-receipt.json",
+    "cloudweather_player": "output/v14_cloudweather/cloud-player003/receipt.json"
+  }
+}

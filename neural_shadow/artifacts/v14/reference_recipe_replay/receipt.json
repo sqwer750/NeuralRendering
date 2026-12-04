@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "stage": "final_fusion",
+  "updates": 5600,
+  "seed": 934702,
+  "trainable_parameters": 602,
+  "checkpoint": {
+    "path": "neural_shadow\\artifacts\\v14\\reference_recipe_replay\\final.pt",
+    "sha256": "9c38579a3501f3bfda870d0137813a6d621b587b8ab8641f284587c11a600c07"
+  },
+  "registration_sha256": "cd723bf499de7792e56da1a92efd5980f841eeabcad3839128ab732f6f5e77e3",
+  "test_pixel_groups": [],
+  "model_promoted": false
+}

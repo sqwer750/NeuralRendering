@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "project": "E:\\NeuralRendering\\output\\v14\\isolated_project_final",
+  "archive_present": false,
+  "historical_initializer_present": false,
+  "copy_policy": "Independent regular files; no links to the original project or archive",
+  "checks": [
+    {
+      "name": "built_wheel_without_history",
+      "returncode": 0,
+      "output": "{\"package\": \"E:\\\\NeuralRendering\\\\output\\\\v14\\\\wheel_final\\\\neural_shadow-0.1.0-py3-none-any.whl\\\\neural_shadow\\\\__init__.py\", \"model\": {\"passed\": true, \"model_id\": \"composite_quality_small_s934702\", \"parameters\": 602}, \"inputs\": {\"passed\": true, \"query_shards\": 112, \"queries\": 4464640, \"missing\": [], \"changed\": [], \"full_reproduction_ready\": false, \"recapture_required\": [\"spatial_pairs\", \"bootstrap_motion\", \"expanded_motion\", \"hard_motion\", \"base_validation\", \"composite_motion\"], \"bootstrap_capture_ready\": false, \"all_raw_queries_rebuild_ready\": false, \"bootstrap_queries_available\": false, \"scope\": \"Current final-training tensors; complete upstream reproduction is reported separately\"}, \"sources\": {\"passed\": true, \"modules\": 38, \"failures\": []}}\n",
+      "error": ""
+    },
+    {
+      "name": "wheel_regressions_without_history",
+      "returncode": 0,
+      "output": "",
+      "error": "test_export_preserves_the_canonical_weight_declarations (test_current_pipeline.CurrentPipelineTests.test_export_preserves_the_canonical_weight_declarations) ... ok\ntest_five_frozen_sequence_frames_are_bitwise_equal (test_current_pipeline.CurrentPipelineTests.test_five_frozen_sequence_frames_are_bitwise_equal) ... ok\ntest_frozen_model_and_import_boundary (test_current_pipeline.CurrentPipelineTests.test_frozen_model_and_import_boundary) ... ok\ntest_restart_preserves_optimizer_schedule_and_three_random_streams (test_current_pipeline.CurrentPipelineTests.test_restart_preserves_optimizer_schedule_and_three_random_streams) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 23.965s\n\nOK\n"
+    }
+  ]
+}

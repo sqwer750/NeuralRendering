@@ -1,0 +1,601 @@
+{
+  "schema": 1,
+  "domains": {
+    "spatial_anchor": {
+      "queries": 655360,
+      "shards": [
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620000.pt",
+          "queries": 20480,
+          "sha256": "aa9e763462b3b77761b6caa3d5cf047548143252726bf4c9eac441b60de82eb3"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620001.pt",
+          "queries": 20480,
+          "sha256": "63c2a59a396fd5a513cded9d1973ff54eee6b79fbd3ad25fded6ad2a84381798"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620010.pt",
+          "queries": 20480,
+          "sha256": "0caa45803a350faba953a2309d0f8077f35758c75b2ef1308b202b3401644241"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620011.pt",
+          "queries": 20480,
+          "sha256": "0eb35b93298c5932c3a46f15859e5916cba1a8cd7a1fb242fa1c035d53391009"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620020.pt",
+          "queries": 20480,
+          "sha256": "c9b256ee4518fd1afeb0549cede8da813468be2d6e8b07c758e0941e8c69a8d4"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620021.pt",
+          "queries": 20480,
+          "sha256": "75eeb2fd6d8f3f0758312e597e8e84574ef3f8337f4aa53a32031cff2cb0a70c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620030.pt",
+          "queries": 20480,
+          "sha256": "93771650991efba8b6bb27a6c4b01439a0455d54cf965387f276e650c8c0f0b4"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620031.pt",
+          "queries": 20480,
+          "sha256": "d5cb5df64093bb75f5db32a65ff19ba486372646636abcbf47515e0ceb235b8f"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620080.pt",
+          "queries": 20480,
+          "sha256": "0675d55f7f4ad8e5f5c12e676c9939f526366081de97f298c0badfeb672d796d"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620081.pt",
+          "queries": 20480,
+          "sha256": "8bdbddd91371cb1c567f001de1831e3933cab64198d5b80438dd30518e83ff77"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620090.pt",
+          "queries": 20480,
+          "sha256": "58a9ca32c60bd3840e5998268b2d090c50a9f589ff2270575ae69b0c7f2513e8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620091.pt",
+          "queries": 20480,
+          "sha256": "7950aa92fc440f5e5c5c14ede1a9af7dc0d508fadb4ee301d4cd3cfffcd68b98"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620100.pt",
+          "queries": 20480,
+          "sha256": "3f1d6aaaecde748900f800fe94087c0cb6af93e953aae5c2cb49620abfe1e4fd"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620101.pt",
+          "queries": 20480,
+          "sha256": "57234030ebf30906ca1fee8c04c385d918f31db19e624b6f0e5d68aeaa765cb4"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620110.pt",
+          "queries": 20480,
+          "sha256": "2c768acd6d014b9f3463fb82ee94a362dcb7330bafe0039c44661a63b43c4cee"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620111.pt",
+          "queries": 20480,
+          "sha256": "e104a783bf4c36420c5c4575f7d807e5c9dead3225ab69e02262eb6a79a24d54"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620160.pt",
+          "queries": 20480,
+          "sha256": "1a11449822158cc740e492ea32ee598a434443797063e948a277a243450cdd3e"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620161.pt",
+          "queries": 20480,
+          "sha256": "077031ba4ec3dba109becdb4e9b5d25caafa5f028fbb9f1bca2bbef296412c19"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620170.pt",
+          "queries": 20480,
+          "sha256": "0a40d5f05b2f18672a306e79917c1d01b47ada027530776ca8976c2b87d8510c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620171.pt",
+          "queries": 20480,
+          "sha256": "5481c8f2c43f2385d0839e53ea43e45fcc1478cc1eba91801ef566df879cdf8c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620180.pt",
+          "queries": 20480,
+          "sha256": "fbdacf26711d201a90686e27e9f3e46e91be4a271100596ea7fdc34bff661110"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620181.pt",
+          "queries": 20480,
+          "sha256": "3f653f08fb12f92cc598d711feb9cfbbdec5bbbef254571d27b4befb1e3c5154"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620190.pt",
+          "queries": 20480,
+          "sha256": "56bee9f11995883a9654d000d06f945c2b23d907a884b62a8478ec9c683e52b5"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620191.pt",
+          "queries": 20480,
+          "sha256": "59c51b0a5a8dabb7a3ece56f3de44c44ffda5e48edc3aeff556f85f12955b1e4"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620240.pt",
+          "queries": 20480,
+          "sha256": "c5d6995c98850235aa10069d44445d28f6e1cd81cb04ec7926dbea2d4dccf23b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620241.pt",
+          "queries": 20480,
+          "sha256": "378edd7534bec4ffaf7b50b4842843ea3ee60e3ed3134113134d7ea9909fd1e0"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620250.pt",
+          "queries": 20480,
+          "sha256": "5b83d84b77bb95c36ea64b2038ab61bbaf472cc5326e3b5ce2e3c71b76cca5f8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620251.pt",
+          "queries": 20480,
+          "sha256": "3d7cdf89be9d9d134181961680770abd25ec3fb3e9779dfad0d5370bfdefd941"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620260.pt",
+          "queries": 20480,
+          "sha256": "1c2e8dc0790886dc2e74736b4763c2148810ca2e75abac7f1f20edbd4d4f9467"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620261.pt",
+          "queries": 20480,
+          "sha256": "67cda14f826b001d4320e659b6f7b513236bf6157c3292a712ba05e6f2bef684"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620270.pt",
+          "queries": 20480,
+          "sha256": "8d673cf26c692ca53b1154cc4cd39d60db76dc71e4322161d3b7821082bbadb3"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/spatial_anchor/g620271.pt",
+          "queries": 20480,
+          "sha256": "51ec0e0088de2e71e4229a5e8a7734cff0d5b4162b947437c311ce7e3c4209ca"
+        }
+      ],
+      "test_pixel_groups": [],
+      "origin_receipt": "neural_shadow/artifacts/optimization/v12_cache001/anchor_receipt.json"
+    },
+    "base_motion": {
+      "queries": 491520,
+      "shards": [
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620000.pt",
+          "queries": 15360,
+          "sha256": "e78352711d33b8733007114d7289e65c1202ca615a3d8aeb2b94182c9dcd0e69"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620001.pt",
+          "queries": 15360,
+          "sha256": "d511d5a4cc868b239e5ff4ecf61de7f6280d94a83d67786b6f4765742b6bccad"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620010.pt",
+          "queries": 15360,
+          "sha256": "fa29fb88fdfcb0de751d6cbaccd02f7ad8bf5a67d3b5fdc23b117aa6554bc3d9"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620011.pt",
+          "queries": 15360,
+          "sha256": "75573905b1462d6d44d1fabd6229aa23daa93ba8492e01a54a02e5570ed2e800"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620020.pt",
+          "queries": 15360,
+          "sha256": "f1afb36deeb8c97df775448dc748e5e615140d77ea1db8426ef98041cbe30c8b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620021.pt",
+          "queries": 15360,
+          "sha256": "64acaef0abc910a334c1867ffadb6c8c06c5dabf7604915476e2f75823d25c4b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620030.pt",
+          "queries": 15360,
+          "sha256": "791fc5bcd1b03291374d0002c0bb22853b1f1910f3c6b24990a6c1f69ae32342"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620031.pt",
+          "queries": 15360,
+          "sha256": "8a7a1c4dce994b92e33e5f3b1762f33379194d00d3bd0ba837f3016aea3eacf8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620080.pt",
+          "queries": 15360,
+          "sha256": "e94d8e8fae48f7d4a6e11f6ebd5d75d0d16c36b370f7d818308dd9acff85476c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620081.pt",
+          "queries": 15360,
+          "sha256": "652a35d9c304e49e63101c515f5a6cc1e4be413ad96b5ab28e0922d5b21d94db"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620090.pt",
+          "queries": 15360,
+          "sha256": "e157b683cbc8b161c7ea4be9e2daea95229a19cb8d8395ea2870807a6b382d38"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620091.pt",
+          "queries": 15360,
+          "sha256": "4690c2a1e06540d3c6e3293af423de271b30f997f8c3119a6e8afb6c62433003"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620100.pt",
+          "queries": 15360,
+          "sha256": "4bf934b66927a987c17c762e9e03a0de53d8bc7f484f1478f5fa8e327ed1b546"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620101.pt",
+          "queries": 15360,
+          "sha256": "f151ea76ed617350bd3813e332d8755ee9bd0f5442a5a6c52dbe36472204f6b5"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620110.pt",
+          "queries": 15360,
+          "sha256": "aecdc73c7841eff8db5aac0f9f4802617c67c7e868a21a20da22fd8099f70b9c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620111.pt",
+          "queries": 15360,
+          "sha256": "bdcaa181b9d3bab3774aae6ce19c2982dfe3bd03853058807e51f36e9a585b9c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620160.pt",
+          "queries": 15360,
+          "sha256": "0c499fc409acc31f6be7f55b469e1f71318eb9f49b01594917bebcdae9ee2f8b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620161.pt",
+          "queries": 15360,
+          "sha256": "79fad48a1987ada1d355cac39bb9c80d9cd770dfbd7cac204afa624fd7cc3c37"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620170.pt",
+          "queries": 15360,
+          "sha256": "5d39f4f03140cf1bfea12a897613e6824497321bc683fe3495853d3423ced80f"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620171.pt",
+          "queries": 15360,
+          "sha256": "3f7b6dc6382182f16cc1d33d87186014f1f3c2c7b11a0ab346863a736c46c254"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620180.pt",
+          "queries": 15360,
+          "sha256": "9f0f88a4c486831be793fb03b7549df3d3c4f7cb305dfa655f603c7a62319d72"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620181.pt",
+          "queries": 15360,
+          "sha256": "77410465faad8617d508c09c292c6f6ab80325fa9d0e7171e1bffc6d9f88d69e"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620190.pt",
+          "queries": 15360,
+          "sha256": "43132b9b92a784e977542cf4715057d6a96129fa3b06bb10f18e01c40bc6d454"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620191.pt",
+          "queries": 15360,
+          "sha256": "07dcf14c400230b5fbd2d587ccdcfccc942cb7bd2f61538f37f930a0a31cfc84"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620240.pt",
+          "queries": 15360,
+          "sha256": "86dcbe1b1632a8fda74107cb536ad691cc5d610b4c9441dd682cf72f6e11b2a8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620241.pt",
+          "queries": 15360,
+          "sha256": "09f656c0d7bbf7600ab2a9c402577afaac5abe5bdef13a68c00e0aefc0d9ef07"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620250.pt",
+          "queries": 15360,
+          "sha256": "0c808e65fdfd99f4f3a37c8027a6cae6ee747e375f36f2bef159b1ad5f6185ae"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620251.pt",
+          "queries": 15360,
+          "sha256": "9dc3565dae95442f3608870c956be22d7a9cf15a6f7f8d88b4e01115ed5ec0a0"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620260.pt",
+          "queries": 15360,
+          "sha256": "49cde626fd0f9b706d5121de455525a9a3a18301a9d6e8e06de404d51e46e350"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620261.pt",
+          "queries": 15360,
+          "sha256": "e0c59b996e247fd94a889fcefb12dcece34e77786dea9eef155a9978bcb44c8d"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620270.pt",
+          "queries": 15360,
+          "sha256": "43a0493bc74bd7fdc7e1842d733d9207224951af299e10a439eea3afaf5a3393"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/base_motion/g620271.pt",
+          "queries": 15360,
+          "sha256": "80329ad551e5689952a15e01467047b46d78072b71230bf135db678facea5ea2"
+        }
+      ],
+      "test_pixel_groups": [],
+      "origin_receipt": "neural_shadow/artifacts/optimization/v12_cache001/old_receipt.json"
+    },
+    "expanded_motion": {
+      "queries": 1904640,
+      "shards": [
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631000.pt",
+          "queries": 79360,
+          "sha256": "1a199eb7cf2dcefee4edeb31991b1c549f71544cdabb01e9eb94f83f1059bc38"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631001.pt",
+          "queries": 79360,
+          "sha256": "0bab0fcf22d02d2a58df35de47bce42add5ac93c35ee551553016916b487347c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631002.pt",
+          "queries": 79360,
+          "sha256": "992aab3da1aa3a528ecbe4256825f615c21e8ca446b1ce28384824c3b634e8ee"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631003.pt",
+          "queries": 79360,
+          "sha256": "212b470ae36dd05a73e200b19486937159acc2959d47673d80d3166740fea504"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631010.pt",
+          "queries": 79360,
+          "sha256": "3aa48b14fbcd429af1a752b3b5c60760aad35f19624685c0f93838a95c1eb3b1"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631011.pt",
+          "queries": 79360,
+          "sha256": "5b54c11b66dc65eb078d55c3956a3a9371d5d5bbdd70513b64138b65cac2cdd1"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631012.pt",
+          "queries": 79360,
+          "sha256": "a38acce69075ae022dbc9495a8250a2f4dc786c1c818bfbe958848540e483e7b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631013.pt",
+          "queries": 79360,
+          "sha256": "8a74d59a4d196f27016b2f2627a80ba413409c958a3be92acce09a7901dbba74"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631020.pt",
+          "queries": 79360,
+          "sha256": "27ed44ced5268a2929e6bb48d51772f35a7a10d0da634b93065650e9b38f1998"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631021.pt",
+          "queries": 79360,
+          "sha256": "32e04ca6118536256dd5693986f31ba8a44109454912745111ccb79393202be3"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631022.pt",
+          "queries": 79360,
+          "sha256": "c09e2a953a67f68b88d39281eabed1c5a789e783bd73518fd5271d4ba0dc8dfc"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631023.pt",
+          "queries": 79360,
+          "sha256": "0903cf2e9ecc5da3f927b1d0bd38609b7d9785791cb6b0f107ef8b00105eb850"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631030.pt",
+          "queries": 79360,
+          "sha256": "72d712b5b68b7d6a5c8fd86f8c78002e3024a83193297063dbfae922d30f6c86"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631031.pt",
+          "queries": 79360,
+          "sha256": "3e916b7d7b83217583565cb0349c98cda1c87547fdb974782b62abcc9b5d2cc8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631032.pt",
+          "queries": 79360,
+          "sha256": "6434c2ffa1d99978dd4abbc0bae99e985e9f3270d3f655e2dd33e8dec24c6948"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631033.pt",
+          "queries": 79360,
+          "sha256": "57b66599c0c4ce8df950900900d74f6b6430cc86c6289d8808ec3763c7a4d272"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631040.pt",
+          "queries": 79360,
+          "sha256": "393ac7f958977f3eb2c974e5775e6d6d9ca28453ba2253e7b03cce88e337e6d7"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631041.pt",
+          "queries": 79360,
+          "sha256": "2ac7cb6b5c8009bd548d2f34840fb372c2a939196d1680a11dd860c7172c0bfe"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631042.pt",
+          "queries": 79360,
+          "sha256": "4736368b25f912869a807d84771552a756f1eaca3a27ad5fe91befe56cd7648c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631043.pt",
+          "queries": 79360,
+          "sha256": "cf21c1277f10ad9a9da68391913efc9d323107b365e15a6c3c171c77597a752f"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631050.pt",
+          "queries": 79360,
+          "sha256": "4f85ee8ae47b1df72212ed626e975afb379387cd984c2f19092c3e01deb1bf04"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631051.pt",
+          "queries": 79360,
+          "sha256": "2981898b6deba4f591eb9ed6d03b72362f7a0387cbbfcc4cd0eb0403866ce813"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631052.pt",
+          "queries": 79360,
+          "sha256": "e9f252fb39a9dad15e9bf17d4ce65e174a34c3f5b27296529ec04244d997d6db"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/expanded_motion/g631053.pt",
+          "queries": 79360,
+          "sha256": "633aff75a82928bdbb044f854c9624a77b092a18bfceb9bf97fcc7bafb4a081f"
+        }
+      ],
+      "test_pixel_groups": [],
+      "origin_receipt": "neural_shadow/artifacts/optimization/v12_cache001/new_receipt.json"
+    },
+    "hard_motion": {
+      "queries": 952320,
+      "shards": [
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320100.pt",
+          "queries": 79360,
+          "sha256": "5e8e5add783ce92f3e3637d39f14c5942758cb60885c015bbff14c5b32da35ea"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320101.pt",
+          "queries": 79360,
+          "sha256": "7c120ca5f0cba8b3651f85c0f9ac8d41e6fdc3f69a9eccf905c07f017e9e8bae"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320110.pt",
+          "queries": 79360,
+          "sha256": "339c7f56871e1259207ba1b051769f2b91a33436cdfd51f890376f8f7aa106b7"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320111.pt",
+          "queries": 79360,
+          "sha256": "a749b12680dd542f18328c04793705041b6e093ec751d0df627d6c13f4fbab9b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320120.pt",
+          "queries": 79360,
+          "sha256": "6a51837efb51e87d0bd07e701d7b8ae7ee61d9e5c7371ac162528c63cb003cc8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320121.pt",
+          "queries": 79360,
+          "sha256": "bc15e41c50abe7ba3579e5d84ce0cbcec34b36d453c3463c9f6f9dbab69ac4cd"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320500.pt",
+          "queries": 79360,
+          "sha256": "441c731045effb2528b864724a127a60f3eb3ada971b71966f7542097dabacc7"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320501.pt",
+          "queries": 79360,
+          "sha256": "e2613035fa0720d6432239950ce2f59af33e7e51c04fbc51f8d978b07c70129b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320510.pt",
+          "queries": 79360,
+          "sha256": "f7bf7f65cb3fb90ab7ae67d8fc30da4a3177a7973a5624ae98f9e89837fb520b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320511.pt",
+          "queries": 79360,
+          "sha256": "4269da8103df1fcd339cfd5a1370feed761c575738497b903dd45d2fd12fc257"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320520.pt",
+          "queries": 79360,
+          "sha256": "1604f4263c2c08d91af1112661c25d2dd72960bd65b760288793c238069f9e45"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/hard_motion/g6320521.pt",
+          "queries": 79360,
+          "sha256": "e26ed5a82ce3ef5d46eb7da3aba0f5795e72805a88595e37024f3e83f1801ed0"
+        }
+      ],
+      "test_pixel_groups": [],
+      "origin_receipt": "neural_shadow/artifacts/optimization/v12_cache001/hard_receipt.json"
+    },
+    "composite_motion": {
+      "queries": 460800,
+      "shards": [
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634000.pt",
+          "queries": 38400,
+          "sha256": "abfcf874dc5f779b9514aa035db70a3cabbfbdfc34db95e348cd362807416c5d"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634001.pt",
+          "queries": 38400,
+          "sha256": "9ad14424d2281d7746001411566c26dcfd5b220d9bdebbff18ea878612d5a142"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634010.pt",
+          "queries": 38400,
+          "sha256": "c40322f4b6dc5302a71b4294ac3388c4fd424f2ef4ebaafa77311535eb078a7c"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634011.pt",
+          "queries": 38400,
+          "sha256": "83f1f9184fa5618575740eeec78aff3790570454b3183a4f46b04b1dd933b7cc"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634020.pt",
+          "queries": 38400,
+          "sha256": "76d7da0f6b7a5b1c85c4cb2415a295a7d067406ba6d006938b958e7538694b0e"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634021.pt",
+          "queries": 38400,
+          "sha256": "03f4f88acacab3e6e43e9e904019b399dbff842da3019225970bea04d82f30f8"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634030.pt",
+          "queries": 38400,
+          "sha256": "09aff2b1033a00e5a2076a9f355dc0ad5e1c8c212ff783bcbd83cd5244d4eba4"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634031.pt",
+          "queries": 38400,
+          "sha256": "c6655199f85bd7341ddc88c1b96ad1d329165c5279b8223f987ce80c20a1f65b"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634040.pt",
+          "queries": 38400,
+          "sha256": "4e09784501cfd1115b654e962ae2c11e5a7d8b2c99d9d220f3282cb087fcb2a2"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634041.pt",
+          "queries": 38400,
+          "sha256": "a5dda24f4d28bac82f1c4c26648841eaca7a6a234713f4bbb7db19d7eb26c141"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634050.pt",
+          "queries": 38400,
+          "sha256": "ae16bde7a510c02e5d8da007601611522157a79845c80ef39d3242ed845fae76"
+        },
+        {
+          "path": "neural_shadow/datasets/v14/queries/composite_motion/g634051.pt",
+          "queries": 38400,
+          "sha256": "24360d42d636924308027a5ae499c60d538c8d802fd9e59eb94fc11d63829204"
+        }
+      ],
+      "test_pixel_groups": [],
+      "origin_receipt": "neural_shadow/artifacts/optimization/v14_cache001/hard_receipt.json"
+    }
+  },
+  "test_pixel_groups": []
+}

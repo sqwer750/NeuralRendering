@@ -1,0 +1,327 @@
+# Preserve byte-addressed experiment and release evidence across checkouts.
+neural_shadow/releases/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/datasets/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/artifacts/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Models/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.onnx binary
+*.bytes binary
+*.npy binary
+*.dll binary
+# Unity writes empty YAML values with a trailing space; retain generated format.
+NeuralRendering/**/*.meta whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/**/*.asset whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/**/*.mat whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/**/*.unity whitespace=-blank-at-eol,cr-at-eol
+# Archived patches retain their original context lines verbatim.
+neural_shadow/artifacts/reports/*.patch -whitespace
+
+# Frozen optimization contracts and generated learned kernels keep byte identity.
+neural_shadow/configs/optimization_v2*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/Sparse*Weights.hlsl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/Sparse*Network.compute -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+neural_shadow/configs/optimization_v3*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Stage 1-3 manifests and the preregistration referenced by its freeze receipt.
+neural_shadow/configs/optimization_v4*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/docs/optimization_v4_stages1_3.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen dynamic-stage protocol and source receipts preserve exact bytes.
+neural_shadow/configs/optimization_v5*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/docs/optimization_v5_dynamic_plan.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V5*.cs -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V5*.cs -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V5*.shader -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/scripts/*v5*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/tests/test_v5*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/scripts/run_v5_performance.ps1 -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve dynamic report and handoff bytes alongside the existing evidence policy.
+neural_shadow/case_study/optimization_v5/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/docs/optimization_v5*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/RunDynamicDemo.cmd -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/artifacts/optimization/v5_report_qa001/*.txt -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Dynamic quality study preregistration and new source preserve frozen bytes.
+neural_shadow/configs/optimization_v6*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/docs/optimization_v6*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/scripts/*v6*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V6*.cs -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V6*.cs -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V6*.shader -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+neural_shadow/src/neural_shadow/optimization/v6*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/tests/test_v6*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/scripts/*v6*.ps1 -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V6*.compute -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Resources/V6Meshes/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/case_study/optimization_v6/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+NeuralRendering/Assets/NeuralShadow/**/V6*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Resources.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Resources/**/*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV6Study.unity -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV6Study.unity.meta -text whitespace=-blank-at-eol,cr-at-eol
+
+# Preserve Unity-generated trailing spaces in frozen V6 build source snapshots.
+neural_shadow/artifacts/optimization/v6_build*_source*/NeuralRendering/**/*.meta whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/optimization/v6_build*_source*/NeuralRendering/**/*.unity whitespace=-blank-at-eol,cr-at-eol
+# Preserve the captured exception stack trace exactly as emitted by Unity.
+neural_shadow/artifacts/optimization/v6_geometry_repeat002/failure.txt whitespace=-blank-at-eol,cr-at-eol
+
+# Preserve archived patch context and recorded scan bytes without whitespace rewrites.
+neural_shadow/artifacts/local_setup_20260907_001/*.patch -whitespace
+neural_shadow/artifacts/reviews/pcss_20260907_001/reproduce_scan.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/storage_maintenance001/compact.log -whitespace
+
+# Preserve V7 preregistration and source hashes across checkouts.
+neural_shadow/configs/optimization_v7*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+neural_shadow/src/neural_shadow/optimization/v7*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v7*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v7*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v7*/**/*.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v7*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Retain the recorded extra carriage return on the final blank line of the frozen pool builder.
+neural_shadow/src/neural_shadow/optimization/v7_pool.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v7_pool_*/source_snapshot.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v7_training001/source_snapshot/v7_pool.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve V8 frozen protocol, implementation and evidence bytes.
+neural_shadow/configs/optimization_v8*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v8*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v8*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v8*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v8*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v8*/**/*.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve V9 preregistration and evidence source bytes.
+neural_shadow/configs/optimization_v9*.json -text
+neural_shadow/src/neural_shadow/optimization/v9*.py -text
+neural_shadow/scripts/*v9* -text
+neural_shadow/tests/test_v9*.py -text
+neural_shadow/docs/optimization_v9*.md -text
+neural_shadow/artifacts/optimization/v9*/**/*.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve extra end-of-file whitespace in frozen V9 sources and the inherited V7 pool snapshot.
+neural_shadow/src/neural_shadow/optimization/v9*.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v9* whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v9*.py whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v9_training*/source_snapshot/v7_pool.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Keep the actual Windows line endings of V9 frozen JSON and reports.
+neural_shadow/configs/optimization_v9*.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v9*.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Generated Unity logs and the archived index footer retain original bytes.
+neural_shadow/artifacts/validation/v9_training_capture001.log -whitespace
+neural_shadow/artifacts/validation/v9_training_sources001.log -whitespace
+neural_shadow/artifacts/validation/v9_static_capture001.log -whitespace
+neural_shadow/artifacts/validation/v9_static_sources001.log -whitespace
+neural_shadow/scripts/index_v9_captures.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v9_capture_index002/source_snapshot.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# V10 immutable protocol, source and evidence.
+neural_shadow/configs/optimization_v10*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v10*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v10*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v10* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v10*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v10*/**/*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Keep inherited frozen V7 whitespace in the V10 training snapshot.
+neural_shadow/artifacts/optimization/v10_training*/source_snapshot/v7_pool.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve inherited pool source bytes in registered V10 confirmation snapshots.
+neural_shadow/artifacts/optimization/v10_confirmation_seed*/source_snapshot/v7_pool.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# V11 protocols, source and procedural assets preserve receipt hashes across checkouts.
+neural_shadow/configs/optimization_v11*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v11*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v11* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v11*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v11*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V11*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V11*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V11*.compute -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Resources/V11Meshes/*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Tests/EditMode/Deployment/V11*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/**/V11*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV11Study.unity -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV11Study.unity.meta -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/optimization/v11*/**/*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Raw V11 execution logs retain engine-generated whitespace verbatim.
+neural_shadow/artifacts/validation/v11*.log -text -whitespace
+neural_shadow/artifacts/validation/v11*.err -text -whitespace
+neural_shadow/artifacts/optimization/v11*/**/*.log -text -whitespace
+neural_shadow/artifacts/optimization/v11*/**/*.err -text -whitespace
+
+# V12 isolated experiment and local resumable caches.
+# V12 protocols, source and procedural assets preserve receipt hashes across checkouts.
+neural_shadow/configs/optimization_v12*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v12*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v12* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v12*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v12*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V12*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V12*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V12*.compute -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Resources/V12Meshes/*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Tests/EditMode/Deployment/V12*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/**/V12*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV12Study.unity -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV12Study.unity.meta -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/optimization/v12*/**/*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Raw V12 execution logs retain engine-generated whitespace verbatim.
+neural_shadow/artifacts/validation/v12*.log -text -whitespace
+neural_shadow/artifacts/validation/v12*.err -text -whitespace
+neural_shadow/artifacts/optimization/v12*/**/*.log -text -whitespace
+neural_shadow/artifacts/optimization/v12*/**/*.err -text -whitespace
+NeuralRendering/Assets/NeuralShadow/Resources/V12Meshes* -text whitespace=-blank-at-eol,cr-at-eol
+
+NeuralRendering/Assets/NeuralShadow/Tests/PlayMode/V12/** -text whitespace=-blank-at-eol,cr-at-eol
+
+# V13 isolated experiment and local resumable caches.
+# V13 protocols, source and procedural assets preserve receipt hashes across checkouts.
+neural_shadow/configs/optimization_v13*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v13*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v13* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v13*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v13*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V13*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V13*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V13*.compute -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Resources/V13Meshes/*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Tests/EditMode/Deployment/V13*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/**/V13*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV13Study.unity -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV13Study.unity.meta -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/optimization/v13*/**/*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Raw V13 execution logs retain engine-generated whitespace verbatim.
+neural_shadow/artifacts/validation/v13*.log -text -whitespace
+neural_shadow/artifacts/validation/v13*.err -text -whitespace
+neural_shadow/artifacts/optimization/v13*/**/*.log -text -whitespace
+neural_shadow/artifacts/optimization/v13*/**/*.err -text -whitespace
+NeuralRendering/Assets/NeuralShadow/Resources/V13Meshes* -text whitespace=-blank-at-eol,cr-at-eol
+
+NeuralRendering/Assets/NeuralShadow/Tests/PlayMode/V13/** -text whitespace=-blank-at-eol,cr-at-eol
+
+# V14 composite coverage and objective/capacity factorial
+# V14 isolated experiment and local resumable caches.
+# V14 protocols, source and procedural assets preserve receipt hashes across checkouts.
+neural_shadow/configs/optimization_v14*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v14*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v14* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v14*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v14*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V14*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V14*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14*.compute -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Resources/V14Meshes/*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Tests/EditMode/Deployment/V14*.cs -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/**/V14*.meta -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV14Study.unity -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV14Study.unity.meta -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/optimization/v14*/**/*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Raw V14 execution logs retain engine-generated whitespace verbatim.
+neural_shadow/artifacts/validation/v14*.log -text -whitespace
+neural_shadow/artifacts/validation/v14*.err -text -whitespace
+neural_shadow/artifacts/optimization/v14*/**/*.log -text -whitespace
+neural_shadow/artifacts/optimization/v14*/**/*.err -text -whitespace
+NeuralRendering/Assets/NeuralShadow/Resources/V14Meshes* -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Tests/PlayMode/V14/** -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V14* -text
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V14* -text
+NeuralRendering/Assets/NeuralShadow/Resources/V14Meshes/** -text
+NeuralRendering/Assets/NeuralShadow/Resources/V14Meshes.meta -text
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV14Study.* -text
+NeuralRendering/Assets/NeuralShadow/Tests/PlayMode/V14/** -text
+NeuralRendering/Assets/NeuralShadow/Tests/PlayMode/V14.meta -text
+# Preserve the already registered capture runner bytes, including one trailing space.
+neural_shadow/scripts/run_v14_capture.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v14_registration001/capture_source_snapshot/neural_shadow/scripts/run_v14_capture.py whitespace=-blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/optimization/v14_unity001/*.before -text whitespace=-blank-at-eol,cr-at-eol
+
+# Accepted research baseline package and registry retain byte-addressed evidence.
+neural_shadow/research_baselines/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/research_baseline.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/research_baseline.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/adopt_v14_small_baseline.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_research_baseline.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/research_baseline_v14_small.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/verify_research_baseline.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Freeze accepted V15-V20 evidence and isolated V21 work without newline conversion.
+neural_shadow/configs/optimization_v15*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v15*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v15* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v15*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v15*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v16*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v16*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v16* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v16*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v16*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v17*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v17*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v17* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v17*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v17*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v18*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v18*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v18* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v18*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v18*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v19*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v19*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v19* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v19*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v19*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v20*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v20*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v20* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v20*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v20*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/configs/optimization_v21*.json -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/src/neural_shadow/optimization/v21*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*v21* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/tests/test_v21*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/optimization_v21*.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/scripts/*pcss* -text
+neural_shadow/docs/optimization_pcss* -text
+neural_shadow/docs/pcss_project_review_20260922.md -text
+
+# V14 runtime prototype inputs and exported weights retain verified bytes.
+NeuralRendering/Assets/NeuralShadow/Runtime/Inference/V14GpuInference* -text
+NeuralRendering/Assets/NeuralShadow/Runtime/Inference/V14GpuInference.cs whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14Runtime* -text
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14Runtime*.shader whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14Runtime*.hlsl whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Settings/V14Runtime* -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV14Runtime* -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/scripts/verify_remediation.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/artifacts/maintenance/research_freeze_20260927/ProjectSettings.before_unity.asset -text whitespace=-blank-at-eol,cr-at-eol
+# Frozen training snapshots retain the original historical whitespace.
+neural_shadow/artifacts/optimization/v21_training001/source_snapshot/** -text -whitespace
+
+# Compact V14 deployment preserves the bytes tested by the GPU parity suite.
+NeuralRendering/Assets/NeuralShadow/Runtime/Inference/V14Compact* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14Compact* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+NeuralRendering/Assets/NeuralShadow/Settings/V14Compact* -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Scenes/ShadowV14Compact* -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/runtime/v14_compact_registration001/ProjectSettings.before.asset -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/docs/v14_compact_plan.md -text
+neural_shadow/scripts/verify_v14_compact.py -text
+NeuralRendering/Assets/NeuralShadow/Tests/EditMode/Deployment/V14Compact* -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+neural_shadow/docs/v14_compact_reference_correction.md -text
+neural_shadow/scripts/record_v14_compact_build.py -text
+neural_shadow/artifacts/runtime/v14_compact_registration001/ProjectSettings.after_unity.asset -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Shaders/Optimization/V14Compact*.meta -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/runtime/v14_compact_live*/failure.txt -text -whitespace
+
+# Preserve independently verified Unity scene assets and capture protocols byte for byte.
+NeuralRendering/Assets/NeuralShadow/IndependentV14* -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/IndependentV14/** -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Runtime/Optimization/V14Independent* -text whitespace=-blank-at-eol,cr-at-eol
+NeuralRendering/Assets/NeuralShadow/Editor/Optimization/V14Independent* -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/configs/v14_independent_assets.json -text
+neural_shadow/docs/v14_independent_plan.md -text
+neural_shadow/scripts/*v14_independent*.py -text
+neural_shadow/tests/test_v14_independent_acceptance.py -text
+neural_shadow/artifacts/independent/**/ProjectSettings*.asset -text whitespace=-blank-at-eol,cr-at-eol
+neural_shadow/artifacts/independent/** -text whitespace=-blank-at-eol,cr-at-eol

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "frames": [
+    {
+      "frame": "dynamic\\c0\\f000\\frame.json",
+      "receiver_mse": 2.2592480410074653e-07,
+      "reference_converged": true,
+      "finite": true,
+      "binary_mask": true,
+      "stable_ground_id": true
+    },
+    {
+      "frame": "dynamic\\c0\\f001\\frame.json",
+      "receiver_mse": 2.2592480410074653e-07,
+      "reference_converged": true,
+      "finite": true,
+      "binary_mask": true,
+      "stable_ground_id": true
+    },
+    {
+      "frame": "static\\c0\\f001\\frame.json",
+      "receiver_mse": 1.0039181250973921e-07,
+      "reference_converged": true,
+      "finite": true,
+      "binary_mask": true,
+      "stable_ground_id": true
+    }
+  ],
+  "scope": "Limited three-frame capture and buffer checks only; not a full independent quality gate"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "seed": 929701,
+  "epochs": 20,
+  "batch_size": 8192,
+  "learning_rate": 0.002,
+  "minimum_learning_rate": 0.0002,
+  "gradient_clip": 1.0,
+  "loss_weights": {
+    "temporal": 1.0,
+    "stop": 1.0,
+    "static": 1.0
+  },
+  "spatial_seed": 928701,
+  "spatial_frames": 1024,
+  "temporal_frames": 512,
+  "spatial_queries_per_pair": 2048,
+  "temporal_queries_per_pair": 1024,
+  "training_queries": 1441792,
+  "normal_cosine_min": 0.95,
+  "static_flow_threshold_pixels": 0.02,
+  "static_raw_change_threshold": 0.002
+}

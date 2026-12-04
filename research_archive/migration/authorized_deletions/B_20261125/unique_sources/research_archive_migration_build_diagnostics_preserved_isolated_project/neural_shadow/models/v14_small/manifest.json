@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "id": "composite_quality_small_s934702",
+  "checkpoint": {
+    "path": "neural_shadow/models/v14_small/selected.pt",
+    "sha256": "53d0369ed53dceeb793184bd20ff07d7175faaca71146dcad22204e1c0e78508"
+  },
+  "architecture": {
+    "implementation": "neural_shadow.v14.fusion_model.V14FusionHead",
+    "parameters": 602,
+    "maximum_residual": 0.1
+  },
+  "feature_backbone": {
+    "path": "neural_shadow/models/v3_backbone/selected.pt",
+    "sha256": "d443d38c7a313ac7ecf1ae6339b926149f5bb4c050d1b6cb91027c12508975b4",
+    "role": "Frozen V3 feature producer"
+  },
+  "training_recipe": "neural_shadow/configs/v14/training.json",
+  "metrics": "neural_shadow/models/v14_small/metrics.json",
+  "reference_bootstrap": {
+    "path": "neural_shadow/models/v14_small/reference_bootstrap.pt",
+    "sha256": "14dd532c02da3fa8d2dba656a71492fd27d2989046d718f29b24ac7d867623ab",
+    "role": "Historical numerical reference only; full reproduction trains a new initialization"
+  },
+  "accepted_existing_errors": true,
+  "historical_failed_gates_retained": true,
+  "origin_manifest_sha256": "946187966bf9befdadd0bc96ad8faca7171353b3721951c12fff64953bfc9c12"
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.13.14",
+  "torch": "2.13.0+cu132",
+  "numpy": "2.5.2",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "requirements_sha256": "9c5eecd201b1f1d763b15549024da42b419b910900a1aaca81ebd73626a9c082"
+}

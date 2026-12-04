@@ -1,0 +1,41 @@
+{
+    "group": 128,
+    "frame": 5,
+    "width": 960,
+    "height": 540,
+    "seed": 14324043,
+    "teacher_samples": 512,
+    "teacher_check_samples": 1024,
+    "teacher_atlas": 8192,
+    "split": "training",
+    "category": "objects",
+    "motion_case": "camera",
+    "teacher_weighting": "cosine_radiance_ratio_with_uniform_unlit_fallback",
+    "origin": "top_left",
+    "layout": "HWC",
+    "dtype": "float32_little_endian",
+    "radius_degrees": 0.47335755825042727,
+    "camera_fov": 46.82062911987305,
+    "camera_position": {
+        "x": 6.5514678955078129,
+        "y": 6.524000644683838,
+        "z": -7.126786231994629
+    },
+    "light_view_direction": {
+        "x": -0.4952104389667511,
+        "y": 0.8624040484428406,
+        "z": 0.10500429570674896
+    },
+    "camera_rotation": {
+        "x": 0.24214915931224824,
+        "y": -0.33277779817581179,
+        "z": 0.08884002268314362,
+        "w": 0.9070448279380798
+    },
+    "light_rotation": {
+        "x": 0.33212044835090639,
+        "y": 0.5989757180213928,
+        "z": -0.29948142170906069,
+        "w": 0.6642552018165588
+    }
+}

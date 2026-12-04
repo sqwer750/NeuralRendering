@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "captures": {
+    "spatial_pairs": {
+      "manifest": "neural_shadow/configs/v14/captures/spatial_pairs.json",
+      "status": "current_capture_available",
+      "output": "neural_shadow/datasets/v14/captures/spatial_pairs"
+    },
+    "bootstrap_motion": {
+      "manifest": "neural_shadow/configs/v14/captures/bootstrap_motion.json",
+      "status": "current_capture_available",
+      "output": "neural_shadow/datasets/v14/captures/bootstrap_motion"
+    },
+    "expanded_motion": {
+      "manifest": "neural_shadow/configs/v14/captures/expanded_motion.json",
+      "status": "recapture_required",
+      "output": "neural_shadow/datasets/v14/captures/expanded_motion"
+    },
+    "hard_motion": {
+      "manifest": "neural_shadow/configs/v14/captures/hard_motion.json",
+      "status": "recapture_required",
+      "output": "neural_shadow/datasets/v14/captures/hard_motion"
+    },
+    "base_validation": {
+      "manifest": "neural_shadow/configs/v14/captures/base_validation.json",
+      "status": "recapture_required",
+      "output": "neural_shadow/datasets/v14/captures/base_validation"
+    },
+    "composite_motion": {
+      "manifest": "neural_shadow/datasets/v14/captures/composite_motion/manifest.json",
+      "status": "available",
+      "output": "neural_shadow/datasets/v14/captures/composite_motion"
+    }
+  }
+}

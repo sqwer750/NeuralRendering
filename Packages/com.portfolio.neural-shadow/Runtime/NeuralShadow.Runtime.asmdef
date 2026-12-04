@@ -1,0 +1,1 @@
+{"name":"NeuralShadow.V14.Runtime","rootNamespace":"NeuralShadow.V14","references":["Unity.RenderPipelines.Core.Runtime","Unity.RenderPipelines.Universal.Runtime"],"autoReferenced":true}

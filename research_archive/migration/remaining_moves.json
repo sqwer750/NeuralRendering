@@ -1,0 +1,114 @@
+[
+  {
+    "source": "output/v14_cloudweather/player005",
+    "target": "neural_shadow/releases/v14_cloudweather_player"
+  },
+  {
+    "source": "output/docs",
+    "target": "research_archive/original_layout/output/docs"
+  },
+  {
+    "source": "output/pdf",
+    "target": "research_archive/original_layout/output/pdf"
+  },
+  {
+    "source": "output/playwright",
+    "target": "research_archive/original_layout/output/playwright"
+  },
+  {
+    "source": "output/project_guide_20261008",
+    "target": "research_archive/original_layout/output/project_guide_20261008"
+  },
+  {
+    "source": "output/ta_interview_20261001",
+    "target": "research_archive/original_layout/output/ta_interview_20261001"
+  },
+  {
+    "source": "output/v14_cloudweather",
+    "target": "research_archive/original_layout/output/v14_cloudweather"
+  },
+  {
+    "source": "output/v14_pcss_comparison_20261010",
+    "target": "research_archive/original_layout/output/v14_pcss_comparison_20261010"
+  },
+  {
+    "source": "output/v14_performance_20261010",
+    "target": "research_archive/original_layout/output/v14_performance_20261010"
+  },
+  {
+    "source": "output/v14_portability001",
+    "target": "research_archive/original_layout/output/v14_portability001"
+  },
+  {
+    "source": "output/v14_unity_capture_build.log",
+    "target": "research_archive/original_layout/output/v14_unity_capture_build.log"
+  },
+  {
+    "source": "output/v14_unity_capture_build_desktop.log",
+    "target": "research_archive/original_layout/output/v14_unity_capture_build_desktop.log"
+  },
+  {
+    "source": "tiny-cuda-nn-src",
+    "target": "research_archive/original_layout/tiny-cuda-nn-src"
+  },
+  {
+    "source": "before-nerfstudio.txt",
+    "target": "research_archive/original_layout/before-nerfstudio.txt"
+  },
+  {
+    "source": "ns-constraints.txt",
+    "target": "research_archive/original_layout/ns-constraints.txt"
+  },
+  {
+    "source": "MIGRATION_20261003.txt",
+    "target": "research_archive/original_layout/MIGRATION_20261003.txt"
+  },
+  {
+    "source": "tcnn-build.log",
+    "target": "research_archive/original_layout/tcnn-build.log"
+  },
+  {
+    "source": "tcnn-local-build.log",
+    "target": "research_archive/original_layout/tcnn-local-build.log"
+  },
+  {
+    "source": "RunPCSSComparison.cmd",
+    "target": "research_archive/original_layout/RunPCSSComparison.cmd"
+  },
+  {
+    "source": "RunV14CompactPrototype.cmd",
+    "target": "research_archive/original_layout/RunV14CompactPrototype.cmd"
+  },
+  {
+    "source": "RunV14Final.cmd",
+    "target": "research_archive/original_layout/RunV14Final.cmd"
+  },
+  {
+    "source": "RunV14IndependentPrototype.cmd",
+    "target": "research_archive/original_layout/RunV14IndependentPrototype.cmd"
+  },
+  {
+    "source": "RunV14Prototype.cmd",
+    "target": "research_archive/original_layout/RunV14Prototype.cmd"
+  },
+  {
+    "source": "neural_shadow/requirements-windows-cu132.lock",
+    "target": "research_archive/original_layout/neural_shadow/requirements-windows-cu132.lock"
+  },
+  {
+    "source": "NeuralRendering/Assets/TutorialInfo",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/TutorialInfo"
+  },
+  {
+    "source": "NeuralRendering/Assets/TutorialInfo.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/TutorialInfo.meta"
+  },
+  {
+    "source": "NeuralRendering/Assets/Scenes",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Scenes"
+  },
+  {
+    "source": "NeuralRendering/Assets/Scenes.meta",
+    "target": "research_archive/original_layout/NeuralRendering/Assets/Scenes.meta"
+  }
+]

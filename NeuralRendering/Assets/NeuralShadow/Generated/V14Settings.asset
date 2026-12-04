@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7052ffbe4d5ac8a06b45adaa282ca0, type: 3}
+  m_Name: V14Settings
+  m_EditorClassIdentifier: NeuralShadow.V14.Runtime::NeuralShadow.V14.NeuralShadowSettings
+  mode: 1
+  lightRadiusDegrees: 0.27
+  receiverLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  sceneView: 1
+  spatialNetwork: {fileID: 7200000, guid: 58aa53d95290531e8d1dbed744e4e5b6, type: 3}
+  fusionNetwork: {fileID: 7200000, guid: c13cf4b491aa5a14b6d2e3bf5bcc8c31, type: 3}

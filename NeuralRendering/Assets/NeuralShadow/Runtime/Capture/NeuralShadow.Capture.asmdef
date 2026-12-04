@@ -1,0 +1,9 @@
+{
+  "name": "NeuralShadow.Capture",
+  "rootNamespace": "NeuralShadow.Capture",
+  "references": [
+    "NeuralShadow.V14.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ]
+}

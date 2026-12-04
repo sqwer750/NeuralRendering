@@ -1,0 +1,65 @@
+{
+    "scene": {
+        "id": 634022,
+        "seed": 934040,
+        "family": 2,
+        "tier": 2,
+        "width": 1920,
+        "height": 1080,
+        "frames": 32,
+        "start_frame": 0,
+        "trajectory_frames": 32,
+        "profile": 1,
+        "light_amplitude": 15.0,
+        "layout_id": 634022,
+        "content_version": 14,
+        "mesh_resource": "",
+        "sample_frames": [],
+        "split": "validation",
+        "category": "contact_cluster",
+        "motion": "composite_light",
+        "radius": 2.25,
+        "elevation": 40.0,
+        "azimuth": -18.0,
+        "speed": 1.2000000476837159,
+        "amplitude": 1.149999976158142
+    },
+    "frame": 6,
+    "objects": 37,
+    "receiver_count": 19,
+    "elapsed_seconds": 158.2334876,
+    "convergence_mse": 0.000002932024815189792,
+    "repeat_v3_max_abs": 0.0,
+    "controls_skipped": true,
+    "neural_scheduled": true,
+    "cut": false,
+    "teacher_samples": 128,
+    "teacher_check_samples": 256,
+    "reference_attempts": [
+        {
+            "samples": 128,
+            "check_samples": 256,
+            "mse": 0.000002932024815189792
+        }
+    ],
+    "light_view_direction": {
+        "x": 0.6151179671287537,
+        "y": 0.38407158851623537,
+        "z": 0.6885629892349243
+    },
+    "camera_position": {
+        "x": -7.318066596984863,
+        "y": 6.843664169311523,
+        "z": -8.834539413452149
+    },
+    "camera_rotation": {
+        "x": 0.22709697484970094,
+        "y": 0.3454902172088623,
+        "z": -0.0809028223156929,
+        "w": 0.9069279432296753
+    },
+    "compression_workers": 4,
+    "reference_sampling": "MIS uniform projected disk plus visible grazing circular caps; inverse mixture PDF; cosine ratio unchanged",
+    "buffer_encoding": "NSX1: per-channel preceding-word XOR, byte-plane transpose, gzip; bit-exact float32",
+    "scope": "Frozen v3 baseline; same renderer geometry with independent CPU projection sources; authored independent meshes; no inference history"
+}

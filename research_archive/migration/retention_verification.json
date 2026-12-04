@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checked": 95946,
+  "bytes": 34510599485,
+  "failures": [],
+  "seconds": 74.1273325000002,
+  "introduced_migration_tool_files_excluded": 24,
+  "regenerated_ide_files_excluded": [
+    "NeuralRendering/Assembly-CSharp-Editor.csproj",
+    "NeuralRendering/Assembly-CSharp.csproj",
+    "NeuralRendering/MCPForUnity.Editor.csproj",
+    "NeuralRendering/MCPForUnity.Runtime.csproj",
+    "NeuralRendering/NeuralRendering.slnx",
+    "NeuralRendering/NeuralShadow.Editor.Capture.csproj",
+    "NeuralRendering/NeuralShadow.Editor.Deployment.csproj",
+    "NeuralRendering/NeuralShadow.Editor.FormalCapture.csproj",
+    "NeuralRendering/NeuralShadow.Editor.Optimization.csproj",
+    "NeuralRendering/NeuralShadow.Runtime.Core.csproj",
+    "NeuralRendering/NeuralShadow.Runtime.Inference.csproj",
+    "NeuralRendering/NeuralShadow.Runtime.Optimization.csproj",
+    "NeuralRendering/NeuralShadow.Runtime.Rendering.csproj",
+    "NeuralRendering/NeuralShadow.Tests.EditMode.Capture.csproj",
+    "NeuralRendering/NeuralShadow.Tests.EditMode.Deployment.csproj",
+    "NeuralRendering/NeuralShadow.Tests.EditMode.Shaders.csproj",
+    "NeuralRendering/NeuralShadow.Tests.EditMode.csproj",
+    "NeuralRendering/NeuralShadow.Tests.V12.csproj",
+    "NeuralRendering/NeuralShadow.Tests.V14.csproj"
+  ],
+  "scope": "Every pre-migration project file except declared generated caches and newly introduced migration tools",
+  "verified_at": "2026-11-17",
+  "snapshot_of": "迁移时校验快照：以上 passed/checked/bytes/failures/seconds 等字段描述 2026-11-17 的迁移时结果，未随之后的授权删除改写",
+  "amendments": {
+    "updated_at": "2026-11-26T11:44:00+09:00",
+    "authorized_deletion_record": "research_archive/migration/authorized_deletions/deletion_record.json",
+    "deleted_after_verification": {
+      "dates": [
+        "2026-11-26"
+      ],
+      "tier": "C",
+      "entries": 1148,
+      "bytes": 3767188592,
+      "paths": [
+        "research_archive/original_layout/output/v14_pcss_comparison_20261010",
+        "research_archive/original_layout/output/v14_performance_20261010"
+      ]
+    },
+    "current_state": {
+      "verified_at": "2026-11-26",
+      "inventory_entries": 94798,
+      "inventory_bytes": 30743410893,
+      "missing_entries": 0,
+      "missing_bytes": 0,
+      "method": "对照当前磁盘逐条核对 inventory.jsonl 的 retained_path；缺失的 1148 条即本次授权删除，其余 94798 条全部存在"
+    },
+    "note": "重新运行 tools/verify_retention.py 会覆盖本文件，且会把 1148 条授权删除报告为 failures；如需重新验证当前保留状态，应先让该脚本读取 authorized_deletions/deletion_record.json 并把相应条目计为 authorized_deleted。"
+  }
+}
