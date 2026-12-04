@@ -134,10 +134,6 @@ UPM 包的细节和限制写在 `Packages/com.portfolio.neural-shadow/README.md`
 - [历史归档索引](research_archive/README.md)
 - [UPM 包说明](Packages/com.portfolio.neural-shadow/README.md)
 
-### 关于仓库历史
-
-这个仓库的 Git 历史是按当前工程状态重新整理的发布历史，不是完整的开发过程。V3 到 V14 的阶段性实验、失败构建和旧采集没有进入公开仓库，只在本地 `research_archive/` 保留了索引、哈希和迁移回执。这样公开仓库能保持可读，具体数值证据可以在本地归档里追溯。
-
 ### 许可
 
 - 代码、脚本、配置、文档和模型权重采用 MIT 许可证，见 [LICENSE](LICENSE)。
