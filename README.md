@@ -120,7 +120,7 @@ UPM 包的细节和限制写在 `Packages/com.portfolio.neural-shadow/README.md`
 - 独立资产的停止稳定性和部分低角度质量仍未达标；
 - CloudWeather 长时间运行的帧时间和完整帧预算没有取得合格结论。
 
-模型定版是用户对现有误差的接受，不代表上面这些历史门槛已经关闭。当前验证范围是 Windows + D3D11、透视 Base Camera、1/2/4 级联主光阴影、MSAA 1 和固定 render scale；Deferred、透明 Lit、自定义 Renderer、烘焙混合阴影等路径没有在这套模型上验收。1080p 下场景表面状态约 319 MiB，独立水面约 637 MiB，还需要另外计入常规 URP、深度、反射和天气资源。
+模型定版是对现有误差的接受，并不代表上面这些历史门槛已经关闭。当前验证范围是 Windows + D3D11、透视 Base Camera、1/2/4 级联主光阴影、MSAA 1 和固定 render scale；Deferred、透明 Lit、自定义 Renderer、烘焙混合阴影等路径没有在这套模型上验收。1080p 下场景表面状态约 319 MiB，独立水面约 637 MiB，还需要另外计入常规 URP、深度、反射和天气资源。
 
 更完整的记录和已知缺口见 `neural_shadow/docs/validation.md`。
 
